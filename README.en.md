@@ -4,8 +4,6 @@
   <p><a href="README.md">Українська</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="https://github.com/Brawlerik/folkwander/issues">Report a bug</a></p>
 </div>
 
-![Two views of the large Dnipro-region church](.github/media/viy-church.png)
-
 > **In active development.** The public source may contain unfinished features and game crashes.
 
 ## Features
@@ -15,12 +13,6 @@
 - **Enchanted forests.** Look for signs of the lisovyk and explore forest paths and landmarks.
 - **Travel.** Find roadside wells, bridges, caves, and other structures outside settlements.
 - **Village crafts.** Decorate your home with rugs, icons, signs, musical instruments, pottery, and food.
-
-## Gallery
-
-| Village buildings | Structures beyond the villages |
-| --- | --- |
-| ![Bakery, bathhouse, granary, and workshop](.github/media/village-buildings.jpg) | ![A well, a bridge, a cave, and forest structures](.github/media/wayside-structures.jpg) |
 
 ## Install and build
 
