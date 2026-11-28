@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {"item": "minecraft:cocoa_beans"},
+    {"item": "minecraft:cocoa_beans"},
+    {"item": "minecraft:sugar"},
+    {"item": "minecraft:glass_bottle"}
+  ],
+  "result": {"item": "mythology_olenchik:kava"}
+}

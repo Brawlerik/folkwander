@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "mythology_olenchik:block/hops_crop_stage0"
+    },
+    "age=1": {
+      "model": "mythology_olenchik:block/hops_crop_stage0"
+    },
+    "age=2": {
+      "model": "mythology_olenchik:block/hops_crop_stage1"
+    },
+    "age=3": {
+      "model": "mythology_olenchik:block/hops_crop_stage1"
+    },
+    "age=4": {
+      "model": "mythology_olenchik:block/hops_crop_stage2"
+    },
+    "age=5": {
+      "model": "mythology_olenchik:block/hops_crop_stage2"
+    },
+    "age=6": {
+      "model": "mythology_olenchik:block/hops_crop_stage3"
+    },
+    "age=7": {
+      "model": "mythology_olenchik:block/hops_crop_stage3"
+    }
+  }
+}

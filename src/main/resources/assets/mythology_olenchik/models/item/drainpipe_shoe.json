@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/drainpipe_shoe",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        2.249,
+        -1.469,
+        0
+      ],
+      "scale": [
+        0.795,
+        0.795,
+        0.795
+      ]
+    }
+  }
+}

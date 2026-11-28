@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/khrest_pokhylenyi",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -1.885,
+        1.742,
+        0
+      ],
+      "scale": [
+        1.0299,
+        1.0299,
+        1.0299
+      ]
+    }
+  }
+}

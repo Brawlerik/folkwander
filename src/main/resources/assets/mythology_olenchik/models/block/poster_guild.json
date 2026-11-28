@@ -1,0 +1,78 @@
+{
+  "parent": "block/block",
+  "render_type": "cutout",
+  "textures": {
+    "p": "mythology_olenchik:block/decor/poster_guild",
+    "particle": "mythology_olenchik:block/decor/poster_guild"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        1,
+        15.6
+      ],
+      "to": [
+        15,
+        15,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ],
+          "texture": "#p"
+        },
+        "south": {
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ],
+          "texture": "#p"
+        },
+        "east": {
+          "uv": [
+            0,
+            1,
+            0.40000000000000036,
+            15
+          ],
+          "texture": "#p"
+        },
+        "west": {
+          "uv": [
+            15.6,
+            1,
+            16,
+            15
+          ],
+          "texture": "#p"
+        },
+        "up": {
+          "uv": [
+            1,
+            15.6,
+            15,
+            16
+          ],
+          "texture": "#p"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            0.40000000000000036
+          ],
+          "texture": "#p"
+        }
+      }
+    }
+  ]
+}

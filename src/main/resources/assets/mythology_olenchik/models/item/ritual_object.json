@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/ritual_object",
+  "display": {
+    "gui": {
+      "rotation": [
+        44,
+        215,
+        0
+      ],
+      "translation": [
+        -0.0,
+        4.865,
+        0
+      ],
+      "scale": [
+        1.2296,
+        1.2296,
+        1.2296
+      ]
+    }
+  }
+}

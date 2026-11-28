@@ -1,0 +1,7 @@
+{
+  "parent": "mythology_olenchik:item/icon/painting_square",
+  "textures": {
+    "art": "mythology_olenchik:painting/big_icon_2x2_14",
+    "particle": "mythology_olenchik:painting/big_icon_2x2_14"
+  }
+}

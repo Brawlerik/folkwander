@@ -1,0 +1,44 @@
+# Gradle and IDE files
+/.gradle/
+/build/
+/out/
+/.idea/
+/.settings/
+/.classpath
+/.project
+*.iml
+
+# MCreator local state and Minecraft test worlds
+/.mcreator/
+/run/
+/runs/
+/logs/
+/crash-reports/
+/saves/
+/screenshots/
+/ЗАПУСТИТИ_МАЙН.bat
+
+# Optional local shader mods
+/libs/maven/net/irisshaders/
+/libs/maven/org/embeddedt/
+
+# Local configuration and credentials
+.env
+.env.*
+*.keystore
+*.jks
+local.properties
+Thumbs.db
+.DS_Store
+
+# Local planning and render output
+/ПЛАН_2.md
+/ПЛАН_СЕЛИЩ.md
+/РОАДМАП.md
+/tools/
+/blockbench/*preview*.png
+
+# Local reference images and cache
+/blockbench/*.png
+__pycache__/
+/docs/

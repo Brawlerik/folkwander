@@ -1,0 +1,23 @@
+name: Повідомити про помилку
+description: Помилка генерації, квесту, моделі або збірки
+title: "[Баг] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Версія моду і Forge
+      placeholder: Мод 1.0.0, Forge 47.2.0
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Як відтворити
+      description: Опиши кроки, що сталося і чого ти очікував.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Світ, квест, скриншоти й логи
+      description: Для генерації додай seed і координати. Для квесту вкажи назву й етап. Для крашу прикріпи відповідний звіт.

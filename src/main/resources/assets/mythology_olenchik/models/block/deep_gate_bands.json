@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "mythology_olenchik:block/deep_gate_bands"
+  }
+}

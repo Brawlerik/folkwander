@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "facing=north,mount=floor": {
+      "model": "mythology_olenchik:block/lamp_head"
+    },
+    "facing=north,mount=wall": {
+      "model": "mythology_olenchik:block/wall_lantern"
+    },
+    "facing=north,mount=ceiling": {
+      "model": "mythology_olenchik:block/lamp_ceiling"
+    },
+    "facing=east,mount=floor": {
+      "model": "mythology_olenchik:block/lamp_head",
+      "y": 90
+    },
+    "facing=east,mount=wall": {
+      "model": "mythology_olenchik:block/wall_lantern",
+      "y": 90
+    },
+    "facing=east,mount=ceiling": {
+      "model": "mythology_olenchik:block/lamp_ceiling",
+      "y": 90
+    },
+    "facing=south,mount=floor": {
+      "model": "mythology_olenchik:block/lamp_head",
+      "y": 180
+    },
+    "facing=south,mount=wall": {
+      "model": "mythology_olenchik:block/wall_lantern",
+      "y": 180
+    },
+    "facing=south,mount=ceiling": {
+      "model": "mythology_olenchik:block/lamp_ceiling",
+      "y": 180
+    },
+    "facing=west,mount=floor": {
+      "model": "mythology_olenchik:block/lamp_head",
+      "y": 270
+    },
+    "facing=west,mount=wall": {
+      "model": "mythology_olenchik:block/wall_lantern",
+      "y": 270
+    },
+    "facing=west,mount=ceiling": {
+      "model": "mythology_olenchik:block/lamp_ceiling",
+      "y": 270
+    }
+  }
+}

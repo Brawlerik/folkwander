@@ -1,0 +1,6 @@
+{
+  "parent": "block/template_wall_side_tall",
+  "textures": {
+    "wall": "mythology_olenchik:block/decor/fstone"
+  }
+}

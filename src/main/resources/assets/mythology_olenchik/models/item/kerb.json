@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/kerb",
+  "display": {
+    "gui": {
+      "rotation": [
+        40,
+        213,
+        0
+      ],
+      "translation": [
+        3.222,
+        1.343,
+        0
+      ],
+      "scale": [
+        0.9101,
+        0.9101,
+        0.9101
+      ]
+    }
+  }
+}

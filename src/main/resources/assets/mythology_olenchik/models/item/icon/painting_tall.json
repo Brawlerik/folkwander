@@ -1,0 +1,84 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "wood": "minecraft:block/dark_oak_planks",
+    "art": "mythology_olenchik:painting/big_icon_1x2_1",
+    "particle": "mythology_olenchik:painting/big_icon_2x2_1"
+  },
+  "elements": [
+    {
+      "from": [
+        4.5,
+        1,
+        7
+      ],
+      "to": [
+        11.5,
+        15,
+        8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "from": [
+        4.5,
+        1,
+        6.9
+      ],
+      "to": [
+        11.5,
+        15,
+        7
+      ],
+      "faces": {
+        "north": {
+          "texture": "#art",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        7,
+        165,
+        0
+      ],
+      "translation": [
+        0.137,
+        0.062,
+        0
+      ],
+      "scale": [
+        0.9617,
+        0.9617,
+        0.9617
+      ]
+    }
+  }
+}

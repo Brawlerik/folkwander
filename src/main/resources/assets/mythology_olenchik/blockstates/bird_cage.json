@@ -1,0 +1,44 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "mythology_olenchik:block/bird_cage"
+   }
+  },
+  {
+   "when": {
+    "north": "false"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/bird_cage_side"
+   }
+  },
+  {
+   "when": {
+    "east": "false"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/bird_cage_side",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "south": "false"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/bird_cage_side",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "west": "false"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/bird_cage_side",
+    "y": 270
+   }
+  }
+ ]
+}

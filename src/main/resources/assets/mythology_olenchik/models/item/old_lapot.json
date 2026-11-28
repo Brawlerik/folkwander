@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/old_lapot",
+  "display": {
+    "gui": {
+      "rotation": [
+        40,
+        213,
+        0
+      ],
+      "translation": [
+        -0.0,
+        4.754,
+        0
+      ],
+      "scale": [
+        1.0344,
+        1.0344,
+        1.0344
+      ]
+    }
+  }
+}

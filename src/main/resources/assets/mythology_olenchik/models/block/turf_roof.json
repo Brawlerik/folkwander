@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "top": "mythology_olenchik:block/decor/turf_top",
+    "bottom": "mythology_olenchik:block/decor/turf_under",
+    "side": "mythology_olenchik:block/decor/turf_side"
+  }
+}

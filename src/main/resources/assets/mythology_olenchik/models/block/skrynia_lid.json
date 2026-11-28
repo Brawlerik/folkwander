@@ -1,0 +1,113 @@
+{
+ "parent": "block/block",
+ "render_type": "cutout",
+ "textures": {
+  "skrynia": "mythology_olenchik:block/decor/skrynia",
+  "dwood": "mythology_olenchik:block/decor/dwood",
+  "gold": "mythology_olenchik:block/decor/gold",
+  "iron": "mythology_olenchik:block/decor/iron",
+  "particle": "mythology_olenchik:block/decor/skrynia"
+ },
+ "elements": [
+  {
+   "from": [
+    0.5,
+    9,
+    2.5
+   ],
+   "to": [
+    15.5,
+    11,
+    13.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.5,
+      5,
+      15.5,
+      7
+     ],
+     "texture": "#dwood"
+    },
+    "south": {
+     "uv": [
+      0.5,
+      5,
+      15.5,
+      7
+     ],
+     "texture": "#dwood"
+    },
+    "east": {
+     "uv": [
+      2.5,
+      5,
+      13.5,
+      7
+     ],
+     "texture": "#dwood"
+    },
+    "west": {
+     "uv": [
+      2.5,
+      5,
+      13.5,
+      7
+     ],
+     "texture": "#dwood"
+    },
+    "up": {
+     "uv": [
+      0.5,
+      2.5,
+      15.5,
+      13.5
+     ],
+     "texture": "#dwood"
+    },
+    "down": {
+     "uv": [
+      0.5,
+      2.5,
+      15.5,
+      13.5
+     ],
+     "texture": "#dwood"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    8,
+    2.2
+   ],
+   "to": [
+    9,
+    10.5,
+    2.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#iron"
+    },
+    "south": {
+     "texture": "#iron"
+    },
+    "east": {
+     "texture": "#iron"
+    },
+    "west": {
+     "texture": "#iron"
+    },
+    "up": {
+     "texture": "#iron"
+    },
+    "down": {
+     "texture": "#iron"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mythology_olenchik:block/drainpipe_shoe"
+    },
+    "facing=east": {
+      "model": "mythology_olenchik:block/drainpipe_shoe",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mythology_olenchik:block/drainpipe_shoe",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mythology_olenchik:block/drainpipe_shoe",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "mythology_olenchik:item/hut_large"
+  },
+  "base": {
+    "parent": "builtin/entity",
+    "gui_light": "front",
+    "textures": {
+      "particle": "minecraft:block/spruce_planks"
+    },
+    "display": {
+      "ground": {
+        "scale": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      "fixed": {
+        "rotation": [
+          12,
+          151,
+          0
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.92,
+          0.92,
+          0.92
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          10,
+          130,
+          0
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "firstperson_lefthand": {
+        "rotation": [
+          10,
+          130,
+          0
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "thirdperson_righthand": {
+        "translation": [
+          0,
+          4,
+          0
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "thirdperson_lefthand": {
+        "translation": [
+          0,
+          4,
+          0
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "gui_light": "front",
+      "textures": {
+        "layer0": "mythology_olenchik:item/hut_large"
+      }
+    }
+  }
+}

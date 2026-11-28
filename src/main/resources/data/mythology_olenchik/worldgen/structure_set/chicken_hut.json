@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "mythology_olenchik:chicken_hut",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 26,
+    "separation": 10,
+    "salt": 918273645,
+    "exclusion_zone": {
+      "other_set": "mythology_olenchik:settlements",
+      "chunk_count": 9
+    }
+  }
+}

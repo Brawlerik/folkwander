@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mythology_olenchik:item/forest_mushroom"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "mythology_olenchik:shingles"
+    }
+  },
+  "result": {
+    "item": "mythology_olenchik:shingles_slab",
+    "count": 6
+  }
+}

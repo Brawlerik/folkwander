@@ -1,0 +1,6 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "mythology_olenchik:block/decor/fstone"
+  }
+}

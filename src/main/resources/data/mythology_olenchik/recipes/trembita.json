@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "  S",
+    " S ",
+    "S  "
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:spruce_log"
+    }
+  },
+  "result": {
+    "item": "mythology_olenchik:trembita",
+    "count": 1
+  }
+}

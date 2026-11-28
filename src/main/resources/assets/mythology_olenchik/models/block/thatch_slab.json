@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "mythology_olenchik:block/thatch_top",
+    "top": "mythology_olenchik:block/thatch_top",
+    "side": "mythology_olenchik:block/thatch"
+  }
+}

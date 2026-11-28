@@ -1,0 +1,275 @@
+{
+  "parent": "mythology_olenchik:item/icon/painting_square",
+  "overrides": [
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.015625
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_1"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.03125
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_2"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.046875
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_3"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.0625
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_4"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.078125
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_5"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.09375
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_6"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.109375
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_7"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.125
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_8"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.140625
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_9"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.15625
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_10"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.171875
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_11"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.1875
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_12"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.203125
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_13"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.21875
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_14"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.234375
+      },
+      "model": "mythology_olenchik:item/icon/painting_tall_15"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.25
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_1"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.265625
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_2"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.28125
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_3"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.296875
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_4"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.3125
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_5"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.328125
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_6"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.34375
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_7"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.359375
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_8"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.375
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_9"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.390625
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_10"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.40625
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_11"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.421875
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_12"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.4375
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_13"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.453125
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_14"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.46875
+      },
+      "model": "mythology_olenchik:item/icon/painting_square_15"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.484375
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_1"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.5
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_2"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.515625
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_3"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.53125
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_4"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.546875
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_5"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.5625
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_6"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.578125
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_7"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.59375
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_8"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.609375
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_9"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.625
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_10"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.640625
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_11"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.65625
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_12"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.671875
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_13"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.6875
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_14"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:painting_design": 0.703125
+      },
+      "model": "mythology_olenchik:item/icon/painting_small_15"
+    }
+  ]
+}

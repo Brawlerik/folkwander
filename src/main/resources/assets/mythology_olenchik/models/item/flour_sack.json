@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/flour_sack_8",
+  "display": {
+    "gui": {
+      "rotation": [
+        27,
+        212,
+        0
+      ],
+      "translation": [
+        -0.0,
+        1.501,
+        0
+      ],
+      "scale": [
+        0.8565,
+        0.8565,
+        0.8565
+      ]
+    }
+  }
+}

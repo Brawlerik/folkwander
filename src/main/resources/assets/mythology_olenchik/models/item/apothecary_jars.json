@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/apothecary_jars_1",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -1.082,
+        4.515,
+        0
+      ],
+      "scale": [
+        1.0197,
+        1.0197,
+        1.0197
+      ]
+    }
+  }
+}

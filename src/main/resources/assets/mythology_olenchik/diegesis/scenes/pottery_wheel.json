@@ -1,0 +1,77 @@
+{
+  "camera": {
+    "position": [
+      8,
+      31,
+      -23
+    ],
+    "target": [
+      8,
+      11,
+      8
+    ],
+    "fov": 46,
+    "transition": 0.62,
+    "neighbors": {
+      "enabled": false
+    }
+  },
+  "idle_visible": false,
+  "interface": {
+    "inventory_panel": false,
+    "hide_hud": true,
+    "hide_chat": true,
+    "hide_player": true,
+    "highlight_color": "#00FFFFFF"
+  },
+  "clear_view": {
+    "entities": false,
+    "particles": false,
+    "radius": 12,
+    "soft": 7,
+    "blocks": true
+  },
+  "nodes": [
+    {
+      "id": "clay",
+      "pos": [
+        8.0,
+        13.0,
+        10.5
+      ],
+      "collider": {
+        "from": [
+          -6.1,
+          -0.3,
+          -6.1
+        ],
+        "to": [
+          6.1,
+          8.95,
+          6.1
+        ]
+      },
+      "strokes": true
+    },
+    {
+      "id": "book",
+      "pos": [
+        10.1,
+        10.5,
+        3.25
+      ],
+      "collider": {
+        "from": [
+          -3.25,
+          -0.15,
+          -2.5
+        ],
+        "to": [
+          3.25,
+          1.55,
+          2.5
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+name: Запропонувати ідею
+description: Ідея для квесту, споруди, істоти чи механіки
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Що змінити або додати
+      description: Опиши, як гравець зустріне й використовуватиме цю механіку.
+    validations:
+      required: true

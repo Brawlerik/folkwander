@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/towel_red",
+  "display": {
+    "gui": {
+      "rotation": [
+        11,
+        158,
+        0
+      ],
+      "translation": [
+        -2.43,
+        -1.148,
+        0
+      ],
+      "scale": [
+        0.8371,
+        0.8371,
+        0.8371
+      ]
+    }
+  }
+}

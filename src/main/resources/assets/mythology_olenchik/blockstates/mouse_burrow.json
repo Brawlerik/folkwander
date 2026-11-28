@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,mice=0": {
+      "model": "mythology_olenchik:block/mouse_burrow"
+    },
+    "facing=north,mice=1": {
+      "model": "mythology_olenchik:block/mouse_burrow"
+    },
+    "facing=north,mice=2": {
+      "model": "mythology_olenchik:block/mouse_burrow"
+    },
+    "facing=north,mice=3": {
+      "model": "mythology_olenchik:block/mouse_burrow"
+    },
+    "facing=east,mice=0": {
+      "model": "mythology_olenchik:block/mouse_burrow",
+      "y": 90
+    },
+    "facing=east,mice=1": {
+      "model": "mythology_olenchik:block/mouse_burrow",
+      "y": 90
+    },
+    "facing=east,mice=2": {
+      "model": "mythology_olenchik:block/mouse_burrow",
+      "y": 90
+    },
+    "facing=east,mice=3": {
+      "model": "mythology_olenchik:block/mouse_burrow",
+      "y": 90
+    },
+    "facing=south,mice=0": {
+      "model": "mythology_olenchik:block/mouse_burrow",
+      "y": 180
+    },
+    "facing=south,mice=1": {
+      "model": "mythology_olenchik:block/mouse_burrow",
+      "y": 180
+    },
+    "facing=south,mice=2": {
+      "model": "mythology_olenchik:block/mouse_burrow",
+      "y": 180
+    },
+    "facing=south,mice=3": {
+      "model": "mythology_olenchik:block/mouse_burrow",
+      "y": 180
+    },
+    "facing=west,mice=0": {
+      "model": "mythology_olenchik:block/mouse_burrow",
+      "y": 270
+    },
+    "facing=west,mice=1": {
+      "model": "mythology_olenchik:block/mouse_burrow",
+      "y": 270
+    },
+    "facing=west,mice=2": {
+      "model": "mythology_olenchik:block/mouse_burrow",
+      "y": 270
+    },
+    "facing=west,mice=3": {
+      "model": "mythology_olenchik:block/mouse_burrow",
+      "y": 270
+    }
+  }
+}

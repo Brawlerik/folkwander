@@ -1,0 +1,114 @@
+{
+  "parent": "mythology_olenchik:block/fair_canvas_white_0",
+  "display": {
+    "gui": {
+      "rotation": [
+        40,
+        213,
+        0
+      ],
+      "translation": [
+        -0.0,
+        3.461,
+        0
+      ],
+      "scale": [
+        0.619,
+        0.619,
+        0.619
+      ]
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 1
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_orange"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 2
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_magenta"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 3
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_light_blue"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 4
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_yellow"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 5
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_lime"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 6
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_pink"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 7
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_gray"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 8
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_light_gray"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 9
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_cyan"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 10
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_purple"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 11
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_blue"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 12
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_brown"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 13
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_green"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 14
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_red"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:canvas_color": 15
+      },
+      "model": "mythology_olenchik:item/fair_canvas_item_black"
+    }
+  ]
+}

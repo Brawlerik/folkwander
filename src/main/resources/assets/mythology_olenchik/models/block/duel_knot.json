@@ -1,0 +1,266 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "root": "minecraft:block/crimson_stem",
+    "core": "minecraft:block/nether_wart_block",
+    "particle": "#root"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        1,
+        5
+      ],
+      "to": [
+        11,
+        10,
+        11
+      ],
+      "faces": {
+        "up": {
+          "texture": "#core"
+        },
+        "down": {
+          "texture": "#core"
+        },
+        "north": {
+          "texture": "#core"
+        },
+        "east": {
+          "texture": "#core"
+        },
+        "south": {
+          "texture": "#core"
+        },
+        "west": {
+          "texture": "#core"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        6
+      ],
+      "to": [
+        16,
+        2,
+        10
+      ],
+      "faces": {
+        "up": {
+          "texture": "#root"
+        },
+        "down": {
+          "texture": "#root"
+        },
+        "north": {
+          "texture": "#root"
+        },
+        "east": {
+          "texture": "#root"
+        },
+        "south": {
+          "texture": "#root"
+        },
+        "west": {
+          "texture": "#root"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        0,
+        0
+      ],
+      "to": [
+        10,
+        2,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#root"
+        },
+        "down": {
+          "texture": "#root"
+        },
+        "north": {
+          "texture": "#root"
+        },
+        "east": {
+          "texture": "#root"
+        },
+        "south": {
+          "texture": "#root"
+        },
+        "west": {
+          "texture": "#root"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        2,
+        7
+      ],
+      "to": [
+        6,
+        6,
+        9
+      ],
+      "faces": {
+        "up": {
+          "texture": "#root"
+        },
+        "down": {
+          "texture": "#root"
+        },
+        "north": {
+          "texture": "#root"
+        },
+        "east": {
+          "texture": "#root"
+        },
+        "south": {
+          "texture": "#root"
+        },
+        "west": {
+          "texture": "#root"
+        }
+      }
+    },
+    {
+      "from": [
+        10,
+        2,
+        7
+      ],
+      "to": [
+        14,
+        6,
+        9
+      ],
+      "faces": {
+        "up": {
+          "texture": "#root"
+        },
+        "down": {
+          "texture": "#root"
+        },
+        "north": {
+          "texture": "#root"
+        },
+        "east": {
+          "texture": "#root"
+        },
+        "south": {
+          "texture": "#root"
+        },
+        "west": {
+          "texture": "#root"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        2,
+        10
+      ],
+      "to": [
+        9,
+        7,
+        14
+      ],
+      "faces": {
+        "up": {
+          "texture": "#root"
+        },
+        "down": {
+          "texture": "#root"
+        },
+        "north": {
+          "texture": "#root"
+        },
+        "east": {
+          "texture": "#root"
+        },
+        "south": {
+          "texture": "#root"
+        },
+        "west": {
+          "texture": "#root"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        2,
+        2
+      ],
+      "to": [
+        9,
+        7,
+        6
+      ],
+      "faces": {
+        "up": {
+          "texture": "#root"
+        },
+        "down": {
+          "texture": "#root"
+        },
+        "north": {
+          "texture": "#root"
+        },
+        "east": {
+          "texture": "#root"
+        },
+        "south": {
+          "texture": "#root"
+        },
+        "west": {
+          "texture": "#root"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        8,
+        7
+      ],
+      "to": [
+        9,
+        13,
+        9
+      ],
+      "faces": {
+        "up": {
+          "texture": "#root"
+        },
+        "down": {
+          "texture": "#root"
+        },
+        "north": {
+          "texture": "#root"
+        },
+        "east": {
+          "texture": "#root"
+        },
+        "south": {
+          "texture": "#root"
+        },
+        "west": {
+          "texture": "#root"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/window_grille",
+  "display": {
+    "gui": {
+      "rotation": [
+        11,
+        158,
+        0
+      ],
+      "translation": [
+        -2.11,
+        -0.996,
+        0
+      ],
+      "scale": [
+        0.8046,
+        0.8046,
+        0.8046
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,repaired=false": {
+      "model": "mythology_olenchik:block/vorit_zaslony"
+    },
+    "facing=north,repaired=true": {
+      "model": "mythology_olenchik:block/vorit_zaslony_repaired"
+    },
+    "facing=east,repaired=false": {
+      "model": "mythology_olenchik:block/vorit_zaslony",
+      "y": 90
+    },
+    "facing=east,repaired=true": {
+      "model": "mythology_olenchik:block/vorit_zaslony_repaired",
+      "y": 90
+    },
+    "facing=south,repaired=false": {
+      "model": "mythology_olenchik:block/vorit_zaslony",
+      "y": 180
+    },
+    "facing=south,repaired=true": {
+      "model": "mythology_olenchik:block/vorit_zaslony_repaired",
+      "y": 180
+    },
+    "facing=west,repaired=false": {
+      "model": "mythology_olenchik:block/vorit_zaslony",
+      "y": 270
+    },
+    "facing=west,repaired=true": {
+      "model": "mythology_olenchik:block/vorit_zaslony_repaired",
+      "y": 270
+    }
+  }
+}

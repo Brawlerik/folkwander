@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/balia",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.0,
+        2.267,
+        0
+      ],
+      "scale": [
+        0.6546,
+        0.6546,
+        0.6546
+      ]
+    }
+  }
+}

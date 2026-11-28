@@ -1,0 +1,79 @@
+{
+  "variants": {
+    "facing=north,shape=closed": {
+      "model": "mythology_olenchik:block/city_gate_closed"
+    },
+    "facing=north,shape=open_left": {
+      "model": "mythology_olenchik:block/city_gate_open_left"
+    },
+    "facing=north,shape=open_right": {
+      "model": "mythology_olenchik:block/city_gate_open_right"
+    },
+    "facing=north,shape=half_left": {
+      "model": "mythology_olenchik:block/city_gate_half_left"
+    },
+    "facing=north,shape=half_right": {
+      "model": "mythology_olenchik:block/city_gate_half_right"
+    },
+    "facing=east,shape=closed": {
+      "model": "mythology_olenchik:block/city_gate_closed",
+      "y": 90
+    },
+    "facing=east,shape=open_left": {
+      "model": "mythology_olenchik:block/city_gate_open_left",
+      "y": 90
+    },
+    "facing=east,shape=open_right": {
+      "model": "mythology_olenchik:block/city_gate_open_right",
+      "y": 90
+    },
+    "facing=east,shape=half_left": {
+      "model": "mythology_olenchik:block/city_gate_half_left",
+      "y": 90
+    },
+    "facing=east,shape=half_right": {
+      "model": "mythology_olenchik:block/city_gate_half_right",
+      "y": 90
+    },
+    "facing=south,shape=closed": {
+      "model": "mythology_olenchik:block/city_gate_closed",
+      "y": 180
+    },
+    "facing=south,shape=open_left": {
+      "model": "mythology_olenchik:block/city_gate_open_left",
+      "y": 180
+    },
+    "facing=south,shape=open_right": {
+      "model": "mythology_olenchik:block/city_gate_open_right",
+      "y": 180
+    },
+    "facing=south,shape=half_left": {
+      "model": "mythology_olenchik:block/city_gate_half_left",
+      "y": 180
+    },
+    "facing=south,shape=half_right": {
+      "model": "mythology_olenchik:block/city_gate_half_right",
+      "y": 180
+    },
+    "facing=west,shape=closed": {
+      "model": "mythology_olenchik:block/city_gate_closed",
+      "y": 270
+    },
+    "facing=west,shape=open_left": {
+      "model": "mythology_olenchik:block/city_gate_open_left",
+      "y": 270
+    },
+    "facing=west,shape=open_right": {
+      "model": "mythology_olenchik:block/city_gate_open_right",
+      "y": 270
+    },
+    "facing=west,shape=half_left": {
+      "model": "mythology_olenchik:block/city_gate_half_left",
+      "y": 270
+    },
+    "facing=west,shape=half_right": {
+      "model": "mythology_olenchik:block/city_gate_half_right",
+      "y": 270
+    }
+  }
+}

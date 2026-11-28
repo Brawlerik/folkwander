@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mythology_olenchik:block/horseshoe"
+    },
+    "facing=east": {
+      "model": "mythology_olenchik:block/horseshoe",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mythology_olenchik:block/horseshoe",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mythology_olenchik:block/horseshoe",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/bunting",
+  "display": {
+    "gui": {
+      "rotation": [
+        11,
+        158,
+        0
+      ],
+      "translation": [
+        -0.0,
+        -4.09,
+        0
+      ],
+      "scale": [
+        0.912,
+        0.912,
+        0.912
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/crop",
+  "render_type": "cutout",
+  "textures": {
+    "crop": "mythology_olenchik:block/decor/grape_crop_stage1"
+  }
+}

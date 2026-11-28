@@ -1,0 +1,77 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "dwood": "mythology_olenchik:block/decor/dwood",
+  "particle": "mythology_olenchik:block/decor/wood"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    0,
+    1
+   ],
+   "to": [
+    3,
+    11,
+    3
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      5,
+      3,
+      16
+     ],
+     "texture": "#dwood"
+    },
+    "south": {
+     "uv": [
+      1,
+      5,
+      3,
+      16
+     ],
+     "texture": "#dwood"
+    },
+    "east": {
+     "uv": [
+      1,
+      5,
+      3,
+      16
+     ],
+     "texture": "#dwood"
+    },
+    "west": {
+     "uv": [
+      1,
+      5,
+      3,
+      16
+     ],
+     "texture": "#dwood"
+    },
+    "up": {
+     "uv": [
+      1,
+      1,
+      3,
+      3
+     ],
+     "texture": "#dwood"
+    },
+    "down": {
+     "uv": [
+      1,
+      1,
+      3,
+      3
+     ],
+     "texture": "#dwood"
+    }
+   }
+  }
+ ]
+}

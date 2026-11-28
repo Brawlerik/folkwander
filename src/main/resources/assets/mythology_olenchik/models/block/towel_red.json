@@ -1,0 +1,42 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "t": "mythology_olenchik:block/towel_red",
+    "particle": "mythology_olenchik:block/towel_red"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        0,
+        15.5
+      ],
+      "to": [
+        12,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#t"
+        },
+        "south": {
+          "uv": [
+            12,
+            0,
+            4,
+            16
+          ],
+          "texture": "#t"
+        }
+      }
+    }
+  ]
+}

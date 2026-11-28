@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/wall_niche",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        3.089,
+        -1.334,
+        0
+      ],
+      "scale": [
+        0.7942,
+        0.7942,
+        0.7942
+      ]
+    }
+  }
+}

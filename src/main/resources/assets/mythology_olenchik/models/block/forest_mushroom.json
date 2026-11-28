@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "mythology_olenchik:block/mushoom",
+    "particle": "mythology_olenchik:block/mushoom"
+  },
+  "render_type": "cutout"
+}

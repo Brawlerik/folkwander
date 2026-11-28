@@ -1,0 +1,124 @@
+{
+ "variants": {
+  "bees=true,facing=north,honey=0": {
+   "model": "mythology_olenchik:block/vulyk_h0"
+  },
+  "bees=false,facing=north,honey=0": {
+   "model": "mythology_olenchik:block/vulyk_h0"
+  },
+  "bees=true,facing=north,honey=1": {
+   "model": "mythology_olenchik:block/vulyk_h1"
+  },
+  "bees=false,facing=north,honey=1": {
+   "model": "mythology_olenchik:block/vulyk_h1"
+  },
+  "bees=true,facing=north,honey=2": {
+   "model": "mythology_olenchik:block/vulyk_h2"
+  },
+  "bees=false,facing=north,honey=2": {
+   "model": "mythology_olenchik:block/vulyk_h2"
+  },
+  "bees=true,facing=north,honey=3": {
+   "model": "mythology_olenchik:block/vulyk_h3"
+  },
+  "bees=false,facing=north,honey=3": {
+   "model": "mythology_olenchik:block/vulyk_h3"
+  },
+  "bees=true,facing=east,honey=0": {
+   "model": "mythology_olenchik:block/vulyk_h0",
+   "y": 90
+  },
+  "bees=false,facing=east,honey=0": {
+   "model": "mythology_olenchik:block/vulyk_h0",
+   "y": 90
+  },
+  "bees=true,facing=east,honey=1": {
+   "model": "mythology_olenchik:block/vulyk_h1",
+   "y": 90
+  },
+  "bees=false,facing=east,honey=1": {
+   "model": "mythology_olenchik:block/vulyk_h1",
+   "y": 90
+  },
+  "bees=true,facing=east,honey=2": {
+   "model": "mythology_olenchik:block/vulyk_h2",
+   "y": 90
+  },
+  "bees=false,facing=east,honey=2": {
+   "model": "mythology_olenchik:block/vulyk_h2",
+   "y": 90
+  },
+  "bees=true,facing=east,honey=3": {
+   "model": "mythology_olenchik:block/vulyk_h3",
+   "y": 90
+  },
+  "bees=false,facing=east,honey=3": {
+   "model": "mythology_olenchik:block/vulyk_h3",
+   "y": 90
+  },
+  "bees=true,facing=south,honey=0": {
+   "model": "mythology_olenchik:block/vulyk_h0",
+   "y": 180
+  },
+  "bees=false,facing=south,honey=0": {
+   "model": "mythology_olenchik:block/vulyk_h0",
+   "y": 180
+  },
+  "bees=true,facing=south,honey=1": {
+   "model": "mythology_olenchik:block/vulyk_h1",
+   "y": 180
+  },
+  "bees=false,facing=south,honey=1": {
+   "model": "mythology_olenchik:block/vulyk_h1",
+   "y": 180
+  },
+  "bees=true,facing=south,honey=2": {
+   "model": "mythology_olenchik:block/vulyk_h2",
+   "y": 180
+  },
+  "bees=false,facing=south,honey=2": {
+   "model": "mythology_olenchik:block/vulyk_h2",
+   "y": 180
+  },
+  "bees=true,facing=south,honey=3": {
+   "model": "mythology_olenchik:block/vulyk_h3",
+   "y": 180
+  },
+  "bees=false,facing=south,honey=3": {
+   "model": "mythology_olenchik:block/vulyk_h3",
+   "y": 180
+  },
+  "bees=true,facing=west,honey=0": {
+   "model": "mythology_olenchik:block/vulyk_h0",
+   "y": 270
+  },
+  "bees=false,facing=west,honey=0": {
+   "model": "mythology_olenchik:block/vulyk_h0",
+   "y": 270
+  },
+  "bees=true,facing=west,honey=1": {
+   "model": "mythology_olenchik:block/vulyk_h1",
+   "y": 270
+  },
+  "bees=false,facing=west,honey=1": {
+   "model": "mythology_olenchik:block/vulyk_h1",
+   "y": 270
+  },
+  "bees=true,facing=west,honey=2": {
+   "model": "mythology_olenchik:block/vulyk_h2",
+   "y": 270
+  },
+  "bees=false,facing=west,honey=2": {
+   "model": "mythology_olenchik:block/vulyk_h2",
+   "y": 270
+  },
+  "bees=true,facing=west,honey=3": {
+   "model": "mythology_olenchik:block/vulyk_h3",
+   "y": 270
+  },
+  "bees=false,facing=west,honey=3": {
+   "model": "mythology_olenchik:block/vulyk_h3",
+   "y": 270
+  }
+ }
+}

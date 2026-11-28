@@ -1,0 +1,106 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "hay": "mythology_olenchik:block/decor/hay",
+  "wood": "mythology_olenchik:block/decor/wood",
+  "particle": "mythology_olenchik:block/decor/hay"
+ },
+ "elements": [
+  {
+   "from": [
+    -4,
+    0,
+    2
+   ],
+   "to": [
+    20,
+    5,
+    14
+   ],
+   "faces": {
+    "north": {
+     "texture": "#hay"
+    },
+    "south": {
+     "texture": "#hay"
+    },
+    "east": {
+     "texture": "#hay"
+    },
+    "west": {
+     "texture": "#hay"
+    },
+    "up": {
+     "texture": "#hay"
+    },
+    "down": {
+     "texture": "#hay"
+    }
+   }
+  },
+  {
+   "from": [
+    -3,
+    5,
+    4
+   ],
+   "to": [
+    19,
+    8,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#hay"
+    },
+    "south": {
+     "texture": "#hay"
+    },
+    "east": {
+     "texture": "#hay"
+    },
+    "west": {
+     "texture": "#hay"
+    },
+    "up": {
+     "texture": "#hay"
+    },
+    "down": {
+     "texture": "#hay"
+    }
+   }
+  },
+  {
+   "from": [
+    -4,
+    8,
+    7.5
+   ],
+   "to": [
+    20,
+    9,
+    8.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#wood"
+    },
+    "south": {
+     "texture": "#wood"
+    },
+    "east": {
+     "texture": "#wood"
+    },
+    "west": {
+     "texture": "#wood"
+    },
+    "up": {
+     "texture": "#wood"
+    },
+    "down": {
+     "texture": "#wood"
+    }
+   }
+  }
+ ]
+}

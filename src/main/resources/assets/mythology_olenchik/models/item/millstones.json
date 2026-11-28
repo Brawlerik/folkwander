@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/millstones_0",
+  "display": {
+    "gui": {
+      "rotation": [
+        19,
+        214,
+        0
+      ],
+      "translation": [
+        -0.0,
+        -2.511,
+        0
+      ],
+      "scale": [
+        0.4045,
+        0.4045,
+        0.4045
+      ]
+    }
+  }
+}

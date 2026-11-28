@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "mythology_olenchik:boroshno"
+    },
+    {
+      "item": "mythology_olenchik:tertyi_mak"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:egg"
+    }
+  ],
+  "result": {
+    "item": "mythology_olenchik:makivnyk",
+    "count": 1
+  }
+}

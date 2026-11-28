@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/pond_reeds",
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        150,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    }
+  }
+}

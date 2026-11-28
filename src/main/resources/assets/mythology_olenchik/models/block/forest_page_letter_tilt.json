@@ -1,0 +1,54 @@
+{
+ "parent": "minecraft:block/block",
+ "ambientocclusion": false,
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "page": "mythology_olenchik:block/forest_page_letter",
+  "stone": "minecraft:block/cobblestone",
+  "particle": "mythology_olenchik:block/forest_page_letter"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    0.02,
+    3
+   ],
+   "to": [
+    14,
+    0.3,
+    13
+   ],
+   "shade": false,
+   "faces": {
+    "up": {
+     "uv": [
+      2,
+      3,
+      14,
+      13
+     ],
+     "texture": "#page"
+    },
+    "down": {
+     "uv": [
+      2,
+      3,
+      14,
+      13
+     ],
+     "texture": "#page"
+    }
+   },
+   "rotation": {
+    "angle": 22.5,
+    "axis": "y",
+    "origin": [
+     8,
+     0,
+     8
+    ]
+   }
+  }
+ ]
+}

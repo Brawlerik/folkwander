@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/fountain_statue",
+  "display": {
+    "gui": {
+      "rotation": [
+        11,
+        158,
+        0
+      ],
+      "translation": [
+        -0.185,
+        -3.093,
+        0
+      ],
+      "scale": [
+        0.4246,
+        0.4246,
+        0.4246
+      ]
+    }
+  }
+}

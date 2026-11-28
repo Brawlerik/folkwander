@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "mythology_olenchik:corn_crop",
+    "mythology_olenchik:sunflower_crop",
+    "mythology_olenchik:poppy_crop",
+    "mythology_olenchik:tobacco_crop",
+    "mythology_olenchik:grape_crop",
+    "mythology_olenchik:hops_crop"
+  ]
+}

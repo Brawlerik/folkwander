@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:sugar_cane"
+    }
+  },
+  "result": {
+    "item": "mythology_olenchik:reed_thatch",
+    "count": 2
+  }
+}

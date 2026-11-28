@@ -1,0 +1,146 @@
+{
+  "parent": "block/block",
+  "render_type": "cutout",
+  "textures": {
+    "dwood": "mythology_olenchik:block/decor/dwood",
+    "particle": "mythology_olenchik:block/decor/dwood"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        6,
+        6
+      ],
+      "to": [
+        10,
+        10,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ],
+          "texture": "#dwood"
+        },
+        "south": {
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ],
+          "texture": "#dwood"
+        },
+        "east": {
+          "uv": [
+            6,
+            6,
+            16,
+            10
+          ],
+          "texture": "#dwood"
+        },
+        "west": {
+          "uv": [
+            6,
+            6,
+            16,
+            10
+          ],
+          "texture": "#dwood"
+        },
+        "up": {
+          "uv": [
+            6,
+            6,
+            10,
+            16
+          ],
+          "texture": "#dwood"
+        },
+        "down": {
+          "uv": [
+            6,
+            6,
+            10,
+            16
+          ],
+          "texture": "#dwood"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        7,
+        3
+      ],
+      "to": [
+        9,
+        9,
+        6
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            7,
+            9,
+            9
+          ],
+          "texture": "#dwood"
+        },
+        "south": {
+          "uv": [
+            7,
+            7,
+            9,
+            9
+          ],
+          "texture": "#dwood"
+        },
+        "east": {
+          "uv": [
+            3,
+            7,
+            6,
+            9
+          ],
+          "texture": "#dwood"
+        },
+        "west": {
+          "uv": [
+            3,
+            7,
+            6,
+            9
+          ],
+          "texture": "#dwood"
+        },
+        "up": {
+          "uv": [
+            7,
+            3,
+            9,
+            6
+          ],
+          "texture": "#dwood"
+        },
+        "down": {
+          "uv": [
+            7,
+            3,
+            9,
+            6
+          ],
+          "texture": "#dwood"
+        }
+      }
+    }
+  ]
+}

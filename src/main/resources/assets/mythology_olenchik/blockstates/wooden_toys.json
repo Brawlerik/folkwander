@@ -1,0 +1,244 @@
+{
+ "variants": {
+  "facing=north,frame=0,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_0"
+  },
+  "facing=north,frame=1,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_1"
+  },
+  "facing=north,frame=2,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_2"
+  },
+  "facing=north,frame=3,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_3"
+  },
+  "facing=north,frame=0,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_0"
+  },
+  "facing=north,frame=1,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_1"
+  },
+  "facing=north,frame=2,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_2"
+  },
+  "facing=north,frame=3,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_3"
+  },
+  "facing=north,frame=0,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_0"
+  },
+  "facing=north,frame=1,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_1"
+  },
+  "facing=north,frame=2,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_2"
+  },
+  "facing=north,frame=3,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_3"
+  },
+  "facing=north,frame=0,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_0"
+  },
+  "facing=north,frame=1,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_1"
+  },
+  "facing=north,frame=2,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_2"
+  },
+  "facing=north,frame=3,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_3"
+  },
+  "facing=east,frame=0,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_0",
+   "y": 90
+  },
+  "facing=east,frame=1,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_1",
+   "y": 90
+  },
+  "facing=east,frame=2,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_2",
+   "y": 90
+  },
+  "facing=east,frame=3,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_3",
+   "y": 90
+  },
+  "facing=east,frame=0,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_0",
+   "y": 90
+  },
+  "facing=east,frame=1,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_1",
+   "y": 90
+  },
+  "facing=east,frame=2,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_2",
+   "y": 90
+  },
+  "facing=east,frame=3,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_3",
+   "y": 90
+  },
+  "facing=east,frame=0,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_0",
+   "y": 90
+  },
+  "facing=east,frame=1,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_1",
+   "y": 90
+  },
+  "facing=east,frame=2,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_2",
+   "y": 90
+  },
+  "facing=east,frame=3,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_3",
+   "y": 90
+  },
+  "facing=east,frame=0,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_0",
+   "y": 90
+  },
+  "facing=east,frame=1,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_1",
+   "y": 90
+  },
+  "facing=east,frame=2,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_2",
+   "y": 90
+  },
+  "facing=east,frame=3,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_3",
+   "y": 90
+  },
+  "facing=south,frame=0,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_0",
+   "y": 180
+  },
+  "facing=south,frame=1,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_1",
+   "y": 180
+  },
+  "facing=south,frame=2,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_2",
+   "y": 180
+  },
+  "facing=south,frame=3,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_3",
+   "y": 180
+  },
+  "facing=south,frame=0,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_0",
+   "y": 180
+  },
+  "facing=south,frame=1,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_1",
+   "y": 180
+  },
+  "facing=south,frame=2,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_2",
+   "y": 180
+  },
+  "facing=south,frame=3,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_3",
+   "y": 180
+  },
+  "facing=south,frame=0,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_0",
+   "y": 180
+  },
+  "facing=south,frame=1,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_1",
+   "y": 180
+  },
+  "facing=south,frame=2,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_2",
+   "y": 180
+  },
+  "facing=south,frame=3,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_3",
+   "y": 180
+  },
+  "facing=south,frame=0,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_0",
+   "y": 180
+  },
+  "facing=south,frame=1,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_1",
+   "y": 180
+  },
+  "facing=south,frame=2,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_2",
+   "y": 180
+  },
+  "facing=south,frame=3,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_3",
+   "y": 180
+  },
+  "facing=west,frame=0,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_0",
+   "y": 270
+  },
+  "facing=west,frame=1,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_1",
+   "y": 270
+  },
+  "facing=west,frame=2,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_2",
+   "y": 270
+  },
+  "facing=west,frame=3,kind=0": {
+   "model": "mythology_olenchik:block/wooden_toys_0_3",
+   "y": 270
+  },
+  "facing=west,frame=0,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_0",
+   "y": 270
+  },
+  "facing=west,frame=1,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_1",
+   "y": 270
+  },
+  "facing=west,frame=2,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_2",
+   "y": 270
+  },
+  "facing=west,frame=3,kind=1": {
+   "model": "mythology_olenchik:block/wooden_toys_1_3",
+   "y": 270
+  },
+  "facing=west,frame=0,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_0",
+   "y": 270
+  },
+  "facing=west,frame=1,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_1",
+   "y": 270
+  },
+  "facing=west,frame=2,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_2",
+   "y": 270
+  },
+  "facing=west,frame=3,kind=2": {
+   "model": "mythology_olenchik:block/wooden_toys_2_3",
+   "y": 270
+  },
+  "facing=west,frame=0,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_0",
+   "y": 270
+  },
+  "facing=west,frame=1,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_1",
+   "y": 270
+  },
+  "facing=west,frame=2,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_2",
+   "y": 270
+  },
+  "facing=west,frame=3,kind=3": {
+   "model": "mythology_olenchik:block/wooden_toys_3_3",
+   "y": 270
+  }
+ }
+}

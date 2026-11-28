@@ -1,0 +1,82 @@
+{
+  "parent": "block/block",
+  "render_type": "cutout",
+  "textures": {
+    "bark": "mythology_olenchik:block/decor/bark",
+    "fstone": "mythology_olenchik:block/decor/fstone",
+    "pole": "mythology_olenchik:block/decor/pole",
+    "wood": "mythology_olenchik:block/decor/wood",
+    "iron": "mythology_olenchik:block/decor/iron",
+    "particle": "mythology_olenchik:block/decor/bark"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        0,
+        7
+      ],
+      "to": [
+        9,
+        16,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            0,
+            8.5,
+            16
+          ],
+          "texture": "#pole"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            0,
+            8.5,
+            16
+          ],
+          "texture": "#pole"
+        },
+        "east": {
+          "uv": [
+            2,
+            0,
+            3,
+            16
+          ],
+          "texture": "#pole"
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            3,
+            16
+          ],
+          "texture": "#pole"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            2,
+            8.5,
+            3
+          ],
+          "texture": "#pole"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            2,
+            8.5,
+            3
+          ],
+          "texture": "#pole"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "sources": [
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_1"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_2"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_3"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_4"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_5"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_6"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_7"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_8"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_9"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_10"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_11"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_12"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_13"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_14"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x2_15"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_1"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_2"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_3"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_4"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_5"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_6"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_7"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_8"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_9"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_10"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_11"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_12"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_13"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_14"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_2x2_15"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_1"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_10"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_11"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_12"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_13"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_14"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_15"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_2"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_3"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_4"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_5"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_6"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_7"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_8"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/big_icon_1x1_9"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/wall_poster_0_0"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/wall_poster_0_1"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/wall_poster_0_2"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/wall_poster_0_3"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/wall_poster_0_4"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/wall_poster_0_5"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/wall_poster_1_0"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/wall_poster_1_1"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/wall_poster_1_2"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/wall_poster_1_3"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/wall_poster_1_4"
+    },
+    {
+      "type": "single",
+      "resource": "mythology_olenchik:painting/wall_poster_1_5"
+    }
+  ]
+}

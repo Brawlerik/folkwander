@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B B",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "mythology_olenchik:pich"
+    }
+  },
+  "result": {
+    "item": "mythology_olenchik:dymar",
+    "count": 2
+  }
+}

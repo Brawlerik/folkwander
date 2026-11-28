@@ -1,0 +1,90 @@
+{
+  "parent": "mythology_olenchik:block/rug/0_single",
+  "display": {
+    "gui": {
+      "rotation": [
+        61,
+        221,
+        0
+      ],
+      "translation": [
+        -0.0,
+        2.207,
+        0
+      ],
+      "scale": [
+        0.6069,
+        0.6069,
+        0.6069
+      ]
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "mythology_olenchik:rug_pattern": 1
+      },
+      "model": "mythology_olenchik:item/icon/rug_1"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:rug_pattern": 2
+      },
+      "model": "mythology_olenchik:item/icon/rug_2"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:rug_pattern": 3
+      },
+      "model": "mythology_olenchik:item/icon/rug_3"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:rug_pattern": 4
+      },
+      "model": "mythology_olenchik:item/icon/rug_4"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:rug_pattern": 5
+      },
+      "model": "mythology_olenchik:item/icon/rug_5"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:rug_pattern": 6
+      },
+      "model": "mythology_olenchik:item/icon/rug_6"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:rug_pattern": 7
+      },
+      "model": "mythology_olenchik:item/icon/rug_7"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:rug_pattern": 8
+      },
+      "model": "mythology_olenchik:item/icon/rug_8"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:rug_pattern": 9
+      },
+      "model": "mythology_olenchik:item/icon/rug_9"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:rug_pattern": 10
+      },
+      "model": "mythology_olenchik:item/icon/rug_10"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:rug_pattern": 11
+      },
+      "model": "mythology_olenchik:item/icon/rug_11"
+    }
+  ]
+}

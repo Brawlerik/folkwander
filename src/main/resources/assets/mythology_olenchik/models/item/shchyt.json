@@ -1,0 +1,4 @@
+{
+  "parent": "item/generated",
+  "textures": {"layer0": "mythology_olenchik:item/shchyt_hook"}
+}

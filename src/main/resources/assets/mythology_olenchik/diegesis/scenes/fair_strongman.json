@@ -1,0 +1,51 @@
+{
+  "camera": {
+    "position": [
+      18.5,
+      38.9,
+      -31.1
+    ],
+    "target": [
+      8,
+      29,
+      8
+    ],
+    "fov": 50,
+    "transition": 0.7
+  },
+  "idle_visible": false,
+  "interface": {
+    "inventory_panel": false,
+    "hide_hud": true,
+    "hide_chat": true
+  },
+  "nodes": [
+    {
+      "id": "hammer",
+      "pos": [
+        11,
+        2,
+        4.5
+      ],
+      "collider": {
+        "from": [
+          -5,
+          0,
+          -16
+        ],
+        "to": [
+          5,
+          17,
+          5
+        ]
+      }
+    }
+  ],
+  "clear_view": {
+    "entities": false,
+    "particles": true,
+    "radius": 16,
+    "soft": 12,
+    "blocks": true
+  }
+}

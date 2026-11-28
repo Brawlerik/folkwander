@@ -1,0 +1,124 @@
+{
+  "camera": {
+    "position": [
+      8,
+      21,
+      -12
+    ],
+    "target": [
+      7,
+      3,
+      8
+    ],
+    "fov": 38,
+    "transition": 0.46,
+    "neighbors": {
+      "enabled": false
+    }
+  },
+  "idle_visible": false,
+  "interface": {
+    "inventory_panel": false,
+    "hide_hud": true,
+    "hide_chat": true,
+    "hide_player": true,
+    "highlight_color": "#44FFE8B6"
+  },
+  "clear_view": {
+    "entities": false,
+    "particles": false,
+    "radius": 10,
+    "soft": 6,
+    "blocks": true
+  },
+  "nodes": [
+    {
+      "id": "bowl",
+      "pos": [
+        8,
+        0,
+        8
+      ]
+    },
+    {
+      "id": "source",
+      "pos": [
+        2,
+        0.35,
+        6.4
+      ],
+      "collider": {
+        "from": [
+          -1.2,
+          -0.35,
+          -1.15
+        ],
+        "to": [
+          1.2,
+          2.05,
+          1.15
+        ]
+      },
+      "tooltip": "mortar.mythology_olenchik.load"
+    },
+    {
+      "id": "contents",
+      "pos": [
+        8,
+        0,
+        8
+      ]
+    },
+    {
+      "id": "pestle",
+      "pos": [
+        8,
+        0,
+        8
+      ]
+    },
+    {
+      "id": "grind",
+      "pos": [
+        8,
+        2.8,
+        8
+      ],
+      "collider": {
+        "from": [
+          -3.1,
+          -1.2,
+          -3.1
+        ],
+        "to": [
+          3.1,
+          5,
+          3.1
+        ]
+      },
+      "strokes": true,
+      "tooltip": "mortar.mythology_olenchik.grind"
+    },
+    {
+      "id": "collect",
+      "pos": [
+        8,
+        3.2,
+        8
+      ],
+      "collider": {
+        "from": [
+          -2.45,
+          -0.85,
+          -2.45
+        ],
+        "to": [
+          2.45,
+          1.1,
+          2.45
+        ]
+      },
+      "tooltip": "mortar.mythology_olenchik.collect"
+    }
+  ]
+}

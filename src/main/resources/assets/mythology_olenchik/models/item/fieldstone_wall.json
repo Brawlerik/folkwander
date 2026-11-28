@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/fieldstone_wall_inventory",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        135,
+        0
+      ],
+      "translation": [
+        -0.0,
+        0.353,
+        0
+      ],
+      "scale": [
+        0.6659,
+        0.6659,
+        0.6659
+      ]
+    }
+  }
+}

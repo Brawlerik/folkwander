@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/bread_tray",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.0,
+        4.076,
+        0
+      ],
+      "scale": [
+        0.7452,
+        0.7452,
+        0.7452
+      ]
+    }
+  }
+}

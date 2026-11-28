@@ -1,0 +1,588 @@
+{
+  "mod_elements": [
+    {
+      "name": "Domovyk",
+      "type": "livingentity",
+      "sortid": 2,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "domovyk",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/mythology_olenchik/models/item/domovyk_spawn_egg.json",
+          "src/main/java/net/mcreator/mythologyolenchik/client/renderer/DomovykRenderer.java",
+          "src/main/java/net/mcreator/mythologyolenchik/entity/DomovykEntity.java",
+          "src/main/java/net/mcreator/mythologyolenchik/client/model/DomovykModel.java",
+          "src/main/java/net/mcreator/mythologyolenchik/client/model/DomovykAnimations.java"
+        ]
+      }
+    },
+    {
+      "name": "SummonDomovyk",
+      "type": "procedure",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "summon_domovyk",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/mythologyolenchik/procedures/SummonDomovykProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RitualObject",
+      "type": "block",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "ritual_object",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/mythology_olenchik/blockstates/ritual_object.json",
+          "src/main/resources/assets/mythology_olenchik/models/item/ritual_object.json",
+          "src/main/resources/assets/mythology_olenchik/models/block/ritual_object.json",
+          "src/main/java/net/mcreator/mythologyolenchik/block/RitualObjectBlock.java",
+          "src/main/resources/data/mythology_olenchik/loot_tables/blocks/ritual_object.json"
+        ]
+      }
+    },
+    {
+      "name": "ForestMushroom",
+      "type": "block",
+      "sortid": 5,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "forest_mushroom",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/mythology_olenchik/blockstates/forest_mushroom.json",
+          "src/main/resources/assets/mythology_olenchik/models/block/forest_mushroom.json",
+          "src/main/java/net/mcreator/mythologyolenchik/block/ForestMushroomBlock.java",
+          "src/main/resources/assets/mythology_olenchik/models/item/forest_mushroom.json",
+          "src/main/resources/data/mythology_olenchik/loot_tables/blocks/forest_mushroom.json"
+        ]
+      }
+    },
+    {
+      "name": "Stupa",
+      "type": "item",
+      "sortid": 6,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "stupa",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/mythologyolenchik/item/StupaItem.java",
+          "src/main/resources/assets/mythology_olenchik/models/item/stupa.json"
+        ]
+      }
+    },
+    {
+      "name": "WoodenPipe",
+      "type": "item",
+      "sortid": 7,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "wooden_pipe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/mythologyolenchik/item/WoodenPipeItem.java",
+          "src/main/resources/assets/mythology_olenchik/models/item/wooden_pipe.json"
+        ]
+      }
+    },
+    {
+      "name": "GroundMushroom",
+      "type": "item",
+      "sortid": 8,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "ground_mushroom",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/mythologyolenchik/item/GroundMushroomItem.java",
+          "src/main/resources/assets/mythology_olenchik/models/item/ground_mushroom.json"
+        ]
+      }
+    },
+    {
+      "name": "PackedPipe",
+      "type": "item",
+      "sortid": 9,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "packed_pipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/mythology_olenchik/models/item/packed_pipe.json",
+          "src/main/java/net/mcreator/mythologyolenchik/item/PackedPipeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "StupaProcessing",
+      "type": "procedure",
+      "sortid": 10,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "stupa_processing",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/mythologyolenchik/procedures/StupaProcessingProcedure.java"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "name": "Zapravlena",
+      "type": "recipe",
+      "sortid": 11,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zapravlena",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/mythology_olenchik/recipes/zapravlena.json"
+        ]
+      }
+    },
+    {
+      "name": "Lulka",
+      "type": "recipe",
+      "sortid": 12,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lulka",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/mythology_olenchik/recipes/lulka.json"
+        ]
+      }
+    },
+    {
+      "name": "Stupka",
+      "type": "recipe",
+      "sortid": 13,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stupka",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/mythology_olenchik/recipes/stupka.json"
+        ]
+      }
+    },
+    {
+      "name": "DomovykDialogue",
+      "type": "gui",
+      "sortid": 14,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "domovyk_dialogue",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/mythologyolenchik/world/inventory/DomovykDialogueMenu.java",
+          "src/main/java/net/mcreator/mythologyolenchik/network/DomovykDialogueButtonMessage.java",
+          "src/main/java/net/mcreator/mythologyolenchik/client/gui/DomovykDialogueScreen.java"
+        ]
+      }
+    },
+    {
+      "name": "DomovykDialogueButton",
+      "type": "procedure",
+      "sortid": 18,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "domovyk_dialogue_button",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/mythologyolenchik/procedures/DomovykDialogueButtonProcedure.java"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "name": "DomovykNotes",
+      "type": "item",
+      "sortid": 19,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "domovyk_notes",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/mythologyolenchik/item/DomovykNotesItem.java",
+          "src/main/resources/assets/mythology_olenchik/models/item/domovyk_notes.json"
+        ]
+      }
+    },
+    {
+      "name": "RitualOffering",
+      "type": "recipe",
+      "sortid": 20,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ritual_offering",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/mythology_olenchik/recipes/ritual_offering.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "domovyk_chant_count",
+      "type": "number",
+      "scope": "player_lifetime",
+      "value": "0"
+    }
+  ],
+  "sound_elements": [],
+  "language_map": {
+    "en_us": {
+      "item.mythology_olenchik.trembita": "Trembita",
+      "block.mythology_olenchik.leaning_broom": "Broom",
+      "block.mythology_olenchik.mazanka": "Clay-Daubed Wall",
+      "block.mythology_olenchik.reed_thatch_stairs": "Reed Thatch Stairs",
+      "item.mythology_olenchik.broom": "Broom",
+      "block.mythology_olenchik.shingles_slab": "Wooden Shingles Slab",
+      "block.mythology_olenchik.corn_crop": "Corn",
+      "block.mythology_olenchik.mouse_hole": "Mouse Hole",
+      "block.mythology_olenchik.turf_roof_slab": "Turf Roof Slab",
+      "block.mythology_olenchik.clay_tiles": "Clay Roof Tiles",
+      "block.mythology_olenchik.rybalska_sitka": "Fishing Net",
+      "block.mythology_olenchik.towel_gold": "Golden Embroidered Towel",
+      "block.mythology_olenchik.hut_heart": "Hut on Chicken Legs (heart)",
+      "block.mythology_olenchik.lava": "Bench",
+      "item.mythology_olenchik.wooden_pipe": "Wooden Pipe",
+      "block.mythology_olenchik.midnyi_posud": "Copper Dishes",
+      "item.mythology_olenchik.mouse_spawn_egg": "Mouse Spawn Egg",
+      "block.mythology_olenchik.windmill_sails": "Windmill Sails",
+      "block.mythology_olenchik.horshchyky": "Clay Pots",
+      "item.mythology_olenchik.hut_small": "One-Legged Hut",
+      "block.mythology_olenchik.kylym_blue": "Blue Kilim Rug",
+      "gui.mythology_olenchik.domovyk_dialogue.label_domovik": "Домовик",
+      "item.mythology_olenchik.ground_mushroom": "Ground Mushroom",
+      "entity.mythology_olenchik.seat": "Seat",
+      "block.mythology_olenchik.hut_leg": "Hut Leg",
+      "item.mythology_olenchik.kulish": "Kulish",
+      "item.mythology_olenchik.stupa": "Stupa",
+      "block.mythology_olenchik.sofra": "Low Table",
+      "block.mythology_olenchik.tobacco_crop": "Tobacco",
+      "item.mythology_olenchik.domovyk_spawn_egg": "Domovyk Spawn Egg",
+      "block.mythology_olenchik.mazanka_blue": "Blue Daubed Wall",
+      "block.mythology_olenchik.sunflower_crop": "Sunflower",
+      "item.mythology_olenchik.taranya": "Taranya",
+      "item.mythology_olenchik.moldy_bread": "Moldy Bread",
+      "item.mythology_olenchik.varenyky": "Varenyky",
+      "entity.mythology_olenchik.ox": "Ox",
+      "block.mythology_olenchik.reed_thatch": "Reed Thatch",
+      "block.mythology_olenchik.towel_green": "Green Embroidered Towel",
+      "block.mythology_olenchik.clay_tiles_slab": "Clay Roof Tiles Slab",
+      "block.mythology_olenchik.pich_chelo": "Stove Mouth",
+      "block.mythology_olenchik.stupa_dereviana": "Wooden Mortar",
+      "item.mythology_olenchik.sour_milk": "Sour Milk",
+      "block.mythology_olenchik.ritual_object": "Treat for the Domovyk",
+      "item.mythology_olenchik.hut_medium": "Hut on Chicken Legs",
+      "block.mythology_olenchik.kylym": "Kilim Rug",
+      "item.mythology_olenchik.skrypka": "Violin",
+      "block.mythology_olenchik.hlechyk": "Clay Jug",
+      "block.mythology_olenchik.dust": "Dust",
+      "item.mythology_olenchik.boroshno": "Flour",
+      "block.mythology_olenchik.leleche_hnizdo": "Stork Nest",
+      "block.mythology_olenchik.reed_thatch_slab": "Reed Thatch Slab",
+      "block.mythology_olenchik.hrazhda_gate": "Hutsul Gate",
+      "item.mythology_olenchik.packed_pipe": "Packed Pipe",
+      "block.mythology_olenchik.shingles_stairs": "Wooden Shingles Stairs",
+      "item.mythology_olenchik.sunflower_seeds": "Sunflower Seeds",
+      "item.mythology_olenchik.old_plan": "Old Plan",
+      "item.mythology_olenchik.domovyk_notes": "Herbalist's Notes",
+      "block.mythology_olenchik.sushylka": "Drying Rack",
+      "block.mythology_olenchik.towel_blue": "Blue Embroidered Towel",
+      "item.mythology_olenchik.kutia": "Kutia",
+      "block.mythology_olenchik.balia": "Wash Tub",
+      "block.mythology_olenchik.khrest": "Roadside Cross",
+      "item.mythology_olenchik.tobacco": "Tobacco Leaf",
+      "block.mythology_olenchik.fieldstone": "Fieldstone",
+      "item.mythology_olenchik.poppy_seeds": "Poppy Seeds",
+      "item.mythology_olenchik.medovukha": "Mead",
+      "block.mythology_olenchik.kolyska": "Cradle",
+      "block.mythology_olenchik.perelaz": "Stile",
+      "entity.mythology_olenchik.domovyk": "Domovyk",
+      "block.mythology_olenchik.shchyt": "Round Shield",
+      "item.mythology_olenchik.corn": "Corn Cob",
+      "block.mythology_olenchik.mysnyk": "Dish Shelf",
+      "item.mythology_olenchik.tertyi_mak": "Ground Poppy Seeds",
+      "entity.mythology_olenchik.chumak_cart": "Chumak Cart",
+      "item.mythology_olenchik.domovyk_lapot": "Bast Shoe with a Domovyk",
+      "block.mythology_olenchik.ikona": "Icon",
+      "block.mythology_olenchik.towel_black": "Black Embroidered Towel",
+      "item.mythology_olenchik.makivnyk": "Poppy Seed Roll",
+      "item.mythology_olenchik.elder_spawn_egg": "Wise Elder Spawn Egg",
+      "item.mythology_olenchik.hut_large": "Big Four-Legged Hut",
+      "entity.mythology_olenchik.hut_witch": "Hut Granny",
+      "block.mythology_olenchik.thatch": "Thatch",
+      "block.mythology_olenchik.rih": "Drinking Horns",
+      "block.mythology_olenchik.krosna": "Loom Frame",
+      "block.mythology_olenchik.vyalena_ryba": "Dried Fish",
+      "item.mythology_olenchik.ryazhanka": "Ryazhanka",
+      "block.mythology_olenchik.wattle_gate": "Wattle Gate",
+      "entity.mythology_olenchik.settler": "Settler",
+      "item.mythology_olenchik.kava": "Coffee",
+      "block.mythology_olenchik.turf_roof": "Turf Roof",
+      "item.mythology_olenchik.lira": "Hurdy-Gurdy",
+      "block.mythology_olenchik.poppy_crop": "Poppy",
+      "item.mythology_olenchik.kobza": "Kobza",
+      "item.mythology_olenchik.ox_spawn_egg": "Ox Spawn Egg",
+      "item.mythology_olenchik.aspen_stake": "Aspen Stake",
+      "item.mythology_olenchik.syr": "Farmer Cheese",
+      "item.mythology_olenchik.letter": "Letter",
+      "block.mythology_olenchik.makitra": "Makitra Bowl",
+      "item.mythology_olenchik.grapes": "Grapes",
+      "item.mythology_olenchik.salt": "Salt",
+      "block.mythology_olenchik.pryadka": "Spinning Wheel",
+      "block.mythology_olenchik.sani": "Sled",
+      "block.mythology_olenchik.hops_crop": "Hops",
+      "block.mythology_olenchik.minbar": "Minbar",
+      "block.mythology_olenchik.pole_fence": "Pole Fence",
+      "item.mythology_olenchik.ox": "Ox",
+      "block.mythology_olenchik.skrynia": "Dowry Chest",
+      "block.mythology_olenchik.horseshoe": "Horseshoe",
+      "item.mythology_olenchik.wreath": "Wreath",
+      "block.mythology_olenchik.old_lapot": "Old Bast Shoe",
+      "itemGroup.mythology_olenchik": "Olenchik's Mythology",
+      "block.mythology_olenchik.turf_roof_stairs": "Turf Roof Stairs",
+      "item.mythology_olenchik.borshch": "Borshch",
+      "block.mythology_olenchik.saman": "Saman Brick",
+      "block.mythology_olenchik.forest_mushroom": "Forest Mushroom",
+      "block.mythology_olenchik.zhuravel": "Well Sweep",
+      "entity.mythology_olenchik.chicken_hut": "Hut on Chicken Legs",
+      "block.mythology_olenchik.pich": "Stove Brick",
+      "block.mythology_olenchik.wattle_fence": "Wattle Fence",
+      "block.mythology_olenchik.painted_wall": "Painted Wall",
+      "block.mythology_olenchik.kamiana_baba": "Stone Idol",
+      "block.mythology_olenchik.grape_crop": "Grapevine",
+      "block.mythology_olenchik.notice_board": "Notice Board",
+      "item.mythology_olenchik.hops": "Hops",
+      "block.mythology_olenchik.fieldstone_wall": "Fieldstone Wall",
+      "item.mythology_olenchik.herb_bundle": "Herb Bundle",
+      "block.mythology_olenchik.shingles": "Wooden Shingles",
+      "item.mythology_olenchik.journal": "Elder's Notebook",
+      "entity.mythology_olenchik.elder": "Wise Elder",
+      "block.mythology_olenchik.sito": "Sieve",
+      "item.mythology_olenchik.shashlyk": "Shashlyk",
+      "item.mythology_olenchik.cart": "Chumak Cart",
+      "block.mythology_olenchik.pole_gate": "Pole Gate",
+      "block.mythology_olenchik.clay_tiles_stairs": "Clay Roof Tiles Stairs",
+      "block.mythology_olenchik.thatch_slab": "Thatch Slab",
+      "block.mythology_olenchik.vulyk": "Log Hive",
+      "item.mythology_olenchik.hut_boss": "Swamp Hut",
+      "entity.mythology_olenchik.thrown_house_item": "Thrown Crockery",
+      "block.mythology_olenchik.stih": "Haystack",
+      "block.mythology_olenchik.hut_ladder": "Hut Ladder",
+      "block.mythology_olenchik.mangal": "Mangal Brazier",
+      "entity.mythology_olenchik.mouse": "Mouse",
+      "block.mythology_olenchik.koromyslo": "Yoke",
+      "block.mythology_olenchik.palisade": "Palisade",
+      "block.mythology_olenchik.stil": "Table",
+      "block.mythology_olenchik.towel_red": "Red Embroidered Towel",
+      "block.mythology_olenchik.thatch_stairs": "Thatch Stairs",
+      "block.mythology_olenchik.dorohovkaz": "Signpost"
+    },
+    "uk_ua": {
+      "item.mythology_olenchik.trembita": "Трембіта",
+      "block.mythology_olenchik.leaning_broom": "Віник",
+      "block.mythology_olenchik.mazanka": "Мазанка",
+      "block.mythology_olenchik.reed_thatch_stairs": "Очеретяна стріха (сходинки)",
+      "item.mythology_olenchik.broom": "Віник",
+      "block.mythology_olenchik.shingles_slab": "Ґонт (плита)",
+      "block.mythology_olenchik.corn_crop": "Кукурудза",
+      "block.mythology_olenchik.mouse_hole": "Мишача нора",
+      "block.mythology_olenchik.turf_roof_slab": "Дерновий дах (плита)",
+      "block.mythology_olenchik.clay_tiles": "Черепиця",
+      "block.mythology_olenchik.rybalska_sitka": "Рибальська сітка",
+      "block.mythology_olenchik.towel_gold": "Рушник із золотою вишивкою",
+      "block.mythology_olenchik.hut_heart": "Серце хатинки на курячих ніжках",
+      "block.mythology_olenchik.lava": "Лава",
+      "item.mythology_olenchik.wooden_pipe": "Дерев'яна люлька",
+      "block.mythology_olenchik.midnyi_posud": "Мідний посуд",
+      "item.mythology_olenchik.mouse_spawn_egg": "Яйце виклику миші",
+      "block.mythology_olenchik.windmill_sails": "Крила вітряка",
+      "block.mythology_olenchik.horshchyky": "Горщики",
+      "item.mythology_olenchik.hut_small": "Хатинка на одній нозі",
+      "block.mythology_olenchik.kylym_blue": "Синій килим",
+      "gui.mythology_olenchik.domovyk_dialogue.label_domovik": "Домовик",
+      "item.mythology_olenchik.ground_mushroom": "Перетерті гриби",
+      "entity.mythology_olenchik.seat": "Сидіння",
+      "block.mythology_olenchik.hut_leg": "Нога хати",
+      "item.mythology_olenchik.kulish": "Куліш",
+      "item.mythology_olenchik.stupa": "Ступа",
+      "block.mythology_olenchik.sofra": "Софра",
+      "block.mythology_olenchik.tobacco_crop": "Тютюн (рослина)",
+      "item.mythology_olenchik.domovyk_spawn_egg": "Яйце виклику Домовика",
+      "block.mythology_olenchik.mazanka_blue": "Блакитна мазанка",
+      "block.mythology_olenchik.sunflower_crop": "Соняшник",
+      "item.mythology_olenchik.taranya": "Тараня",
+      "item.mythology_olenchik.moldy_bread": "Цвілий хліб",
+      "item.mythology_olenchik.varenyky": "Вареники",
+      "entity.mythology_olenchik.ox": "Віл",
+      "block.mythology_olenchik.reed_thatch": "Очеретяна стріха",
+      "block.mythology_olenchik.towel_green": "Рушник із зеленою вишивкою",
+      "block.mythology_olenchik.clay_tiles_slab": "Черепиця (плита)",
+      "block.mythology_olenchik.pich_chelo": "Чело печі",
+      "block.mythology_olenchik.stupa_dereviana": "Дерев'яна ступа",
+      "item.mythology_olenchik.sour_milk": "Кисле молоко",
+      "block.mythology_olenchik.ritual_object": "Пригощення для Домовика",
+      "item.mythology_olenchik.hut_medium": "Хатинка на курячих ніжках",
+      "block.mythology_olenchik.kylym": "Килим",
+      "item.mythology_olenchik.skrypka": "Скрипка",
+      "block.mythology_olenchik.hlechyk": "Глечик",
+      "block.mythology_olenchik.dust": "Пил",
+      "item.mythology_olenchik.boroshno": "Борошно",
+      "block.mythology_olenchik.leleche_hnizdo": "Лелече гніздо",
+      "block.mythology_olenchik.reed_thatch_slab": "Очеретяна стріха (плита)",
+      "block.mythology_olenchik.hrazhda_gate": "Ворота ґражди",
+      "item.mythology_olenchik.packed_pipe": "Набита люлька",
+      "block.mythology_olenchik.shingles_stairs": "Ґонт (сходинки)",
+      "item.mythology_olenchik.sunflower_seeds": "Насіння соняшника",
+      "item.mythology_olenchik.old_plan": "Старий план",
+      "item.mythology_olenchik.domovyk_notes": "Записи знахарки",
+      "block.mythology_olenchik.sushylka": "Сушарка",
+      "block.mythology_olenchik.towel_blue": "Рушник із синьою вишивкою",
+      "item.mythology_olenchik.kutia": "Кутя",
+      "block.mythology_olenchik.balia": "Балія",
+      "block.mythology_olenchik.khrest": "Придорожній хрест",
+      "item.mythology_olenchik.tobacco": "Тютюн",
+      "block.mythology_olenchik.fieldstone": "Плитняк",
+      "item.mythology_olenchik.poppy_seeds": "Мак",
+      "item.mythology_olenchik.medovukha": "Медовуха",
+      "block.mythology_olenchik.kolyska": "Колиска",
+      "block.mythology_olenchik.perelaz": "Перелаз",
+      "entity.mythology_olenchik.domovyk": "Домовик",
+      "block.mythology_olenchik.shchyt": "Щит",
+      "item.mythology_olenchik.corn": "Качан кукурудзи",
+      "block.mythology_olenchik.mysnyk": "Мисник",
+      "item.mythology_olenchik.tertyi_mak": "Тертий мак",
+      "entity.mythology_olenchik.chumak_cart": "Чумацький віз",
+      "item.mythology_olenchik.domovyk_lapot": "Личак із домовиком",
+      "block.mythology_olenchik.ikona": "Ікона",
+      "block.mythology_olenchik.towel_black": "Рушник з чорною вишивкою",
+      "item.mythology_olenchik.makivnyk": "Маківник",
+      "item.mythology_olenchik.elder_spawn_egg": "Яйце виклику мудрого старця",
+      "item.mythology_olenchik.hut_large": "Велика хата на чотирьох ногах",
+      "entity.mythology_olenchik.hut_witch": "Бабуся з хатинки",
+      "block.mythology_olenchik.thatch": "Солом'яна стріха",
+      "block.mythology_olenchik.rih": "Роги",
+      "block.mythology_olenchik.krosna": "Кросна",
+      "block.mythology_olenchik.vyalena_ryba": "В'ялена риба",
+      "item.mythology_olenchik.ryazhanka": "Ряжанка",
+      "block.mythology_olenchik.wattle_gate": "Хвіртка в тину",
+      "entity.mythology_olenchik.settler": "Житель",
+      "item.mythology_olenchik.kava": "Кава",
+      "block.mythology_olenchik.turf_roof": "Дерновий дах",
+      "item.mythology_olenchik.lira": "Ліра",
+      "block.mythology_olenchik.poppy_crop": "Мак (рослина)",
+      "item.mythology_olenchik.kobza": "Кобза",
+      "item.mythology_olenchik.ox_spawn_egg": "Яйце виклику вола",
+      "item.mythology_olenchik.aspen_stake": "Осиковий кілок",
+      "item.mythology_olenchik.syr": "Домашній сир",
+      "item.mythology_olenchik.letter": "Лист",
+      "block.mythology_olenchik.makitra": "Макітра",
+      "item.mythology_olenchik.grapes": "Виноград",
+      "item.mythology_olenchik.salt": "Сіль",
+      "block.mythology_olenchik.pryadka": "Прядка",
+      "block.mythology_olenchik.sani": "Сани",
+      "block.mythology_olenchik.hops_crop": "Хміль (рослина)",
+      "block.mythology_olenchik.minbar": "Мінбар",
+      "block.mythology_olenchik.pole_fence": "Жердяний паркан",
+      "item.mythology_olenchik.ox": "Віл",
+      "block.mythology_olenchik.skrynia": "Скриня",
+      "block.mythology_olenchik.horseshoe": "Підкова",
+      "item.mythology_olenchik.wreath": "Вінок",
+      "block.mythology_olenchik.old_lapot": "Старий личак",
+      "itemGroup.mythology_olenchik": "Міфологія Оленчика",
+      "block.mythology_olenchik.turf_roof_stairs": "Дерновий дах (сходинки)",
+      "item.mythology_olenchik.borshch": "Борщ",
+      "block.mythology_olenchik.saman": "Саман",
+      "block.mythology_olenchik.forest_mushroom": "Лісовий гриб",
+      "block.mythology_olenchik.zhuravel": "Журавель",
+      "entity.mythology_olenchik.chicken_hut": "Хатинка на курячих ніжках",
+      "block.mythology_olenchik.pich": "Піч",
+      "block.mythology_olenchik.wattle_fence": "Тин",
+      "block.mythology_olenchik.painted_wall": "Розписна стіна",
+      "block.mythology_olenchik.kamiana_baba": "Кам'яна баба",
+      "block.mythology_olenchik.grape_crop": "Виноградна лоза",
+      "block.mythology_olenchik.notice_board": "Дошка оголошень",
+      "item.mythology_olenchik.hops": "Хміль",
+      "block.mythology_olenchik.fieldstone_wall": "Кам'яний мур",
+      "item.mythology_olenchik.herb_bundle": "Пучок зілля",
+      "block.mythology_olenchik.shingles": "Ґонт",
+      "item.mythology_olenchik.journal": "Записник старця",
+      "entity.mythology_olenchik.elder": "Мудрий старець",
+      "block.mythology_olenchik.sito": "Сито",
+      "item.mythology_olenchik.shashlyk": "Шашлик",
+      "item.mythology_olenchik.cart": "Чумацький віз",
+      "block.mythology_olenchik.pole_gate": "Жердяна брама",
+      "block.mythology_olenchik.clay_tiles_stairs": "Черепиця (сходинки)",
+      "block.mythology_olenchik.thatch_slab": "Плита зі стріхи",
+      "block.mythology_olenchik.vulyk": "Вулик-дуплянка",
+      "item.mythology_olenchik.hut_boss": "Болотяна хата",
+      "entity.mythology_olenchik.thrown_house_item": "Кинутий горщик",
+      "block.mythology_olenchik.stih": "Стіг сіна",
+      "block.mythology_olenchik.hut_ladder": "Драбина хати",
+      "block.mythology_olenchik.mangal": "Мангал",
+      "entity.mythology_olenchik.mouse": "Миша",
+      "block.mythology_olenchik.koromyslo": "Коромисло",
+      "block.mythology_olenchik.palisade": "Частокіл",
+      "block.mythology_olenchik.stil": "Стіл",
+      "block.mythology_olenchik.towel_red": "Рушник з червоною вишивкою",
+      "block.mythology_olenchik.thatch_stairs": "Сходинки зі стріхи",
+      "block.mythology_olenchik.dorohovkaz": "Дороговказ"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "mythology_olenchik",
+    "modName": "Folkwander",
+    "version": "1.0.0",
+    "author": "brawlerik, MCreator",
+    "websiteURL": "https://github.com/Brawlerik/folkwander",
+    "license": "Academic Free License v3.0",
+    "disableForgeVersionCheck": true,
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "modElementsPackage": "net.mcreator.mythologyolenchik",
+    "lockBaseModFiles": false
+  },
+  "mcreatorVersion": 202300452316
+}

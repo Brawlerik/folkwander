@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BWR"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:red_carpet"
+    },
+    "W": {
+      "item": "minecraft:white_carpet"
+    },
+    "B": {
+      "item": "minecraft:blue_carpet"
+    }
+  },
+  "result": {
+    "item": "mythology_olenchik:kylym_blue",
+    "count": 3
+  }
+}

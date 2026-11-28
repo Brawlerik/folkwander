@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/lamp_base",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.0,
+        0.836,
+        0
+      ],
+      "scale": [
+        0.7877,
+        0.7877,
+        0.7877
+      ]
+    }
+  }
+}

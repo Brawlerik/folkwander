@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/wattle_fence_inventory",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        135,
+        0
+      ],
+      "translation": [
+        -0.0,
+        -0.0,
+        0
+      ],
+      "scale": [
+        0.6403,
+        0.6403,
+        0.6403
+      ]
+    }
+  }
+}

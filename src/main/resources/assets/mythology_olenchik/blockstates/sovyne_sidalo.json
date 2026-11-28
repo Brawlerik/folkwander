@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "mythology_olenchik:block/sovyne_sidalo"
+  },
+  "facing=east": {
+   "model": "mythology_olenchik:block/sovyne_sidalo",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "mythology_olenchik:block/sovyne_sidalo",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "mythology_olenchik:block/sovyne_sidalo",
+   "y": 270
+  }
+ }
+}

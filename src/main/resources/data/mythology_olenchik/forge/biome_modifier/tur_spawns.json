@@ -1,0 +1,18 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "minecraft:plains",
+    "minecraft:meadow",
+    "minecraft:forest",
+    "minecraft:birch_forest",
+    "minecraft:river",
+    "minecraft:flower_forest",
+    "minecraft:sunflower_plains"
+  ],
+  "spawners": {
+    "type": "mythology_olenchik:tur",
+    "weight": 1,
+    "minCount": 3,
+    "maxCount": 6
+  }
+}

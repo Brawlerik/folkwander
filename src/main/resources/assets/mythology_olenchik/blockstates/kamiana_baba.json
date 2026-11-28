@@ -1,0 +1,88 @@
+{
+ "variants": {
+  "facing=north": [
+   {
+    "model": "mythology_olenchik:block/kamiana_baba",
+    "weight": 3
+   },
+   {
+    "model": "mythology_olenchik:block/kamiana_baba_1",
+    "weight": 2
+   },
+   {
+    "model": "mythology_olenchik:block/kamiana_baba_2",
+    "weight": 2
+   },
+   {
+    "model": "mythology_olenchik:block/kamiana_baba_3",
+    "weight": 2
+   }
+  ],
+  "facing=east": [
+   {
+    "model": "mythology_olenchik:block/kamiana_baba",
+    "y": 90,
+    "weight": 3
+   },
+   {
+    "model": "mythology_olenchik:block/kamiana_baba_1",
+    "y": 90,
+    "weight": 2
+   },
+   {
+    "model": "mythology_olenchik:block/kamiana_baba_2",
+    "y": 90,
+    "weight": 2
+   },
+   {
+    "model": "mythology_olenchik:block/kamiana_baba_3",
+    "y": 90,
+    "weight": 2
+   }
+  ],
+  "facing=south": [
+   {
+    "model": "mythology_olenchik:block/kamiana_baba",
+    "y": 180,
+    "weight": 3
+   },
+   {
+    "model": "mythology_olenchik:block/kamiana_baba_1",
+    "y": 180,
+    "weight": 2
+   },
+   {
+    "model": "mythology_olenchik:block/kamiana_baba_2",
+    "y": 180,
+    "weight": 2
+   },
+   {
+    "model": "mythology_olenchik:block/kamiana_baba_3",
+    "y": 180,
+    "weight": 2
+   }
+  ],
+  "facing=west": [
+   {
+    "model": "mythology_olenchik:block/kamiana_baba",
+    "y": 270,
+    "weight": 3
+   },
+   {
+    "model": "mythology_olenchik:block/kamiana_baba_1",
+    "y": 270,
+    "weight": 2
+   },
+   {
+    "model": "mythology_olenchik:block/kamiana_baba_2",
+    "y": 270,
+    "weight": 2
+   },
+   {
+    "model": "mythology_olenchik:block/kamiana_baba_3",
+    "y": 270,
+    "weight": 2
+   }
+  ]
+ }
+}

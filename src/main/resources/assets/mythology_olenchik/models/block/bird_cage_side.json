@@ -1,0 +1,76 @@
+{
+ "parent": "block/block",
+ "render_type": "cutout",
+ "textures": {
+  "w": "minecraft:block/dark_oak_planks",
+  "g": "mythology_olenchik:block/decor/cage",
+  "i": "minecraft:block/iron_block",
+  "particle": "minecraft:block/dark_oak_planks"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    1,
+    0.25
+   ],
+   "to": [
+    15,
+    15,
+    0.75
+   ],
+   "faces": {
+    "north": {
+     "texture": "#g",
+     "uv": [
+      1,
+      1,
+      15,
+      15
+     ]
+    },
+    "south": {
+     "texture": "#g",
+     "uv": [
+      1,
+      1,
+      15,
+      15
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    7.5,
+    0
+   ],
+   "to": [
+    15,
+    8.25,
+    1
+   ],
+   "faces": {
+    "north": {
+     "texture": "#i"
+    },
+    "south": {
+     "texture": "#i"
+    },
+    "east": {
+     "texture": "#i"
+    },
+    "west": {
+     "texture": "#i"
+    },
+    "up": {
+     "texture": "#i"
+    },
+    "down": {
+     "texture": "#i"
+    }
+   }
+  }
+ ]
+}

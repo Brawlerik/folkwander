@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SWS",
+    "SWS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "W": {
+      "item": "mythology_olenchik:wattle_fence"
+    }
+  },
+  "result": {
+    "item": "mythology_olenchik:wattle_gate",
+    "count": 1
+  }
+}

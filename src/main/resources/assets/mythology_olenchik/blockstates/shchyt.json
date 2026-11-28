@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mythology_olenchik:block/shchyt"
+    },
+    "facing=east": {
+      "model": "mythology_olenchik:block/shchyt",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mythology_olenchik:block/shchyt",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mythology_olenchik:block/shchyt",
+      "y": 270
+    }
+  }
+}

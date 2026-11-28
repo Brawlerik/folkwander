@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,rotor=false": {
+      "model": "mythology_olenchik:block/water_wheel",
+      "y": 0
+    },
+    "facing=north,rotor=true": {
+      "model": "mythology_olenchik:block/water_wheel_rotor",
+      "y": 0
+    },
+    "facing=east,rotor=false": {
+      "model": "mythology_olenchik:block/water_wheel",
+      "y": 90
+    },
+    "facing=east,rotor=true": {
+      "model": "mythology_olenchik:block/water_wheel_rotor",
+      "y": 90
+    },
+    "facing=south,rotor=false": {
+      "model": "mythology_olenchik:block/water_wheel",
+      "y": 180
+    },
+    "facing=south,rotor=true": {
+      "model": "mythology_olenchik:block/water_wheel_rotor",
+      "y": 180
+    },
+    "facing=west,rotor=false": {
+      "model": "mythology_olenchik:block/water_wheel",
+      "y": 270
+    },
+    "facing=west,rotor=true": {
+      "model": "mythology_olenchik:block/water_wheel_rotor",
+      "y": 270
+    }
+  }
+}

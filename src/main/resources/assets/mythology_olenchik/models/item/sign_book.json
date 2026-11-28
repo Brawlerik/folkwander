@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/sign_book",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.133,
+        -0.603,
+        0
+      ],
+      "scale": [
+        0.7503,
+        0.7503,
+        0.7503
+      ]
+    }
+  }
+}

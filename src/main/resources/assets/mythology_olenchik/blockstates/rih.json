@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mythology_olenchik:block/rih"
+    },
+    "facing=east": {
+      "model": "mythology_olenchik:block/rih",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mythology_olenchik:block/rih",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mythology_olenchik:block/rih",
+      "y": 270
+    }
+  }
+}

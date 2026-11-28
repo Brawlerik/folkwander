@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/sofra",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.0,
+        1.98,
+        0
+      ],
+      "scale": [
+        0.6055,
+        0.6055,
+        0.6055
+      ]
+    }
+  }
+}

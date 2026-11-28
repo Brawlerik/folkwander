@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/mousetrap",
+  "display": {
+    "gui": {
+      "rotation": [
+        40,
+        213,
+        0
+      ],
+      "translation": [
+        -0.0,
+        6.804,
+        0
+      ],
+      "scale": [
+        1.1843,
+        1.1843,
+        1.1843
+      ]
+    }
+  }
+}

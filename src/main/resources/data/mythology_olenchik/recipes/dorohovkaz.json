@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " B ",
+    "BSB",
+    " S "
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:birch_planks"
+    },
+    "S": {
+      "item": "minecraft:spruce_log"
+    }
+  },
+  "result": {
+    "item": "mythology_olenchik:dorohovkaz",
+    "count": 1
+  }
+}

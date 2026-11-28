@@ -1,0 +1,80 @@
+plugins {
+    id 'eclipse'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+version = '1.0.0'
+group = 'net.mcreator.mythologyolenchik'
+base.archivesName = 'folkwander'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+
+    accessTransformer = file('src/main/resources/META-INF/accesstransformer.cfg')
+
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            // Dependency mixin refmaps use SRG names; userdev runs use official names.
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', file('build/createSrgToMcp/output.srg').absolutePath
+        }
+
+        client {
+            workingDirectory project.file('run')
+
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+
+            mods {
+                examplemod {
+                    source sourceSets.main
+                }
+            }
+        }
+
+        server {
+            workingDirectory project.file('run')
+
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+
+            mods {
+                examplemod {
+                    source sourceSets.main
+                }
+            }
+        }
+    }
+}
+
+repositories { maven { url = uri("libs/maven") } }
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.2.0'
+    implementation fg.deobf('com.pockyl:diegesis:1.0.0-beta.11')
+    // Optional shader support for local development runs.
+    def embeddium = 'org.embeddedt:embeddium:0.3.31+mc1.20.1'
+    def oculus = 'net.irisshaders:oculus:1.8.0+mc1.20.1'
+    def installedLocally = { coordinate ->
+        def (group, artifact, version) = coordinate.split(':')
+        file("libs/maven/${group.replace('.', '/')}/${artifact}/${version}/${artifact}-${version}.jar").isFile()
+    }
+    if (installedLocally(embeddium) && installedLocally(oculus)) {
+        runtimeOnly fg.deobf(embeddium)
+        runtimeOnly fg.deobf(oculus)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
+}
+
+apply from: 'mcreator.gradle'
+
+tasks.matching { it.name in ['runClient', 'runServer'] }.configureEach {
+    dependsOn 'createSrgToMcp'
+}

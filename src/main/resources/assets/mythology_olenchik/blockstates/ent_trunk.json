@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "axis=y,wood=0": {
+      "model": "mythology_olenchik:block/ent_trunk_oak"
+    },
+    "axis=x,wood=0": {
+      "model": "mythology_olenchik:block/ent_trunk_oak",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z,wood=0": {
+      "model": "mythology_olenchik:block/ent_trunk_oak",
+      "x": 90
+    },
+    "axis=y,wood=1": {
+      "model": "mythology_olenchik:block/ent_trunk_birch"
+    },
+    "axis=x,wood=1": {
+      "model": "mythology_olenchik:block/ent_trunk_birch",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z,wood=1": {
+      "model": "mythology_olenchik:block/ent_trunk_birch",
+      "x": 90
+    },
+    "axis=y,wood=2": {
+      "model": "mythology_olenchik:block/ent_trunk_dark_oak"
+    },
+    "axis=x,wood=2": {
+      "model": "mythology_olenchik:block/ent_trunk_dark_oak",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z,wood=2": {
+      "model": "mythology_olenchik:block/ent_trunk_dark_oak",
+      "x": 90
+    }
+  }
+}

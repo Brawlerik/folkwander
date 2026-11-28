@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/horseshoe",
+  "display": {
+    "gui": {
+      "rotation": [
+        11,
+        158,
+        0
+      ],
+      "translation": [
+        -3.745,
+        -1.769,
+        0
+      ],
+      "scale": [
+        1.2901,
+        1.2901,
+        1.2901
+      ]
+    }
+  }
+}

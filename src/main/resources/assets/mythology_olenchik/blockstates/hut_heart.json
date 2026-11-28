@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "facing=north,kind=small": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=north,kind=medium": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=north,kind=large": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=north,kind=boss": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=south,kind=small": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=south,kind=medium": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=south,kind=large": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=south,kind=boss": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=east,kind=small": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=east,kind=medium": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=east,kind=large": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=east,kind=boss": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=west,kind=small": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=west,kind=medium": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=west,kind=large": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "facing=west,kind=boss": {
+      "model": "minecraft:block/spruce_planks"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/woodland_basket",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.0,
+        2.466,
+        0
+      ],
+      "scale": [
+        0.775,
+        0.775,
+        0.775
+      ]
+    }
+  }
+}

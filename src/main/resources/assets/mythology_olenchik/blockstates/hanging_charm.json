@@ -1,0 +1,100 @@
+{
+ "variants": {
+  "facing=north,symbol=0,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=east,symbol=0,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=south,symbol=0,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=west,symbol=0,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=north,symbol=0,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=east,symbol=0,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=south,symbol=0,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=west,symbol=0,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=north,symbol=1,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=east,symbol=1,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=south,symbol=1,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=west,symbol=1,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=north,symbol=1,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=east,symbol=1,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=south,symbol=1,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=west,symbol=1,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=north,symbol=2,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=east,symbol=2,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=south,symbol=2,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=west,symbol=2,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=north,symbol=2,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=east,symbol=2,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=south,symbol=2,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=west,symbol=2,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=north,symbol=3,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=east,symbol=3,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=south,symbol=3,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=west,symbol=3,wall=false": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=north,symbol=3,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=east,symbol=3,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=south,symbol=3,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  },
+  "facing=west,symbol=3,wall=true": {
+   "model": "mythology_olenchik:block/hanging_charm_base"
+  }
+ }
+}

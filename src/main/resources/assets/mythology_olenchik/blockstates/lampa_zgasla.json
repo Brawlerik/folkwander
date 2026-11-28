@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "mythology_olenchik:block/lampa_zgasla"
+    },
+    "hanging=true": {
+      "model": "mythology_olenchik:block/lampa_zgasla_hanging"
+    }
+  }
+}

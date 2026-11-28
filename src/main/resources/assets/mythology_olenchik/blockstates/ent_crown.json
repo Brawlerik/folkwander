@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "wood=0": {
+      "model": "mythology_olenchik:block/ent_crown_oak"
+    },
+    "wood=1": {
+      "model": "mythology_olenchik:block/ent_crown_birch"
+    },
+    "wood=2": {
+      "model": "mythology_olenchik:block/ent_crown_dark_oak"
+    }
+  }
+}

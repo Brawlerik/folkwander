@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mythology_olenchik:block/stool"
+    },
+    "facing=east": {
+      "model": "mythology_olenchik:block/stool",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mythology_olenchik:block/stool",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mythology_olenchik:block/stool",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "mythology_olenchik:pottery_firing",
+  "category": "misc",
+  "ingredient": {
+    "item": "mythology_olenchik:raw_jar"
+  },
+  "result": "mythology_olenchik:ceramic_jar",
+  "experience": 0.22,
+  "cookingtime": 160
+}

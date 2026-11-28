@@ -1,0 +1,18 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "minecraft:river",
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp",
+    "minecraft:forest",
+    "minecraft:birch_forest",
+    "minecraft:plains",
+    "minecraft:meadow"
+  ],
+  "spawners": {
+    "type": "mythology_olenchik:duck",
+    "weight": 3,
+    "minCount": 2,
+    "maxCount": 5
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/dymar",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.0,
+        0.633,
+        0
+      ],
+      "scale": [
+        0.6699,
+        0.6699,
+        0.6699
+      ]
+    }
+  }
+}

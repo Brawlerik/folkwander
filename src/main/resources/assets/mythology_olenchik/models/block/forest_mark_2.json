@@ -1,0 +1,152 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "ambientocclusion": false,
+ "textures": {
+  "charm": "mythology_olenchik:block/forest_mark_2",
+  "particle": "minecraft:block/spruce_planks"
+ },
+ "elements": [
+  {
+   "from": [
+    7.5,
+    13.5,
+    15
+   ],
+   "to": [
+    8.5,
+    14.5,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7,
+      0,
+      8,
+      1
+     ],
+     "texture": "#charm"
+    },
+    "east": {
+     "uv": [
+      7,
+      0,
+      8,
+      1
+     ],
+     "texture": "#charm"
+    },
+    "west": {
+     "uv": [
+      7,
+      0,
+      8,
+      1
+     ],
+     "texture": "#charm"
+    },
+    "up": {
+     "uv": [
+      7,
+      0,
+      8,
+      1
+     ],
+     "texture": "#charm"
+    },
+    "down": {
+     "uv": [
+      7,
+      0,
+      8,
+      1
+     ],
+     "texture": "#charm"
+    }
+   }
+  },
+  {
+   "from": [
+    7.75,
+    10.5,
+    15.25
+   ],
+   "to": [
+    8.25,
+    13.75,
+    15.75
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8,
+      0,
+      9,
+      1
+     ],
+     "texture": "#charm"
+    },
+    "south": {
+     "uv": [
+      8,
+      0,
+      9,
+      1
+     ],
+     "texture": "#charm"
+    },
+    "east": {
+     "uv": [
+      8,
+      0,
+      9,
+      1
+     ],
+     "texture": "#charm"
+    },
+    "west": {
+     "uv": [
+      8,
+      0,
+      9,
+      1
+     ],
+     "texture": "#charm"
+    }
+   }
+  },
+  {
+   "from": [
+    1.5,
+    -2,
+    15
+   ],
+   "to": [
+    14.5,
+    11,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.5,
+      2.5,
+      14.5,
+      15.5
+     ],
+     "texture": "#charm"
+    },
+    "south": {
+     "uv": [
+      14.5,
+      2.5,
+      1.5,
+      15.5
+     ],
+     "texture": "#charm"
+    }
+   }
+  }
+ ]
+}

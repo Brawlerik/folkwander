@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "mythology_olenchik:flour_sack",
+    "mythology_olenchik:reed_thatch",
+    "mythology_olenchik:reed_thatch_stairs",
+    "mythology_olenchik:reed_thatch_slab",
+    "mythology_olenchik:kylym",
+    "mythology_olenchik:kylym_blue",
+    "mythology_olenchik:rybalska_sitka",
+    "mythology_olenchik:stih",
+    "mythology_olenchik:corn_crop",
+    "mythology_olenchik:sunflower_crop",
+    "mythology_olenchik:poppy_crop",
+    "mythology_olenchik:tobacco_crop",
+    "mythology_olenchik:grape_crop",
+    "mythology_olenchik:hops_crop"
+  ]
+}

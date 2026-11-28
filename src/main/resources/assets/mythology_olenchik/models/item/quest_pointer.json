@@ -1,0 +1,4 @@
+{
+  "parent": "item/handheld",
+  "textures": {"layer0": "mythology_olenchik:item/quest_pointer"}
+}

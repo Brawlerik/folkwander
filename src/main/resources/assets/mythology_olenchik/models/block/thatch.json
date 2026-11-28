@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "mythology_olenchik:block/thatch_top",
+    "side": "mythology_olenchik:block/thatch"
+  }
+}

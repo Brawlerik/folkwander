@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/mysnyk",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        2.938,
+        -2.657,
+        0
+      ],
+      "scale": [
+        0.7555,
+        0.7555,
+        0.7555
+      ]
+    }
+  }
+}

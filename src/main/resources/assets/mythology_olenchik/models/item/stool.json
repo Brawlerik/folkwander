@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/stool",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.0,
+        4.069,
+        0
+      ],
+      "scale": [
+        1.1612,
+        1.1612,
+        1.1612
+      ]
+    }
+  }
+}

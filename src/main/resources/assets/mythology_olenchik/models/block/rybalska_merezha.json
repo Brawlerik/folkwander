@@ -1,0 +1,172 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "net": "mythology_olenchik:block/decor/net",
+  "pole": "mythology_olenchik:block/decor/pole",
+  "rope": "mythology_olenchik:block/decor/rope",
+  "particle": "mythology_olenchik:block/decor/net"
+ },
+ "elements": [
+  {
+   "from": [
+    0.5,
+    0,
+    7
+   ],
+   "to": [
+    2.5,
+    17,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#pole"
+    },
+    "south": {
+     "texture": "#pole"
+    },
+    "east": {
+     "texture": "#pole"
+    },
+    "west": {
+     "texture": "#pole"
+    },
+    "up": {
+     "texture": "#pole"
+    },
+    "down": {
+     "texture": "#pole"
+    }
+   }
+  },
+  {
+   "from": [
+    13.5,
+    0,
+    7
+   ],
+   "to": [
+    15.5,
+    17,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#pole"
+    },
+    "south": {
+     "texture": "#pole"
+    },
+    "east": {
+     "texture": "#pole"
+    },
+    "west": {
+     "texture": "#pole"
+    },
+    "up": {
+     "texture": "#pole"
+    },
+    "down": {
+     "texture": "#pole"
+    }
+   }
+  },
+  {
+   "from": [
+    2.5,
+    0.5,
+    8
+   ],
+   "to": [
+    13.5,
+    15,
+    8
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2,
+      1,
+      13,
+      15.5
+     ],
+     "texture": "#net"
+    },
+    "south": {
+     "uv": [
+      2,
+      1,
+      13,
+      15.5
+     ],
+     "texture": "#net"
+    }
+   }
+  },
+  {
+   "from": [
+    2.5,
+    14.6,
+    7.7
+   ],
+   "to": [
+    13.5,
+    15.2,
+    8.3
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rope"
+    },
+    "south": {
+     "texture": "#rope"
+    },
+    "east": {
+     "texture": "#rope"
+    },
+    "west": {
+     "texture": "#rope"
+    },
+    "up": {
+     "texture": "#rope"
+    },
+    "down": {
+     "texture": "#rope"
+    }
+   }
+  },
+  {
+   "from": [
+    2.5,
+    0.4,
+    7.7
+   ],
+   "to": [
+    13.5,
+    1,
+    8.3
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rope"
+    },
+    "south": {
+     "texture": "#rope"
+    },
+    "east": {
+     "texture": "#rope"
+    },
+    "west": {
+     "texture": "#rope"
+    },
+    "up": {
+     "texture": "#rope"
+    },
+    "down": {
+     "texture": "#rope"
+    }
+   }
+  }
+ ],
+ "render_type": "cutout"
+}

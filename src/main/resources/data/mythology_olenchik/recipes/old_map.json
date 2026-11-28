@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {"item": "minecraft:paper"},
+    {"item": "minecraft:paper"},
+    {"item": "minecraft:paper"},
+    {"item": "minecraft:ink_sac"},
+    {"item": "minecraft:compass"}
+  ],
+  "result": {"item": "mythology_olenchik:old_map"}
+}

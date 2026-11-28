@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": {
+      "item": "mythology_olenchik:ground_mushroom"
+    },
+    "b": {
+      "item": "mythology_olenchik:wooden_pipe"
+    }
+  },
+  "result": {
+    "item": "mythology_olenchik:packed_pipe",
+    "count": 1
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "mythology_olenchik:block/dust_1"
+      },
+      {
+        "model": "mythology_olenchik:block/dust_1",
+        "y": 90
+      },
+      {
+        "model": "mythology_olenchik:block/dust_1",
+        "y": 180
+      },
+      {
+        "model": "mythology_olenchik:block/dust_1",
+        "y": 270
+      },
+      {
+        "model": "mythology_olenchik:block/dust_2"
+      },
+      {
+        "model": "mythology_olenchik:block/dust_2",
+        "y": 90
+      },
+      {
+        "model": "mythology_olenchik:block/dust_2",
+        "y": 180
+      },
+      {
+        "model": "mythology_olenchik:block/dust_2",
+        "y": 270
+      },
+      {
+        "model": "mythology_olenchik:block/dust_3"
+      },
+      {
+        "model": "mythology_olenchik:block/dust_3",
+        "y": 90
+      },
+      {
+        "model": "mythology_olenchik:block/dust_3",
+        "y": 180
+      },
+      {
+        "model": "mythology_olenchik:block/dust_3",
+        "y": 270
+      },
+      {
+        "model": "mythology_olenchik:block/dust_4"
+      },
+      {
+        "model": "mythology_olenchik:block/dust_4",
+        "y": 90
+      },
+      {
+        "model": "mythology_olenchik:block/dust_4",
+        "y": 180
+      },
+      {
+        "model": "mythology_olenchik:block/dust_4",
+        "y": 270
+      }
+    ]
+  }
+}

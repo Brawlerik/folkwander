@@ -1,0 +1,91 @@
+{
+  "camera": {
+    "position": [
+      8,
+      31,
+      -30
+    ],
+    "target": [
+      8,
+      18,
+      8
+    ],
+    "fov": 48,
+    "transition": 0.7
+  },
+  "idle_visible": false,
+  "interface": {
+    "inventory_panel": false,
+    "hide_hud": true,
+    "hide_chat": true
+  },
+  "nodes": [
+    {
+      "id": "cup0",
+      "pos": [
+        13,
+        17.5,
+        8
+      ],
+      "collider": {
+        "from": [
+          -2,
+          -2,
+          -2
+        ],
+        "to": [
+          2,
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "id": "cup1",
+      "pos": [
+        8,
+        17.5,
+        8
+      ],
+      "collider": {
+        "from": [
+          -2,
+          -2,
+          -2
+        ],
+        "to": [
+          2,
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "id": "cup2",
+      "pos": [
+        3,
+        17.5,
+        8
+      ],
+      "collider": {
+        "from": [
+          -2,
+          -2,
+          -2
+        ],
+        "to": [
+          2,
+          3,
+          2
+        ]
+      }
+    }
+  ],
+  "clear_view": {
+    "entities": false,
+    "particles": true,
+    "radius": 16,
+    "soft": 12,
+    "blocks": true
+  }
+}

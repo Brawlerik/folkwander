@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/mazanka",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.0,
+        -0.0,
+        0
+      ],
+      "scale": [
+        0.5443,
+        0.5443,
+        0.5443
+      ]
+    }
+  }
+}

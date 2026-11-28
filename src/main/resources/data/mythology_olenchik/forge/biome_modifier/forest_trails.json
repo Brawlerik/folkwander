@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "mythology_olenchik:forest_trails",
+  "step": "surface_structures"
+}

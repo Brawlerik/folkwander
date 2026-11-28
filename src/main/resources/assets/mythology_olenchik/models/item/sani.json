@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/sani",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.236,
+        2.143,
+        0
+      ],
+      "scale": [
+        0.6681,
+        0.6681,
+        0.6681
+      ]
+    }
+  }
+}

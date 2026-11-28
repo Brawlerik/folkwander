@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mythology_olenchik:block/hut_ladder"
+    },
+    "facing=south": {
+      "model": "mythology_olenchik:block/hut_ladder",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "mythology_olenchik:block/hut_ladder",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "mythology_olenchik:block/hut_ladder",
+      "y": 270
+    }
+  }
+}

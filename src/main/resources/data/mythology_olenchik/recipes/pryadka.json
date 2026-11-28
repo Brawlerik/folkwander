@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ST ",
+    "PSP"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "T": {
+      "item": "minecraft:string"
+    },
+    "P": {
+      "item": "minecraft:oak_slab"
+    }
+  },
+  "result": {
+    "item": "mythology_olenchik:pryadka",
+    "count": 1
+  }
+}

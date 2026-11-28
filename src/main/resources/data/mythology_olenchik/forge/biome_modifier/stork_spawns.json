@@ -1,0 +1,17 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "minecraft:plains",
+    "minecraft:sunflower_plains",
+    "minecraft:meadow",
+    "minecraft:swamp",
+    "minecraft:river",
+    "minecraft:flower_forest"
+  ],
+  "spawners": {
+    "type": "mythology_olenchik:stork",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

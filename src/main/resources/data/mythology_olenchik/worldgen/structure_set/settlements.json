@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "mythology_olenchik:settlement",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 32,
+    "separation": 15,
+    "salt": 51732961
+  }
+}

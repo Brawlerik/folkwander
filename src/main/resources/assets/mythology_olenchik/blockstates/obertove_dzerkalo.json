@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mythology_olenchik:block/obertove_dzerkalo"
+    },
+    "facing=east": {
+      "model": "mythology_olenchik:block/obertove_dzerkalo",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mythology_olenchik:block/obertove_dzerkalo",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mythology_olenchik:block/obertove_dzerkalo",
+      "y": 270
+    }
+  }
+}

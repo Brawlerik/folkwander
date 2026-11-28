@@ -1,0 +1,42 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "t": "mythology_olenchik:block/horseshoe",
+    "particle": "mythology_olenchik:block/horseshoe"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        3,
+        15.5
+      ],
+      "to": [
+        13,
+        13,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            3,
+            13,
+            13
+          ],
+          "texture": "#t"
+        },
+        "south": {
+          "uv": [
+            13,
+            3,
+            3,
+            13
+          ],
+          "texture": "#t"
+        }
+      }
+    }
+  ]
+}

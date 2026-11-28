@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,rotor=false": {
+      "model": "mythology_olenchik:block/zhuravel"
+    },
+    "facing=north,rotor=true": {
+      "model": "mythology_olenchik:block/zhuravel_rotor"
+    },
+    "facing=east,rotor=false": {
+      "model": "mythology_olenchik:block/zhuravel",
+      "y": 90
+    },
+    "facing=east,rotor=true": {
+      "model": "mythology_olenchik:block/zhuravel_rotor",
+      "y": 90
+    },
+    "facing=south,rotor=false": {
+      "model": "mythology_olenchik:block/zhuravel",
+      "y": 180
+    },
+    "facing=south,rotor=true": {
+      "model": "mythology_olenchik:block/zhuravel_rotor",
+      "y": 180
+    },
+    "facing=west,rotor=false": {
+      "model": "mythology_olenchik:block/zhuravel",
+      "y": 270
+    },
+    "facing=west,rotor=true": {
+      "model": "mythology_olenchik:block/zhuravel_rotor",
+      "y": 270
+    }
+  }
+}

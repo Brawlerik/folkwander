@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/rih",
+  "display": {
+    "gui": {
+      "rotation": [
+        11,
+        158,
+        0
+      ],
+      "translation": [
+        -2.571,
+        -1.213,
+        0
+      ],
+      "scale": [
+        0.9468,
+        0.9468,
+        0.9468
+      ]
+    }
+  }
+}

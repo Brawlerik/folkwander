@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/cloth_bolts_3",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.527,
+        3.24,
+        0
+      ],
+      "scale": [
+        0.7452,
+        0.7452,
+        0.7452
+      ]
+    }
+  }
+}

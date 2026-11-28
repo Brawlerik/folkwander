@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/rug/9_single",
+  "display": {
+    "gui": {
+      "rotation": [
+        61,
+        221,
+        0
+      ],
+      "translation": [
+        -0.0,
+        2.207,
+        0
+      ],
+      "scale": [
+        0.6069,
+        0.6069,
+        0.6069
+      ]
+    }
+  }
+}

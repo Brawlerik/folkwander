@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mythology_olenchik:painting/big_icon_1x1_10"
+  }
+}

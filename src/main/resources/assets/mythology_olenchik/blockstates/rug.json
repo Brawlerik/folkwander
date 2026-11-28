@@ -1,0 +1,1084 @@
+{
+ "variants": {
+  "facing=north,part=0,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_single"
+  },
+  "facing=east,part=0,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_single",
+   "y": 90
+  },
+  "facing=south,part=0,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_single",
+   "y": 180
+  },
+  "facing=west,part=0,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_single",
+   "y": 270
+  },
+  "facing=north,part=1,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_end"
+  },
+  "facing=east,part=1,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_end",
+   "y": 90
+  },
+  "facing=south,part=1,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_end",
+   "y": 180
+  },
+  "facing=west,part=1,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_end",
+   "y": 270
+  },
+  "facing=north,part=2,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_strip"
+  },
+  "facing=east,part=2,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_strip",
+   "y": 90
+  },
+  "facing=south,part=2,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_strip",
+   "y": 180
+  },
+  "facing=west,part=2,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_strip",
+   "y": 270
+  },
+  "facing=north,part=3,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_corner"
+  },
+  "facing=east,part=3,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_corner",
+   "y": 90
+  },
+  "facing=south,part=3,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_corner",
+   "y": 180
+  },
+  "facing=west,part=3,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_corner",
+   "y": 270
+  },
+  "facing=north,part=4,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_edge"
+  },
+  "facing=east,part=4,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_edge",
+   "y": 90
+  },
+  "facing=south,part=4,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_edge",
+   "y": 180
+  },
+  "facing=west,part=4,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_edge",
+   "y": 270
+  },
+  "facing=north,part=5,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_center"
+  },
+  "facing=east,part=5,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_center",
+   "y": 90
+  },
+  "facing=south,part=5,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_center",
+   "y": 180
+  },
+  "facing=west,part=5,pattern=0": {
+   "model": "mythology_olenchik:block/rug/0_center",
+   "y": 270
+  },
+  "facing=north,part=0,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_single"
+  },
+  "facing=east,part=0,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_single",
+   "y": 90
+  },
+  "facing=south,part=0,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_single",
+   "y": 180
+  },
+  "facing=west,part=0,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_single",
+   "y": 270
+  },
+  "facing=north,part=1,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_end"
+  },
+  "facing=east,part=1,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_end",
+   "y": 90
+  },
+  "facing=south,part=1,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_end",
+   "y": 180
+  },
+  "facing=west,part=1,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_end",
+   "y": 270
+  },
+  "facing=north,part=2,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_strip"
+  },
+  "facing=east,part=2,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_strip",
+   "y": 90
+  },
+  "facing=south,part=2,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_strip",
+   "y": 180
+  },
+  "facing=west,part=2,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_strip",
+   "y": 270
+  },
+  "facing=north,part=3,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_corner"
+  },
+  "facing=east,part=3,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_corner",
+   "y": 90
+  },
+  "facing=south,part=3,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_corner",
+   "y": 180
+  },
+  "facing=west,part=3,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_corner",
+   "y": 270
+  },
+  "facing=north,part=4,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_edge"
+  },
+  "facing=east,part=4,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_edge",
+   "y": 90
+  },
+  "facing=south,part=4,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_edge",
+   "y": 180
+  },
+  "facing=west,part=4,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_edge",
+   "y": 270
+  },
+  "facing=north,part=5,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_center"
+  },
+  "facing=east,part=5,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_center",
+   "y": 90
+  },
+  "facing=south,part=5,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_center",
+   "y": 180
+  },
+  "facing=west,part=5,pattern=1": {
+   "model": "mythology_olenchik:block/rug/1_center",
+   "y": 270
+  },
+  "facing=north,part=0,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_single"
+  },
+  "facing=east,part=0,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_single",
+   "y": 90
+  },
+  "facing=south,part=0,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_single",
+   "y": 180
+  },
+  "facing=west,part=0,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_single",
+   "y": 270
+  },
+  "facing=north,part=1,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_end"
+  },
+  "facing=east,part=1,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_end",
+   "y": 90
+  },
+  "facing=south,part=1,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_end",
+   "y": 180
+  },
+  "facing=west,part=1,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_end",
+   "y": 270
+  },
+  "facing=north,part=2,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_strip"
+  },
+  "facing=east,part=2,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_strip",
+   "y": 90
+  },
+  "facing=south,part=2,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_strip",
+   "y": 180
+  },
+  "facing=west,part=2,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_strip",
+   "y": 270
+  },
+  "facing=north,part=3,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_corner"
+  },
+  "facing=east,part=3,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_corner",
+   "y": 90
+  },
+  "facing=south,part=3,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_corner",
+   "y": 180
+  },
+  "facing=west,part=3,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_corner",
+   "y": 270
+  },
+  "facing=north,part=4,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_edge"
+  },
+  "facing=east,part=4,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_edge",
+   "y": 90
+  },
+  "facing=south,part=4,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_edge",
+   "y": 180
+  },
+  "facing=west,part=4,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_edge",
+   "y": 270
+  },
+  "facing=north,part=5,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_center"
+  },
+  "facing=east,part=5,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_center",
+   "y": 90
+  },
+  "facing=south,part=5,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_center",
+   "y": 180
+  },
+  "facing=west,part=5,pattern=2": {
+   "model": "mythology_olenchik:block/rug/2_center",
+   "y": 270
+  },
+  "facing=north,part=0,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_single"
+  },
+  "facing=east,part=0,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_single",
+   "y": 90
+  },
+  "facing=south,part=0,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_single",
+   "y": 180
+  },
+  "facing=west,part=0,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_single",
+   "y": 270
+  },
+  "facing=north,part=1,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_end"
+  },
+  "facing=east,part=1,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_end",
+   "y": 90
+  },
+  "facing=south,part=1,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_end",
+   "y": 180
+  },
+  "facing=west,part=1,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_end",
+   "y": 270
+  },
+  "facing=north,part=2,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_strip"
+  },
+  "facing=east,part=2,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_strip",
+   "y": 90
+  },
+  "facing=south,part=2,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_strip",
+   "y": 180
+  },
+  "facing=west,part=2,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_strip",
+   "y": 270
+  },
+  "facing=north,part=3,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_corner"
+  },
+  "facing=east,part=3,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_corner",
+   "y": 90
+  },
+  "facing=south,part=3,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_corner",
+   "y": 180
+  },
+  "facing=west,part=3,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_corner",
+   "y": 270
+  },
+  "facing=north,part=4,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_edge"
+  },
+  "facing=east,part=4,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_edge",
+   "y": 90
+  },
+  "facing=south,part=4,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_edge",
+   "y": 180
+  },
+  "facing=west,part=4,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_edge",
+   "y": 270
+  },
+  "facing=north,part=5,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_center"
+  },
+  "facing=east,part=5,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_center",
+   "y": 90
+  },
+  "facing=south,part=5,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_center",
+   "y": 180
+  },
+  "facing=west,part=5,pattern=3": {
+   "model": "mythology_olenchik:block/rug/3_center",
+   "y": 270
+  },
+  "facing=north,part=0,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_single"
+  },
+  "facing=east,part=0,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_single",
+   "y": 90
+  },
+  "facing=south,part=0,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_single",
+   "y": 180
+  },
+  "facing=west,part=0,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_single",
+   "y": 270
+  },
+  "facing=north,part=1,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_end"
+  },
+  "facing=east,part=1,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_end",
+   "y": 90
+  },
+  "facing=south,part=1,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_end",
+   "y": 180
+  },
+  "facing=west,part=1,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_end",
+   "y": 270
+  },
+  "facing=north,part=2,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_strip"
+  },
+  "facing=east,part=2,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_strip",
+   "y": 90
+  },
+  "facing=south,part=2,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_strip",
+   "y": 180
+  },
+  "facing=west,part=2,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_strip",
+   "y": 270
+  },
+  "facing=north,part=3,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_corner"
+  },
+  "facing=east,part=3,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_corner",
+   "y": 90
+  },
+  "facing=south,part=3,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_corner",
+   "y": 180
+  },
+  "facing=west,part=3,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_corner",
+   "y": 270
+  },
+  "facing=north,part=4,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_edge"
+  },
+  "facing=east,part=4,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_edge",
+   "y": 90
+  },
+  "facing=south,part=4,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_edge",
+   "y": 180
+  },
+  "facing=west,part=4,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_edge",
+   "y": 270
+  },
+  "facing=north,part=5,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_center"
+  },
+  "facing=east,part=5,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_center",
+   "y": 90
+  },
+  "facing=south,part=5,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_center",
+   "y": 180
+  },
+  "facing=west,part=5,pattern=4": {
+   "model": "mythology_olenchik:block/rug/4_center",
+   "y": 270
+  },
+  "facing=north,part=0,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_single"
+  },
+  "facing=east,part=0,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_single",
+   "y": 90
+  },
+  "facing=south,part=0,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_single",
+   "y": 180
+  },
+  "facing=west,part=0,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_single",
+   "y": 270
+  },
+  "facing=north,part=1,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_end"
+  },
+  "facing=east,part=1,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_end",
+   "y": 90
+  },
+  "facing=south,part=1,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_end",
+   "y": 180
+  },
+  "facing=west,part=1,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_end",
+   "y": 270
+  },
+  "facing=north,part=2,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_strip"
+  },
+  "facing=east,part=2,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_strip",
+   "y": 90
+  },
+  "facing=south,part=2,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_strip",
+   "y": 180
+  },
+  "facing=west,part=2,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_strip",
+   "y": 270
+  },
+  "facing=north,part=3,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_corner"
+  },
+  "facing=east,part=3,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_corner",
+   "y": 90
+  },
+  "facing=south,part=3,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_corner",
+   "y": 180
+  },
+  "facing=west,part=3,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_corner",
+   "y": 270
+  },
+  "facing=north,part=4,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_edge"
+  },
+  "facing=east,part=4,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_edge",
+   "y": 90
+  },
+  "facing=south,part=4,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_edge",
+   "y": 180
+  },
+  "facing=west,part=4,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_edge",
+   "y": 270
+  },
+  "facing=north,part=5,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_center"
+  },
+  "facing=east,part=5,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_center",
+   "y": 90
+  },
+  "facing=south,part=5,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_center",
+   "y": 180
+  },
+  "facing=west,part=5,pattern=5": {
+   "model": "mythology_olenchik:block/rug/5_center",
+   "y": 270
+  },
+  "facing=north,part=0,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_single"
+  },
+  "facing=east,part=0,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_single",
+   "y": 90
+  },
+  "facing=south,part=0,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_single",
+   "y": 180
+  },
+  "facing=west,part=0,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_single",
+   "y": 270
+  },
+  "facing=north,part=1,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_end"
+  },
+  "facing=east,part=1,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_end",
+   "y": 90
+  },
+  "facing=south,part=1,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_end",
+   "y": 180
+  },
+  "facing=west,part=1,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_end",
+   "y": 270
+  },
+  "facing=north,part=2,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_strip"
+  },
+  "facing=east,part=2,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_strip",
+   "y": 90
+  },
+  "facing=south,part=2,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_strip",
+   "y": 180
+  },
+  "facing=west,part=2,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_strip",
+   "y": 270
+  },
+  "facing=north,part=3,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_corner"
+  },
+  "facing=east,part=3,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_corner",
+   "y": 90
+  },
+  "facing=south,part=3,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_corner",
+   "y": 180
+  },
+  "facing=west,part=3,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_corner",
+   "y": 270
+  },
+  "facing=north,part=4,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_edge"
+  },
+  "facing=east,part=4,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_edge",
+   "y": 90
+  },
+  "facing=south,part=4,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_edge",
+   "y": 180
+  },
+  "facing=west,part=4,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_edge",
+   "y": 270
+  },
+  "facing=north,part=5,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_center"
+  },
+  "facing=east,part=5,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_center",
+   "y": 90
+  },
+  "facing=south,part=5,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_center",
+   "y": 180
+  },
+  "facing=west,part=5,pattern=6": {
+   "model": "mythology_olenchik:block/rug/6_center",
+   "y": 270
+  },
+  "facing=north,part=0,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_single"
+  },
+  "facing=east,part=0,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_single",
+   "y": 90
+  },
+  "facing=south,part=0,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_single",
+   "y": 180
+  },
+  "facing=west,part=0,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_single",
+   "y": 270
+  },
+  "facing=north,part=1,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_end"
+  },
+  "facing=east,part=1,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_end",
+   "y": 90
+  },
+  "facing=south,part=1,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_end",
+   "y": 180
+  },
+  "facing=west,part=1,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_end",
+   "y": 270
+  },
+  "facing=north,part=2,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_strip"
+  },
+  "facing=east,part=2,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_strip",
+   "y": 90
+  },
+  "facing=south,part=2,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_strip",
+   "y": 180
+  },
+  "facing=west,part=2,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_strip",
+   "y": 270
+  },
+  "facing=north,part=3,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_corner"
+  },
+  "facing=east,part=3,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_corner",
+   "y": 90
+  },
+  "facing=south,part=3,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_corner",
+   "y": 180
+  },
+  "facing=west,part=3,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_corner",
+   "y": 270
+  },
+  "facing=north,part=4,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_edge"
+  },
+  "facing=east,part=4,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_edge",
+   "y": 90
+  },
+  "facing=south,part=4,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_edge",
+   "y": 180
+  },
+  "facing=west,part=4,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_edge",
+   "y": 270
+  },
+  "facing=north,part=5,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_center"
+  },
+  "facing=east,part=5,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_center",
+   "y": 90
+  },
+  "facing=south,part=5,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_center",
+   "y": 180
+  },
+  "facing=west,part=5,pattern=7": {
+   "model": "mythology_olenchik:block/rug/7_center",
+   "y": 270
+  },
+  "facing=north,part=0,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_single"
+  },
+  "facing=east,part=0,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_single",
+   "y": 90
+  },
+  "facing=south,part=0,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_single",
+   "y": 180
+  },
+  "facing=west,part=0,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_single",
+   "y": 270
+  },
+  "facing=north,part=1,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_end"
+  },
+  "facing=east,part=1,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_end",
+   "y": 90
+  },
+  "facing=south,part=1,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_end",
+   "y": 180
+  },
+  "facing=west,part=1,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_end",
+   "y": 270
+  },
+  "facing=north,part=2,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_strip"
+  },
+  "facing=east,part=2,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_strip",
+   "y": 90
+  },
+  "facing=south,part=2,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_strip",
+   "y": 180
+  },
+  "facing=west,part=2,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_strip",
+   "y": 270
+  },
+  "facing=north,part=3,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_corner"
+  },
+  "facing=east,part=3,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_corner",
+   "y": 90
+  },
+  "facing=south,part=3,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_corner",
+   "y": 180
+  },
+  "facing=west,part=3,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_corner",
+   "y": 270
+  },
+  "facing=north,part=4,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_edge"
+  },
+  "facing=east,part=4,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_edge",
+   "y": 90
+  },
+  "facing=south,part=4,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_edge",
+   "y": 180
+  },
+  "facing=west,part=4,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_edge",
+   "y": 270
+  },
+  "facing=north,part=5,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_center"
+  },
+  "facing=east,part=5,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_center",
+   "y": 90
+  },
+  "facing=south,part=5,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_center",
+   "y": 180
+  },
+  "facing=west,part=5,pattern=8": {
+   "model": "mythology_olenchik:block/rug/8_center",
+   "y": 270
+  },
+  "facing=north,part=0,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_single"
+  },
+  "facing=east,part=0,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_single",
+   "y": 90
+  },
+  "facing=south,part=0,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_single",
+   "y": 180
+  },
+  "facing=west,part=0,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_single",
+   "y": 270
+  },
+  "facing=north,part=1,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_end"
+  },
+  "facing=east,part=1,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_end",
+   "y": 90
+  },
+  "facing=south,part=1,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_end",
+   "y": 180
+  },
+  "facing=west,part=1,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_end",
+   "y": 270
+  },
+  "facing=north,part=2,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_strip"
+  },
+  "facing=east,part=2,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_strip",
+   "y": 90
+  },
+  "facing=south,part=2,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_strip",
+   "y": 180
+  },
+  "facing=west,part=2,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_strip",
+   "y": 270
+  },
+  "facing=north,part=3,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_corner"
+  },
+  "facing=east,part=3,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_corner",
+   "y": 90
+  },
+  "facing=south,part=3,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_corner",
+   "y": 180
+  },
+  "facing=west,part=3,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_corner",
+   "y": 270
+  },
+  "facing=north,part=4,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_edge"
+  },
+  "facing=east,part=4,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_edge",
+   "y": 90
+  },
+  "facing=south,part=4,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_edge",
+   "y": 180
+  },
+  "facing=west,part=4,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_edge",
+   "y": 270
+  },
+  "facing=north,part=5,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_center"
+  },
+  "facing=east,part=5,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_center",
+   "y": 90
+  },
+  "facing=south,part=5,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_center",
+   "y": 180
+  },
+  "facing=west,part=5,pattern=9": {
+   "model": "mythology_olenchik:block/rug/9_center",
+   "y": 270
+  },
+  "facing=north,part=0,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_single"
+  },
+  "facing=east,part=0,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_single",
+   "y": 90
+  },
+  "facing=south,part=0,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_single",
+   "y": 180
+  },
+  "facing=west,part=0,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_single",
+   "y": 270
+  },
+  "facing=north,part=1,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_end"
+  },
+  "facing=east,part=1,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_end",
+   "y": 90
+  },
+  "facing=south,part=1,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_end",
+   "y": 180
+  },
+  "facing=west,part=1,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_end",
+   "y": 270
+  },
+  "facing=north,part=2,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_strip"
+  },
+  "facing=east,part=2,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_strip",
+   "y": 90
+  },
+  "facing=south,part=2,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_strip",
+   "y": 180
+  },
+  "facing=west,part=2,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_strip",
+   "y": 270
+  },
+  "facing=north,part=3,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_corner"
+  },
+  "facing=east,part=3,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_corner",
+   "y": 90
+  },
+  "facing=south,part=3,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_corner",
+   "y": 180
+  },
+  "facing=west,part=3,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_corner",
+   "y": 270
+  },
+  "facing=north,part=4,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_edge"
+  },
+  "facing=east,part=4,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_edge",
+   "y": 90
+  },
+  "facing=south,part=4,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_edge",
+   "y": 180
+  },
+  "facing=west,part=4,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_edge",
+   "y": 270
+  },
+  "facing=north,part=5,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_center"
+  },
+  "facing=east,part=5,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_center",
+   "y": 90
+  },
+  "facing=south,part=5,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_center",
+   "y": 180
+  },
+  "facing=west,part=5,pattern=10": {
+   "model": "mythology_olenchik:block/rug/10_center",
+   "y": 270
+  },
+  "facing=north,part=0,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_single"
+  },
+  "facing=east,part=0,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_single",
+   "y": 90
+  },
+  "facing=south,part=0,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_single",
+   "y": 180
+  },
+  "facing=west,part=0,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_single",
+   "y": 270
+  },
+  "facing=north,part=1,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_end"
+  },
+  "facing=east,part=1,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_end",
+   "y": 90
+  },
+  "facing=south,part=1,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_end",
+   "y": 180
+  },
+  "facing=west,part=1,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_end",
+   "y": 270
+  },
+  "facing=north,part=2,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_strip"
+  },
+  "facing=east,part=2,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_strip",
+   "y": 90
+  },
+  "facing=south,part=2,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_strip",
+   "y": 180
+  },
+  "facing=west,part=2,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_strip",
+   "y": 270
+  },
+  "facing=north,part=3,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_corner"
+  },
+  "facing=east,part=3,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_corner",
+   "y": 90
+  },
+  "facing=south,part=3,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_corner",
+   "y": 180
+  },
+  "facing=west,part=3,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_corner",
+   "y": 270
+  },
+  "facing=north,part=4,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_edge"
+  },
+  "facing=east,part=4,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_edge",
+   "y": 90
+  },
+  "facing=south,part=4,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_edge",
+   "y": 180
+  },
+  "facing=west,part=4,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_edge",
+   "y": 270
+  },
+  "facing=north,part=5,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_center"
+  },
+  "facing=east,part=5,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_center",
+   "y": 90
+  },
+  "facing=south,part=5,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_center",
+   "y": 180
+  },
+  "facing=west,part=5,pattern=11": {
+   "model": "mythology_olenchik:block/rug/11_center",
+   "y": 270
+  }
+ }
+}

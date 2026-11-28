@@ -1,0 +1,7 @@
+{
+  "parent": "mythology_olenchik:block/holy_icon_base",
+  "textures": {
+    "i": "mythology_olenchik:block/decor/holy_icon_mandylion",
+    "particle": "mythology_olenchik:block/decor/holy_icon_mandylion"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {"item": "mythology_olenchik:ceramic_cup"},
+    {"item": "minecraft:stick"}
+  ],
+  "result": {"item": "mythology_olenchik:stupa"}
+}

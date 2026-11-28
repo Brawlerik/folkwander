@@ -1,0 +1,373 @@
+{
+  "forest.whistle": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/whistle1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "mythology_olenchik:forest/whistle2",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "mythology_olenchik:forest/whistle3",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "mythology_olenchik:forest/whistle4",
+        "attenuation_distance": 48
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.forest.whistle"
+  },
+  "forest.laugh": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/laugh1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "mythology_olenchik:forest/laugh2",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "mythology_olenchik:forest/laugh3",
+        "attenuation_distance": 48
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.forest.laugh"
+  },
+  "forest.call": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/call1",
+        "attenuation_distance": 64
+      },
+      {
+        "name": "mythology_olenchik:forest/call2",
+        "attenuation_distance": 64
+      },
+      {
+        "name": "mythology_olenchik:forest/call3",
+        "attenuation_distance": 64
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.forest.call"
+  },
+  "forest.twig": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/twig1"
+      },
+      {
+        "name": "mythology_olenchik:forest/twig2"
+      },
+      {
+        "name": "mythology_olenchik:forest/twig3"
+      },
+      {
+        "name": "mythology_olenchik:forest/twig4"
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.forest.twig"
+  },
+  "forest.steps": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/steps1",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "mythology_olenchik:forest/steps2",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "mythology_olenchik:forest/steps3",
+        "attenuation_distance": 40
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.forest.steps"
+  },
+  "forest.rustle": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/rustle1"
+      },
+      {
+        "name": "mythology_olenchik:forest/rustle2"
+      },
+      {
+        "name": "mythology_olenchik:forest/rustle3"
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.forest.rustle"
+  },
+  "forest.creak": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/creak1",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "mythology_olenchik:forest/creak2",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "mythology_olenchik:forest/creak3",
+        "attenuation_distance": 32
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.forest.creak"
+  },
+  "forest.master_voice": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/master_voice1",
+        "attenuation_distance": 96
+      },
+      {
+        "name": "mythology_olenchik:forest/master_voice2",
+        "attenuation_distance": 96
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.forest.master_voice"
+  },
+  "forest.growl": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/growl1"
+      },
+      {
+        "name": "mythology_olenchik:forest/growl2"
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.forest.growl"
+  },
+  "forest.hush": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/hush1"
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.forest.hush"
+  },
+  "forest.heartbeat": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/heartbeat1"
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.forest.heartbeat"
+  },
+  "forest.hidden.loop": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/hidden_loop",
+        "stream": true,
+        "volume": 0.55
+      }
+    ]
+  },
+  "forest.master.loop": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/master_loop",
+        "stream": true,
+        "volume": 0.6
+      }
+    ]
+  },
+  "forest.master.music": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/master_music",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  },
+  "forest.hidden.additions": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/twig1",
+        "volume": 0.45
+      },
+      {
+        "name": "mythology_olenchik:forest/twig2",
+        "volume": 0.45
+      },
+      {
+        "name": "mythology_olenchik:forest/twig3",
+        "volume": 0.45
+      },
+      {
+        "name": "mythology_olenchik:forest/twig4",
+        "volume": 0.45
+      },
+      {
+        "name": "mythology_olenchik:forest/rustle1",
+        "volume": 0.35
+      },
+      {
+        "name": "mythology_olenchik:forest/rustle2",
+        "volume": 0.35
+      },
+      {
+        "name": "mythology_olenchik:forest/rustle3",
+        "volume": 0.35
+      },
+      {
+        "name": "mythology_olenchik:forest/whistle1",
+        "volume": 0.18,
+        "weight": 1
+      },
+      {
+        "name": "mythology_olenchik:forest/whistle2",
+        "volume": 0.18,
+        "weight": 1
+      },
+      {
+        "name": "mythology_olenchik:forest/whistle3",
+        "volume": 0.18,
+        "weight": 1
+      },
+      {
+        "name": "mythology_olenchik:forest/whistle4",
+        "volume": 0.18,
+        "weight": 1
+      },
+      {
+        "name": "mythology_olenchik:forest/steps1",
+        "volume": 0.22
+      },
+      {
+        "name": "mythology_olenchik:forest/laugh1",
+        "volume": 0.12
+      }
+    ]
+  },
+  "forest.master.additions": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:forest/creak1",
+        "volume": 0.5,
+        "weight": 2
+      },
+      {
+        "name": "mythology_olenchik:forest/creak2",
+        "volume": 0.5,
+        "weight": 2
+      },
+      {
+        "name": "mythology_olenchik:forest/creak3",
+        "volume": 0.5,
+        "weight": 2
+      },
+      {
+        "name": "mythology_olenchik:forest/twig1",
+        "volume": 0.2
+      },
+      {
+        "name": "mythology_olenchik:forest/twig2",
+        "volume": 0.2
+      },
+      {
+        "name": "mythology_olenchik:forest/steps2",
+        "volume": 0.16
+      }
+    ]
+  },
+  "viy.voice": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:viy/voice1",
+        "attenuation_distance": 64
+      },
+      {
+        "name": "mythology_olenchik:viy/voice2",
+        "attenuation_distance": 64
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.viy.voice"
+  },
+  "viy.step": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:viy/step1",
+        "attenuation_distance": 64
+      },
+      {
+        "name": "mythology_olenchik:viy/step2",
+        "attenuation_distance": 64
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.viy.step"
+  },
+  "viy.lids": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:viy/lids1",
+        "attenuation_distance": 64
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.viy.lids"
+  },
+  "viy.rumble": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:viy/rumble1",
+        "attenuation_distance": 64
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.viy.rumble"
+  },
+  "viy.call": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:viy/call1",
+        "attenuation_distance": 64
+      },
+      {
+        "name": "mythology_olenchik:viy/call2",
+        "attenuation_distance": 64
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.viy.call"
+  },
+  "upyr.knock": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:upyr/knock1"
+      },
+      {
+        "name": "mythology_olenchik:upyr/knock2"
+      },
+      {
+        "name": "mythology_olenchik:upyr/knock3"
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.upyr.knock"
+  },
+  "upyr.groan": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:upyr/groan1"
+      },
+      {
+        "name": "mythology_olenchik:upyr/groan2"
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.upyr.groan"
+  },
+  "upyr.whisper": {
+    "sounds": [
+      {
+        "name": "mythology_olenchik:upyr/whisper1"
+      },
+      {
+        "name": "mythology_olenchik:upyr/whisper2"
+      }
+    ],
+    "subtitle": "subtitles.mythology_olenchik.upyr.whisper"
+  }
+}

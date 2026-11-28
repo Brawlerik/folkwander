@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/obertove_dzerkalo",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.0,
+        0.012,
+        0
+      ],
+      "scale": [
+        0.6558,
+        0.6558,
+        0.6558
+      ]
+    }
+  }
+}

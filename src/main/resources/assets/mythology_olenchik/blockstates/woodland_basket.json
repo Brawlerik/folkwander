@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "bait=false": {
+      "model": "mythology_olenchik:block/woodland_basket"
+    },
+    "bait=true": {
+      "model": "mythology_olenchik:block/woodland_basket_bait"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mythology_olenchik:block/poster_theatre"
+    },
+    "facing=east": {
+      "model": "mythology_olenchik:block/poster_theatre",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mythology_olenchik:block/poster_theatre",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mythology_olenchik:block/poster_theatre",
+      "y": 270
+    }
+  }
+}

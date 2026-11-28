@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/minbar",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.0,
+        -0.234,
+        0
+      ],
+      "scale": [
+        0.5409,
+        0.5409,
+        0.5409
+      ]
+    }
+  }
+}

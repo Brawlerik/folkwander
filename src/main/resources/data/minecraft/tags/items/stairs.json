@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "mythology_olenchik:thatch_stairs",
+    "mythology_olenchik:reed_thatch_stairs",
+    "mythology_olenchik:shingles_stairs",
+    "mythology_olenchik:turf_roof_stairs",
+    "mythology_olenchik:clay_tiles_stairs"
+  ]
+}

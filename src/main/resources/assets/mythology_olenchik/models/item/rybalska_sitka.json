@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/rybalska_sitka",
+  "display": {
+    "gui": {
+      "rotation": [
+        11,
+        158,
+        0
+      ],
+      "translation": [
+        -2.196,
+        -1.115,
+        0
+      ],
+      "scale": [
+        0.8029,
+        0.8029,
+        0.8029
+      ]
+    }
+  }
+}

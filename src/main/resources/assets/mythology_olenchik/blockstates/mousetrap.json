@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "armed=true,facing=north": {
+      "model": "mythology_olenchik:block/mousetrap"
+    },
+    "armed=false,facing=north": {
+      "model": "mythology_olenchik:block/mousetrap_sprung"
+    },
+    "armed=true,facing=east": {
+      "model": "mythology_olenchik:block/mousetrap",
+      "y": 90
+    },
+    "armed=false,facing=east": {
+      "model": "mythology_olenchik:block/mousetrap_sprung",
+      "y": 90
+    },
+    "armed=true,facing=south": {
+      "model": "mythology_olenchik:block/mousetrap",
+      "y": 180
+    },
+    "armed=false,facing=south": {
+      "model": "mythology_olenchik:block/mousetrap_sprung",
+      "y": 180
+    },
+    "armed=true,facing=west": {
+      "model": "mythology_olenchik:block/mousetrap",
+      "y": 270
+    },
+    "armed=false,facing=west": {
+      "model": "mythology_olenchik:block/mousetrap_sprung",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mythology_olenchik:block/nadhrobok_rozbytyi"
+    },
+    "facing=east": {
+      "model": "mythology_olenchik:block/nadhrobok_rozbytyi",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mythology_olenchik:block/nadhrobok_rozbytyi",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mythology_olenchik:block/nadhrobok_rozbytyi",
+      "y": 270
+    }
+  }
+}

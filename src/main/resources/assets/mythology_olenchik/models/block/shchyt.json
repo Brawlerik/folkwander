@@ -1,0 +1,44 @@
+{
+ "parent": "block/block",
+ "render_type": "cutout",
+ "textures": {
+  "shield": "mythology_olenchik:block/decor/shield",
+  "iron": "mythology_olenchik:block/decor/iron",
+  "particle": "mythology_olenchik:block/decor/shield",
+  "wood": "mythology_olenchik:block/decor/dwood"
+ },
+ "elements": [
+  {
+   "from": [
+    7,
+    7,
+    14.5
+   ],
+   "to": [
+    9,
+    9,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#iron"
+    },
+    "south": {
+     "texture": "#iron"
+    },
+    "east": {
+     "texture": "#iron"
+    },
+    "west": {
+     "texture": "#iron"
+    },
+    "up": {
+     "texture": "#iron"
+    },
+    "down": {
+     "texture": "#iron"
+    }
+   }
+  }
+ ]
+}

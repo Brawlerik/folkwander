@@ -1,0 +1,388 @@
+{
+ "variants": {
+  "facing=north,kind=0,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_torn",
+   "y": 0
+  },
+  "facing=east,kind=0,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_torn",
+   "y": 90
+  },
+  "facing=south,kind=0,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_torn",
+   "y": 180
+  },
+  "facing=west,kind=0,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_torn",
+   "y": 270
+  },
+  "facing=north,kind=0,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_torn_weight",
+   "y": 0
+  },
+  "facing=east,kind=0,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_torn_weight",
+   "y": 90
+  },
+  "facing=south,kind=0,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_torn_weight",
+   "y": 180
+  },
+  "facing=west,kind=0,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_torn_weight",
+   "y": 270
+  },
+  "facing=north,kind=0,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_torn_tilt",
+   "y": 0
+  },
+  "facing=east,kind=0,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_torn_tilt",
+   "y": 90
+  },
+  "facing=south,kind=0,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_torn_tilt",
+   "y": 180
+  },
+  "facing=west,kind=0,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_torn_tilt",
+   "y": 270
+  },
+  "facing=north,kind=0,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_torn_tilt_weight",
+   "y": 0
+  },
+  "facing=east,kind=0,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_torn_tilt_weight",
+   "y": 90
+  },
+  "facing=south,kind=0,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_torn_tilt_weight",
+   "y": 180
+  },
+  "facing=west,kind=0,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_torn_tilt_weight",
+   "y": 270
+  },
+  "facing=north,kind=1,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_bark",
+   "y": 0
+  },
+  "facing=east,kind=1,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_bark",
+   "y": 90
+  },
+  "facing=south,kind=1,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_bark",
+   "y": 180
+  },
+  "facing=west,kind=1,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_bark",
+   "y": 270
+  },
+  "facing=north,kind=1,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_bark_weight",
+   "y": 0
+  },
+  "facing=east,kind=1,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_bark_weight",
+   "y": 90
+  },
+  "facing=south,kind=1,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_bark_weight",
+   "y": 180
+  },
+  "facing=west,kind=1,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_bark_weight",
+   "y": 270
+  },
+  "facing=north,kind=1,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_bark_tilt",
+   "y": 0
+  },
+  "facing=east,kind=1,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_bark_tilt",
+   "y": 90
+  },
+  "facing=south,kind=1,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_bark_tilt",
+   "y": 180
+  },
+  "facing=west,kind=1,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_bark_tilt",
+   "y": 270
+  },
+  "facing=north,kind=1,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_bark_tilt_weight",
+   "y": 0
+  },
+  "facing=east,kind=1,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_bark_tilt_weight",
+   "y": 90
+  },
+  "facing=south,kind=1,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_bark_tilt_weight",
+   "y": 180
+  },
+  "facing=west,kind=1,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_bark_tilt_weight",
+   "y": 270
+  },
+  "facing=north,kind=2,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_letter",
+   "y": 0
+  },
+  "facing=east,kind=2,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_letter",
+   "y": 90
+  },
+  "facing=south,kind=2,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_letter",
+   "y": 180
+  },
+  "facing=west,kind=2,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_letter",
+   "y": 270
+  },
+  "facing=north,kind=2,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_letter_weight",
+   "y": 0
+  },
+  "facing=east,kind=2,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_letter_weight",
+   "y": 90
+  },
+  "facing=south,kind=2,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_letter_weight",
+   "y": 180
+  },
+  "facing=west,kind=2,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_letter_weight",
+   "y": 270
+  },
+  "facing=north,kind=2,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_letter_tilt",
+   "y": 0
+  },
+  "facing=east,kind=2,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_letter_tilt",
+   "y": 90
+  },
+  "facing=south,kind=2,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_letter_tilt",
+   "y": 180
+  },
+  "facing=west,kind=2,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_letter_tilt",
+   "y": 270
+  },
+  "facing=north,kind=2,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_letter_tilt_weight",
+   "y": 0
+  },
+  "facing=east,kind=2,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_letter_tilt_weight",
+   "y": 90
+  },
+  "facing=south,kind=2,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_letter_tilt_weight",
+   "y": 180
+  },
+  "facing=west,kind=2,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_letter_tilt_weight",
+   "y": 270
+  },
+  "facing=north,kind=3,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_notebook",
+   "y": 0
+  },
+  "facing=east,kind=3,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_notebook",
+   "y": 90
+  },
+  "facing=south,kind=3,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_notebook",
+   "y": 180
+  },
+  "facing=west,kind=3,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_notebook",
+   "y": 270
+  },
+  "facing=north,kind=3,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_notebook_weight",
+   "y": 0
+  },
+  "facing=east,kind=3,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_notebook_weight",
+   "y": 90
+  },
+  "facing=south,kind=3,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_notebook_weight",
+   "y": 180
+  },
+  "facing=west,kind=3,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_notebook_weight",
+   "y": 270
+  },
+  "facing=north,kind=3,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_notebook_tilt",
+   "y": 0
+  },
+  "facing=east,kind=3,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_notebook_tilt",
+   "y": 90
+  },
+  "facing=south,kind=3,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_notebook_tilt",
+   "y": 180
+  },
+  "facing=west,kind=3,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_notebook_tilt",
+   "y": 270
+  },
+  "facing=north,kind=3,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_notebook_tilt_weight",
+   "y": 0
+  },
+  "facing=east,kind=3,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_notebook_tilt_weight",
+   "y": 90
+  },
+  "facing=south,kind=3,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_notebook_tilt_weight",
+   "y": 180
+  },
+  "facing=west,kind=3,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_notebook_tilt_weight",
+   "y": 270
+  },
+  "facing=north,kind=4,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_drawing",
+   "y": 0
+  },
+  "facing=east,kind=4,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_drawing",
+   "y": 90
+  },
+  "facing=south,kind=4,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_drawing",
+   "y": 180
+  },
+  "facing=west,kind=4,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_drawing",
+   "y": 270
+  },
+  "facing=north,kind=4,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_drawing_weight",
+   "y": 0
+  },
+  "facing=east,kind=4,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_drawing_weight",
+   "y": 90
+  },
+  "facing=south,kind=4,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_drawing_weight",
+   "y": 180
+  },
+  "facing=west,kind=4,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_drawing_weight",
+   "y": 270
+  },
+  "facing=north,kind=4,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_drawing_tilt",
+   "y": 0
+  },
+  "facing=east,kind=4,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_drawing_tilt",
+   "y": 90
+  },
+  "facing=south,kind=4,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_drawing_tilt",
+   "y": 180
+  },
+  "facing=west,kind=4,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_drawing_tilt",
+   "y": 270
+  },
+  "facing=north,kind=4,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_drawing_tilt_weight",
+   "y": 0
+  },
+  "facing=east,kind=4,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_drawing_tilt_weight",
+   "y": 90
+  },
+  "facing=south,kind=4,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_drawing_tilt_weight",
+   "y": 180
+  },
+  "facing=west,kind=4,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_drawing_tilt_weight",
+   "y": 270
+  },
+  "facing=north,kind=5,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_map",
+   "y": 0
+  },
+  "facing=east,kind=5,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_map",
+   "y": 90
+  },
+  "facing=south,kind=5,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_map",
+   "y": 180
+  },
+  "facing=west,kind=5,tilt=false,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_map",
+   "y": 270
+  },
+  "facing=north,kind=5,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_map_weight",
+   "y": 0
+  },
+  "facing=east,kind=5,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_map_weight",
+   "y": 90
+  },
+  "facing=south,kind=5,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_map_weight",
+   "y": 180
+  },
+  "facing=west,kind=5,tilt=false,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_map_weight",
+   "y": 270
+  },
+  "facing=north,kind=5,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_map_tilt",
+   "y": 0
+  },
+  "facing=east,kind=5,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_map_tilt",
+   "y": 90
+  },
+  "facing=south,kind=5,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_map_tilt",
+   "y": 180
+  },
+  "facing=west,kind=5,tilt=true,weight=false": {
+   "model": "mythology_olenchik:block/forest_page_map_tilt",
+   "y": 270
+  },
+  "facing=north,kind=5,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_map_tilt_weight",
+   "y": 0
+  },
+  "facing=east,kind=5,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_map_tilt_weight",
+   "y": 90
+  },
+  "facing=south,kind=5,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_map_tilt_weight",
+   "y": 180
+  },
+  "facing=west,kind=5,tilt=true,weight=true": {
+   "model": "mythology_olenchik:block/forest_page_map_tilt_weight",
+   "y": 270
+  }
+ }
+}

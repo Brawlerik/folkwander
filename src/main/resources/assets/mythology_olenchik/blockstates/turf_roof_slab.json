@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mythology_olenchik:block/turf_roof_slab"
+    },
+    "type=top": {
+      "model": "mythology_olenchik:block/turf_roof_slab_top"
+    },
+    "type=double": {
+      "model": "mythology_olenchik:block/turf_roof"
+    }
+  }
+}

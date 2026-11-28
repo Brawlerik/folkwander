@@ -1,0 +1,196 @@
+{
+  "variants": {
+    "awake=false,facing=north,kind=observer": {
+      "model": "mythology_olenchik:block/bark_face",
+      "y": 0
+    },
+    "awake=false,facing=east,kind=observer": {
+      "model": "mythology_olenchik:block/bark_face",
+      "y": 90
+    },
+    "awake=false,facing=south,kind=observer": {
+      "model": "mythology_olenchik:block/bark_face",
+      "y": 180
+    },
+    "awake=false,facing=west,kind=observer": {
+      "model": "mythology_olenchik:block/bark_face",
+      "y": 270
+    },
+    "awake=true,facing=north,kind=observer": {
+      "model": "mythology_olenchik:block/bark_face_awake",
+      "y": 0
+    },
+    "awake=true,facing=east,kind=observer": {
+      "model": "mythology_olenchik:block/bark_face_awake",
+      "y": 90
+    },
+    "awake=true,facing=south,kind=observer": {
+      "model": "mythology_olenchik:block/bark_face_awake",
+      "y": 180
+    },
+    "awake=true,facing=west,kind=observer": {
+      "model": "mythology_olenchik:block/bark_face_awake",
+      "y": 270
+    },
+    "awake=false,facing=north,kind=scream": {
+      "model": "mythology_olenchik:block/bark_face_scream",
+      "y": 0
+    },
+    "awake=false,facing=east,kind=scream": {
+      "model": "mythology_olenchik:block/bark_face_scream",
+      "y": 90
+    },
+    "awake=false,facing=south,kind=scream": {
+      "model": "mythology_olenchik:block/bark_face_scream",
+      "y": 180
+    },
+    "awake=false,facing=west,kind=scream": {
+      "model": "mythology_olenchik:block/bark_face_scream",
+      "y": 270
+    },
+    "awake=true,facing=north,kind=scream": {
+      "model": "mythology_olenchik:block/bark_face_scream_awake",
+      "y": 0
+    },
+    "awake=true,facing=east,kind=scream": {
+      "model": "mythology_olenchik:block/bark_face_scream_awake",
+      "y": 90
+    },
+    "awake=true,facing=south,kind=scream": {
+      "model": "mythology_olenchik:block/bark_face_scream_awake",
+      "y": 180
+    },
+    "awake=true,facing=west,kind=scream": {
+      "model": "mythology_olenchik:block/bark_face_scream_awake",
+      "y": 270
+    },
+    "awake=false,facing=north,kind=whisper": {
+      "model": "mythology_olenchik:block/bark_face_whisper",
+      "y": 0
+    },
+    "awake=false,facing=east,kind=whisper": {
+      "model": "mythology_olenchik:block/bark_face_whisper",
+      "y": 90
+    },
+    "awake=false,facing=south,kind=whisper": {
+      "model": "mythology_olenchik:block/bark_face_whisper",
+      "y": 180
+    },
+    "awake=false,facing=west,kind=whisper": {
+      "model": "mythology_olenchik:block/bark_face_whisper",
+      "y": 270
+    },
+    "awake=true,facing=north,kind=whisper": {
+      "model": "mythology_olenchik:block/bark_face_whisper_awake",
+      "y": 0
+    },
+    "awake=true,facing=east,kind=whisper": {
+      "model": "mythology_olenchik:block/bark_face_whisper_awake",
+      "y": 90
+    },
+    "awake=true,facing=south,kind=whisper": {
+      "model": "mythology_olenchik:block/bark_face_whisper_awake",
+      "y": 180
+    },
+    "awake=true,facing=west,kind=whisper": {
+      "model": "mythology_olenchik:block/bark_face_whisper_awake",
+      "y": 270
+    },
+    "awake=false,facing=north,kind=weep": {
+      "model": "mythology_olenchik:block/bark_face_weep",
+      "y": 0
+    },
+    "awake=false,facing=east,kind=weep": {
+      "model": "mythology_olenchik:block/bark_face_weep",
+      "y": 90
+    },
+    "awake=false,facing=south,kind=weep": {
+      "model": "mythology_olenchik:block/bark_face_weep",
+      "y": 180
+    },
+    "awake=false,facing=west,kind=weep": {
+      "model": "mythology_olenchik:block/bark_face_weep",
+      "y": 270
+    },
+    "awake=true,facing=north,kind=weep": {
+      "model": "mythology_olenchik:block/bark_face_weep_awake",
+      "y": 0
+    },
+    "awake=true,facing=east,kind=weep": {
+      "model": "mythology_olenchik:block/bark_face_weep_awake",
+      "y": 90
+    },
+    "awake=true,facing=south,kind=weep": {
+      "model": "mythology_olenchik:block/bark_face_weep_awake",
+      "y": 180
+    },
+    "awake=true,facing=west,kind=weep": {
+      "model": "mythology_olenchik:block/bark_face_weep_awake",
+      "y": 270
+    },
+    "awake=false,facing=north,kind=guard": {
+      "model": "mythology_olenchik:block/bark_face_guard",
+      "y": 0
+    },
+    "awake=false,facing=east,kind=guard": {
+      "model": "mythology_olenchik:block/bark_face_guard",
+      "y": 90
+    },
+    "awake=false,facing=south,kind=guard": {
+      "model": "mythology_olenchik:block/bark_face_guard",
+      "y": 180
+    },
+    "awake=false,facing=west,kind=guard": {
+      "model": "mythology_olenchik:block/bark_face_guard",
+      "y": 270
+    },
+    "awake=true,facing=north,kind=guard": {
+      "model": "mythology_olenchik:block/bark_face_guard_awake",
+      "y": 0
+    },
+    "awake=true,facing=east,kind=guard": {
+      "model": "mythology_olenchik:block/bark_face_guard_awake",
+      "y": 90
+    },
+    "awake=true,facing=south,kind=guard": {
+      "model": "mythology_olenchik:block/bark_face_guard_awake",
+      "y": 180
+    },
+    "awake=true,facing=west,kind=guard": {
+      "model": "mythology_olenchik:block/bark_face_guard_awake",
+      "y": 270
+    },
+    "awake=false,facing=north,kind=many": {
+      "model": "mythology_olenchik:block/bark_face_many",
+      "y": 0
+    },
+    "awake=false,facing=east,kind=many": {
+      "model": "mythology_olenchik:block/bark_face_many",
+      "y": 90
+    },
+    "awake=false,facing=south,kind=many": {
+      "model": "mythology_olenchik:block/bark_face_many",
+      "y": 180
+    },
+    "awake=false,facing=west,kind=many": {
+      "model": "mythology_olenchik:block/bark_face_many",
+      "y": 270
+    },
+    "awake=true,facing=north,kind=many": {
+      "model": "mythology_olenchik:block/bark_face_many_awake",
+      "y": 0
+    },
+    "awake=true,facing=east,kind=many": {
+      "model": "mythology_olenchik:block/bark_face_many_awake",
+      "y": 90
+    },
+    "awake=true,facing=south,kind=many": {
+      "model": "mythology_olenchik:block/bark_face_many_awake",
+      "y": 180
+    },
+    "awake=true,facing=west,kind=many": {
+      "model": "mythology_olenchik:block/bark_face_many_awake",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "feature": "mythology_olenchik:forest_forester",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 1
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

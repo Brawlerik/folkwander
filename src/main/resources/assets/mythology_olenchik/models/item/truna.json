@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/truna_head",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.0,
+        1.341,
+        0
+      ],
+      "scale": [
+        0.6458,
+        0.6458,
+        0.6458
+      ]
+    }
+  }
+}

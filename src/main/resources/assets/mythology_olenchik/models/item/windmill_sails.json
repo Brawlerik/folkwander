@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/windmill_sails_rotor",
+  "display": {
+    "gui": {
+      "rotation": [
+        12,
+        162,
+        0
+      ],
+      "translation": [
+        0.281,
+        0.18,
+        0
+      ],
+      "scale": [
+        0.2802,
+        0.2802,
+        0.2802
+      ]
+    }
+  }
+}

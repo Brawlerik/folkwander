@@ -1,0 +1,148 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "stage": "0",
+    "low": "false"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_s0"
+   }
+  },
+  {
+   "when": {
+    "stage": "0",
+    "low": "true"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_s0_low"
+   }
+  },
+  {
+   "when": {
+    "stage": "1",
+    "low": "false"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_s1"
+   }
+  },
+  {
+   "when": {
+    "stage": "1",
+    "low": "true"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_s1_low"
+   }
+  },
+  {
+   "when": {
+    "stage": "2",
+    "low": "false"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_s2"
+   }
+  },
+  {
+   "when": {
+    "stage": "2",
+    "low": "true"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_s2_low"
+   }
+  },
+  {
+   "when": {
+    "stage": "3",
+    "low": "false"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_s3"
+   }
+  },
+  {
+   "when": {
+    "stage": "3",
+    "low": "true"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_s3_low"
+   }
+  },
+  {
+   "when": {
+    "eggs": "1",
+    "low": "false"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_eggs1"
+   }
+  },
+  {
+   "when": {
+    "eggs": "1",
+    "low": "true"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_eggs1_low"
+   }
+  },
+  {
+   "when": {
+    "eggs": "2",
+    "low": "false"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_eggs2"
+   }
+  },
+  {
+   "when": {
+    "eggs": "2",
+    "low": "true"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_eggs2_low"
+   }
+  },
+  {
+   "when": {
+    "eggs": "3",
+    "low": "false"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_eggs3"
+   }
+  },
+  {
+   "when": {
+    "eggs": "3",
+    "low": "true"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_eggs3_low"
+   }
+  },
+  {
+   "when": {
+    "eggs": "4",
+    "low": "false"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_eggs4"
+   }
+  },
+  {
+   "when": {
+    "eggs": "4",
+    "low": "true"
+   },
+   "apply": {
+    "model": "mythology_olenchik:block/leleche_hnizdo_eggs4_low"
+   }
+  }
+ ]
+}

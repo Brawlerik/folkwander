@@ -1,0 +1,79 @@
+{
+ "parent": "block/block",
+ "render_type": "cutout",
+ "textures": {
+  "w": "minecraft:block/spruce_planks",
+  "b": "mythology_olenchik:block/decor/bread",
+  "particle": "minecraft:block/spruce_planks"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    0,
+    2
+   ],
+   "to": [
+    15,
+    1.5,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      14.5,
+      15,
+      16
+     ],
+     "texture": "#w"
+    },
+    "south": {
+     "uv": [
+      1,
+      14.5,
+      15,
+      16
+     ],
+     "texture": "#w"
+    },
+    "east": {
+     "uv": [
+      2,
+      14.5,
+      14,
+      16
+     ],
+     "texture": "#w"
+    },
+    "west": {
+     "uv": [
+      2,
+      14.5,
+      14,
+      16
+     ],
+     "texture": "#w"
+    },
+    "up": {
+     "uv": [
+      1,
+      2,
+      15,
+      14
+     ],
+     "texture": "#w"
+    },
+    "down": {
+     "uv": [
+      1,
+      2,
+      15,
+      14
+     ],
+     "texture": "#w"
+    }
+   }
+  }
+ ]
+}

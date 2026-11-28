@@ -1,0 +1,44 @@
+{
+ "parent": "item/generated",
+ "textures": {
+  "layer0": "mythology_olenchik:item/forest_page_torn"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 1
+   },
+   "model": "mythology_olenchik:item/forest_page_torn"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 2
+   },
+   "model": "mythology_olenchik:item/forest_page_bark"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 3
+   },
+   "model": "mythology_olenchik:item/forest_page_letter"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 4
+   },
+   "model": "mythology_olenchik:item/forest_page_notebook"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 5
+   },
+   "model": "mythology_olenchik:item/forest_page_drawing"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 6
+   },
+   "model": "mythology_olenchik:item/forest_page_map"
+  }
+ ]
+}

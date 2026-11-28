@@ -1,0 +1,350 @@
+{
+  "forest.mythology_olenchik.lost.hint": [
+    "Спадає на думку бабусине: «Заблукав у лісі — виверни одяг навиворіт, то лісовик і відступиться». (Присядьте з порожніми руками й натисніть «використати», дивлячись під ноги.)",
+    "You remember grandmother's words: \"Lost in the woods? Turn your clothes inside out, and the forest spirit lets go.\" (Sneak with empty hands and use, looking at your feet.)"
+  ],
+  "forest.mythology_olenchik.lost.same_place": [
+    "Та сама суха береза з ліхтарем… Ви вже проходили тут.",
+    "The same dead birch with the lantern… You have passed here before."
+  ],
+  "forest.mythology_olenchik.lost.forced": [
+    "Хаща неохоче розступається. Ліс запам'ятав, як ви ламали собі дорогу.",
+    "The thicket parts reluctantly. The forest remembers how you broke your way out."
+  ],
+  "forest.mythology_olenchik.lost.inside_out": [
+    "Ви вивертаєте одяг навиворіт. Стежки ніби стають на свої місця.",
+    "You turn your clothes inside out. The paths seem to settle back into place."
+  ],
+  "entity.mythology_olenchik.living_roots": [
+    "Живе коріння",
+    "Living roots"
+  ],
+  "entity.mythology_olenchik.tree_face": [
+    "Лице дерева",
+    "Tree face"
+  ],
+  "item.mythology_olenchik.forest_page": [
+    "Знайдена сторінка",
+    "Found page"
+  ],
+  "block.mythology_olenchik.forest_page": [
+    "Сторінка на землі",
+    "Page on the ground"
+  ],
+  "forest.mythology_olenchik.page.kind.0": [
+    "Вирвана сторінка",
+    "A torn-out page"
+  ],
+  "forest.mythology_olenchik.page.kind.1": [
+    "Лист на бересті",
+    "A letter on birch bark"
+  ],
+  "forest.mythology_olenchik.page.kind.2": [
+    "Лист із сургучем",
+    "A letter with a wax seal"
+  ],
+  "forest.mythology_olenchik.page.kind.3": [
+    "Сторінка із записника",
+    "A notebook page"
+  ],
+  "forest.mythology_olenchik.page.kind.4": [
+    "Малюнок вуглиною",
+    "A charcoal drawing"
+  ],
+  "forest.mythology_olenchik.page.kind.5": [
+    "Клапоть мапи",
+    "A scrap of a map"
+  ],
+  "forest.mythology_olenchik.page.wrapped": [
+    "У сторінку було загорнуто: %s",
+    "Something was wrapped in the page: %s"
+  ],
+  "forest.mythology_olenchik.page.wrapped_note": [
+    "(у аркуш щось було загорнуто)",
+    "(something was wrapped in it)"
+  ],
+  "forest.mythology_olenchik.page.evidence": [
+    "Свідчення про давню угоду (%s/3).",
+    "Testimony about the old covenant (%s/3)."
+  ],
+  "forest.mythology_olenchik.page.swallowed.title": [
+    "Мокрий аркуш",
+    "A soaked page"
+  ],
+  "forest.mythology_olenchik.page.swallowed.body": [
+    "Всередині воно не має кори. Тільки мокре коріння і зуби із сучків. Я бив сокирою, поки не виплюнуло. Хто це читає: не лягай спати під дубом, що усміхається. І не стій у нього перед ротом.",
+    "Inside it has no bark. Only wet roots and teeth made of knots. I hit it with the axe until it spat me out. Whoever reads this: never sleep under an oak that smiles. And never stand before its mouth."
+  ],
+  "forest.mythology_olenchik.page.hunter.title": [
+    "Записник мисливця, третій день",
+    "Hunter's notebook, third day"
+  ],
+  "forest.mythology_olenchik.page.hunter.body": [
+    "Стежу за ялиною біля броду. Вчора вона стояла лівіше від каменя, сьогодні правіше. Поки дивлюся, вона стоїть. Варто відвернутися, і чую кроки, важкі, ніби мокрий віз котиться. Обертатися треба повільно, тоді воно лиш вдає, що спить. Різко обернешся, і воно вже не вдаватиме.",
+    "I am watching the spruce by the ford. Yesterday it stood left of the stone, today to the right. While I look, it stands still. The moment I look away I hear steps, heavy, like a wet cart rolling. Turn slowly, and it only pretends to sleep. Turn sharply, and it will stop pretending."
+  ],
+  "forest.mythology_olenchik.page.faces.title": [
+    "Що просять дерева з лицями",
+    "What the faced trees ask for"
+  ],
+  "forest.mythology_olenchik.page.faces.body": [
+    "Записала, як баба казала. Крикуха: витягни клин з її рани, три рази сокирою. Плакуча: замаж рану глиною, а тоді приклади мох. Шептуха загадує загадку: дай їй відгадку в руки. Сторожка: без гостинця не підходь, дай їй хліба. Многолика: торкнися того лиця, що спить. Старий спостерігач хоче, щоб ти посадив за нього нове дерево.",
+    "Written down as grandmother told it. The Screamer: pull the wedge from her wound, three blows of an axe. The Weeper: smear the wound with clay, then lay moss on it. The Whisperer asks a riddle: put the answer in its hands. The Guard: never come without a gift, give it bread. The Many-faced: touch the face that sleeps. The old Watcher wants you to plant a new tree in its stead."
+  ],
+  "forest.mythology_olenchik.page.roots.title": [
+    "Обірваний аркуш",
+    "A ripped page"
+  ],
+  "forest.mythology_olenchik.page.roots.body": [
+    "…біля старих дубів коріння вилазить, як вужі. Як ухопить за ноги, не смикайся, бо затягне ближче. Бий його, поки не відпустить. А як бачиш, що земля довкола дуба розрита й свіжа, обходь його далеко.",
+    "…near the old oaks the roots crawl out like grass snakes. If they grab your legs, do not jerk, they only pull you closer. Strike them until they let go. And if the earth around an oak looks freshly dug, walk far around it."
+  ],
+  "forest.mythology_olenchik.page.lost.title": [
+    "Мапа, яка ходить колом",
+    "A map that walks in circles"
+  ],
+  "forest.mythology_olenchik.page.lost.body": [
+    "Тричі виходив до тієї ж берези з ліхтарем. Дописую, поки пам'ятаю: виверни свитку навиворіт, тоді він відступиться. Або знайди його мітку й прочитай. Можна ще ламати хащу, але тоді він тебе запам'ятає.",
+    "Three times I came back to the same birch with the lantern. Writing it while I still remember: turn your coat inside out and he lets go. Or find his mark and read it. You can also break through the thicket, but then he will remember you."
+  ],
+  "forest.mythology_olenchik.page.signs.title": [
+    "Знаки на деревах",
+    "Signs on the trees"
+  ],
+  "forest.mythology_olenchik.page.signs.body": [
+    "Колесо з шістьма спицями: тут ходить сам Господар. Перехрещені гілки: не звертай зі стежки. Трилисник із вузлом: тут можна просити й лишати гостинець. Хто їх вішає, не знаю. Може, він сам.",
+    "A wheel with six spokes: the Master himself walks here. Crossed branches: do not leave the path. A trefoil with a knot: here you may ask and leave a gift. Who hangs them, I do not know. Maybe he does."
+  ],
+  "forest.mythology_olenchik.page.wife.title": [
+    "Миколі від Оксани",
+    "To Mykola, from Oksana"
+  ],
+  "forest.mythology_olenchik.page.wife.body": [
+    "Миколо, вертайся до Покрови. Діти питають, чи ти вже зрубав той дуб, що обіцяв. Не рубай його, прошу тебе. Баба Ганна каже, що з того лісу ще ніхто не вертався з дубом на возі. А без дуба вертаються всі. Твоя Оксана.",
+    "Mykola, come home by the Feast of the Protection. The children ask whether you have felled the oak you promised. Do not fell it, I beg you. Granny Hanna says nobody has ever come back from that forest with an oak on the cart. Everyone who leaves the oak comes back. Your Oksana."
+  ],
+  "forest.mythology_olenchik.page.child.title": [
+    "Дитячий малюнок",
+    "A child's drawing"
+  ],
+  "forest.mythology_olenchik.page.child.body": [
+    "Підпис кривими літерами: «Дідусь Пеньок. Він вищий за нашу хату. Борода з моху. Приносить ягоди, якщо не кричати й не ламати гілля».",
+    "Signed in crooked letters: \"Grandpa Stump. He is taller than our house. His beard is moss. He brings berries if you do not shout or break branches.\""
+  ],
+  "forest.mythology_olenchik.page.master.title": [
+    "Бересто з вуглиною",
+    "Birch bark with charcoal"
+  ],
+  "forest.mythology_olenchik.page.master.body": [
+    "Господар лісів не ходить, це ліс ходить за ним. Хто його побачить, спершу побачить оленів, білих, як іній. А вже тоді рогатий вінець над деревами. Не біжи. Він не любить тих, хто тікає.",
+    "The Master of forests does not walk, the forest walks after him. Whoever sees him first sees the deer, white as hoarfrost, and only then the antlered crown above the trees. Do not run. He does not like those who flee."
+  ],
+  "forest.mythology_olenchik.page.poacher.title": [
+    "Сторінка браконьєра",
+    "A poacher's page"
+  ],
+  "forest.mythology_olenchik.page.poacher.body": [
+    "Білий олень вартий трьох корів. Двічі цілився, і двічі стріла пішла в дуб. На третій раз дуб відповів. Ногу досі тягну. Більше сюди не піду.",
+    "A white deer is worth three cows. Twice I took aim, twice the arrow went into an oak. The third time the oak answered. I still drag my leg. I will not come back here."
+  ],
+  "forest.mythology_olenchik.page.talk.title": [
+    "Як говорити з лісовиком",
+    "How to speak with a forest spirit"
+  ],
+  "forest.mythology_olenchik.page.talk.body": [
+    "Лісовик говорить лише з тим, хто його не кличе. Довго в очі не дивись, бо втече. Стань, опусти сокиру, поклади хліб на пень, тоді вийде. А вночі не відповідай тим, хто кличе твоїм голосом або голосом твоєї матері.",
+    "A forest spirit speaks only to one who does not call it. Do not stare into its eyes, or it flees. Stand still, lower your axe, put bread on a stump, and it will come out. And at night never answer anyone who calls in your own voice, or in your mother's."
+  ],
+  "forest.mythology_olenchik.page.order.title": [
+    "Наказ лісничого",
+    "The forester's order"
+  ],
+  "forest.mythology_olenchik.page.order.body": [
+    "Хто рубатиме живий дуб у пущі, сплатить сам, і не панові. Ліс розплатиться швидше за пана. Вчора Іван зрубав ясена біля броду. Сьогодні на тому місці стоять три ясени, а Івана нема.",
+    "Whoever fells a living oak in the wild wood will pay himself, and not to the lord. The forest settles accounts faster than any lord. Yesterday Ivan felled an ash by the ford. Today three ashes stand there, and Ivan is gone."
+  ],
+  "forest.mythology_olenchik.page.steps.title": [
+    "Кроки за спиною",
+    "Steps behind me"
+  ],
+  "forest.mythology_olenchik.page.steps.body": [
+    "Чую кроки, коли йду. Зупиняюся, і вони зупиняються. Обернувся, а за мною на стежці стоїть дуб. Учора стежка була чиста. Сьогодні дуб на ній, і коріння в нього ще не встигло вгрузнути в землю.",
+    "I hear steps as I walk. I stop, they stop. I turned around, and behind me on the path stood an oak. Yesterday the path was clear. Today the oak stands on it, and its roots have not yet sunk into the ground."
+  ],
+  "forest.mythology_olenchik.page.mokhovyk.title": [
+    "Про моховиків",
+    "About the moss-folk"
+  ],
+  "forest.mythology_olenchik.page.mokhovyk.body": [
+    "Моховики невеликі, з долоню чи до коліна, сірі й зелені, як пень у тіні. Вони стережуть грибні кола й мох на північному боці. Не топчи їхнього моху, і вони виведуть, коли заблукаєш.",
+    "The moss-folk are small, from a palm to a knee, grey and green like a stump in shade. They guard the fairy rings and the moss on the north side. Do not trample their moss, and they will lead you out when you are lost."
+  ],
+  "forest.mythology_olenchik.page.deer.title": [
+    "Про білих оленів",
+    "About the white deer"
+  ],
+  "forest.mythology_olenchik.page.deer.body": [
+    "Білі олені — худоба лісовика. Він їх пасе, як пастух. Бачиш оленя, то знай, що десь поруч і пастух дивиться. Не цілься. Краще вклонися і йди своєю дорогою.",
+    "The white deer are the forest spirit's herd; he tends them like a shepherd. If you see a deer, know the shepherd is near and watching. Do not take aim. Better bow and go your way."
+  ],
+  "forest.mythology_olenchik.hang.0.1": [
+    "Не йди",
+    "Don't follow"
+  ],
+  "forest.mythology_olenchik.hang.0.2": [
+    "за вогником",
+    "the light"
+  ],
+  "forest.mythology_olenchik.hang.1.1": [
+    "Тут був",
+    "Petro was"
+  ],
+  "forest.mythology_olenchik.hang.1.2": [
+    "Петро. 3 дні",
+    "here. 3 days"
+  ],
+  "forest.mythology_olenchik.hang.2.1": [
+    "Вихід —",
+    "The way out"
+  ],
+  "forest.mythology_olenchik.hang.2.2": [
+    "за сонцем",
+    "is sunward"
+  ],
+  "forest.mythology_olenchik.hang.3.1": [
+    "Не вір",
+    "Don't trust"
+  ],
+  "forest.mythology_olenchik.hang.3.2": [
+    "табличкам",
+    "the signs"
+  ],
+  "forest.mythology_olenchik.hang.4.1": [
+    "Ліворуч",
+    "A brook"
+  ],
+  "forest.mythology_olenchik.hang.4.2": [
+    "струмок",
+    "to the left"
+  ],
+  "forest.mythology_olenchik.hang.5.1": [
+    "Повертай",
+    "Keep turning"
+  ],
+  "forest.mythology_olenchik.hang.5.2": [
+    "праворуч",
+    "right"
+  ],
+  "forest.mythology_olenchik.hang.6.1": [
+    "Ми дали",
+    "We gave"
+  ],
+  "forest.mythology_olenchik.hang.6.2": [
+    "слово лісу",
+    "our word"
+  ],
+  "forest.mythology_olenchik.hang.7.1": [
+    "Хліб, сіль",
+    "Bread, salt"
+  ],
+  "forest.mythology_olenchik.hang.7.2": [
+    "і тиша",
+    "and silence"
+  ],
+  "forest.mythology_olenchik.hang.8.1": [
+    "Шукаю",
+    "Looking for"
+  ],
+  "forest.mythology_olenchik.hang.8.2": [
+    "доню Галю",
+    "my Halia"
+  ],
+  "forest.mythology_olenchik.hang.9.1": [
+    "Іди за",
+    "Follow"
+  ],
+  "forest.mythology_olenchik.hang.9.2": [
+    "оленем",
+    "the deer"
+  ],
+  "forest.mythology_olenchik.hang.10.1": [
+    "Не рубай",
+    "Don't cut"
+  ],
+  "forest.mythology_olenchik.hang.10.2": [
+    "живого",
+    "the living"
+  ],
+  "forest.mythology_olenchik.hang.11.1": [
+    "Тут коло.",
+    "A circle."
+  ],
+  "forest.mythology_olenchik.hang.11.2": [
+    "Стань.",
+    "Stop."
+  ],
+  "forest.mythology_olenchik.hang.12.1": [
+    "Я тут",
+    "Fourth time"
+  ],
+  "forest.mythology_olenchik.hang.12.2": [
+    "вчетверте",
+    "I'm here"
+  ],
+  "forest.mythology_olenchik.hang.13.1": [
+    "Стежка",
+    "The path"
+  ],
+  "forest.mythology_olenchik.hang.13.2": [
+    "водить",
+    "leads astray"
+  ],
+  "forest.mythology_olenchik.hang.14.1": [
+    "Не спи",
+    "Don't sleep"
+  ],
+  "forest.mythology_olenchik.hang.14.2": [
+    "під дубом",
+    "under oaks"
+  ],
+  "forest.mythology_olenchik.hang.15.1": [
+    "Мамо, я",
+    "Mother, I"
+  ],
+  "forest.mythology_olenchik.hang.15.2": [
+    "вернуся",
+    "will return"
+  ],
+  "forest.mythology_olenchik.hang.16.1": [
+    "Стежка",
+    "The path"
+  ],
+  "forest.mythology_olenchik.hang.16.2": [
+    "бреше",
+    "lies"
+  ],
+  "forest.mythology_olenchik.hang.17.1": [
+    "Виверни",
+    "Turn your coat"
+  ],
+  "forest.mythology_olenchik.hang.17.2": [
+    "свитку",
+    "inside out"
+  ],
+  "forest.mythology_olenchik.notches.0.1": [
+    "IIIII IIIII",
+    "IIIII IIIII"
+  ],
+  "forest.mythology_olenchik.notches.0.2": [
+    "IIIII II",
+    "IIIII II"
+  ],
+  "forest.mythology_olenchik.notches.1.1": [
+    "IIIII IIIII",
+    "IIIII IIIII"
+  ],
+  "forest.mythology_olenchik.notches.1.2": [
+    "IIIII IIIII III",
+    "IIIII IIIII III"
+  ]
+}

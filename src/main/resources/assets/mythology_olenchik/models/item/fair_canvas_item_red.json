@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/fair_canvas_red_0",
+  "display": {
+    "gui": {
+      "rotation": [
+        40,
+        213,
+        0
+      ],
+      "translation": [
+        -0.0,
+        3.461,
+        0
+      ],
+      "scale": [
+        0.619,
+        0.619,
+        0.619
+      ]
+    }
+  }
+}

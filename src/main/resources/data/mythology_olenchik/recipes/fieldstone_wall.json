@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "mythology_olenchik:fieldstone"
+    }
+  },
+  "result": {
+    "item": "mythology_olenchik:fieldstone_wall",
+    "count": 6
+  }
+}

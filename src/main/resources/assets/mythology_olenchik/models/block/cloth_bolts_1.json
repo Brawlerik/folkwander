@@ -1,0 +1,123 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "particle": "mythology_olenchik:block/fair_canvas_red",
+  "e": "minecraft:block/stripped_birch_log",
+  "c0": "mythology_olenchik:block/fair_canvas_red"
+ },
+ "elements": [
+  {
+   "from": [
+    0.5,
+    0,
+    2
+   ],
+   "to": [
+    15.5,
+    4,
+    6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#c0"
+    },
+    "south": {
+     "texture": "#c0"
+    },
+    "up": {
+     "texture": "#c0"
+    },
+    "down": {
+     "texture": "#c0"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0.5,
+    2.5
+   ],
+   "to": [
+    0.5,
+    3.5,
+    5.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#c0"
+    },
+    "south": {
+     "texture": "#c0"
+    },
+    "east": {
+     "texture": "#c0"
+    },
+    "west": {
+     "texture": "#c0"
+    },
+    "up": {
+     "texture": "#c0"
+    },
+    "down": {
+     "texture": "#c0"
+    }
+   }
+  },
+  {
+   "from": [
+    15.5,
+    0.5,
+    2.5
+   ],
+   "to": [
+    16,
+    3.5,
+    5.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#c0"
+    },
+    "south": {
+     "texture": "#c0"
+    },
+    "east": {
+     "texture": "#c0"
+    },
+    "west": {
+     "texture": "#c0"
+    },
+    "up": {
+     "texture": "#c0"
+    },
+    "down": {
+     "texture": "#c0"
+    }
+   }
+  },
+  {
+   "from": [
+    7.25,
+    -0.01,
+    1.99
+   ],
+   "to": [
+    8.75,
+    4.01,
+    6.01
+   ],
+   "faces": {
+    "north": {
+     "texture": "#e"
+    },
+    "south": {
+     "texture": "#e"
+    },
+    "up": {
+     "texture": "#e"
+    }
+   }
+  }
+ ]
+}

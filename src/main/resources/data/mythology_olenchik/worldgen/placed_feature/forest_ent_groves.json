@@ -1,0 +1,22 @@
+{
+  "feature": "mythology_olenchik:ent_grove",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 4
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR_WG"
+    },
+    {
+      "type": "mythology_olenchik:not_in_site"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

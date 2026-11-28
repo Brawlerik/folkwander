@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/wall_fountain",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        1.867,
+        -0.875,
+        0
+      ],
+      "scale": [
+        0.6602,
+        0.6602,
+        0.6602
+      ]
+    }
+  }
+}

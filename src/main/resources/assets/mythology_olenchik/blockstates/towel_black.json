@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "facing=north,style=0": {
+      "model": "mythology_olenchik:block/towel_black"
+    },
+    "facing=north,style=1": {
+      "model": "mythology_olenchik:block/towel_black_drape"
+    },
+    "facing=north,style=2": {
+      "model": "mythology_olenchik:block/towel_black_knot"
+    },
+    "facing=east,style=0": {
+      "model": "mythology_olenchik:block/towel_black",
+      "y": 90
+    },
+    "facing=east,style=1": {
+      "model": "mythology_olenchik:block/towel_black_drape",
+      "y": 90
+    },
+    "facing=east,style=2": {
+      "model": "mythology_olenchik:block/towel_black_knot",
+      "y": 90
+    },
+    "facing=south,style=0": {
+      "model": "mythology_olenchik:block/towel_black",
+      "y": 180
+    },
+    "facing=south,style=1": {
+      "model": "mythology_olenchik:block/towel_black_drape",
+      "y": 180
+    },
+    "facing=south,style=2": {
+      "model": "mythology_olenchik:block/towel_black_knot",
+      "y": 180
+    },
+    "facing=west,style=0": {
+      "model": "mythology_olenchik:block/towel_black",
+      "y": 270
+    },
+    "facing=west,style=1": {
+      "model": "mythology_olenchik:block/towel_black_drape",
+      "y": 270
+    },
+    "facing=west,style=2": {
+      "model": "mythology_olenchik:block/towel_black_knot",
+      "y": 270
+    }
+  }
+}

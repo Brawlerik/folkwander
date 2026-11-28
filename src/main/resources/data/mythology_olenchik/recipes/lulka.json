@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    "a a",
+    "aa "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:oak_wood"
+    }
+  },
+  "result": {
+    "item": "mythology_olenchik:wooden_pipe",
+    "count": 1
+  }
+}

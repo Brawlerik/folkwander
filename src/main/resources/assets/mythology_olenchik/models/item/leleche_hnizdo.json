@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/leleche_hnizdo",
+  "display": {
+    "gui": {
+      "rotation": [
+        40,
+        213,
+        0
+      ],
+      "translation": [
+        -0.0,
+        3.251,
+        0
+      ],
+      "scale": [
+        0.7074,
+        0.7074,
+        0.7074
+      ]
+    }
+  }
+}

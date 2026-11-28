@@ -1,0 +1,80 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mythology_olenchik:painting/wall_poster_0_0"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "mythology_olenchik:poster_design": 0.0
+      },
+      "model": "mythology_olenchik:item/wall_poster_0_0"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:poster_design": 0.015625
+      },
+      "model": "mythology_olenchik:item/wall_poster_0_1"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:poster_design": 0.03125
+      },
+      "model": "mythology_olenchik:item/wall_poster_0_2"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:poster_design": 0.046875
+      },
+      "model": "mythology_olenchik:item/wall_poster_0_3"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:poster_design": 0.0625
+      },
+      "model": "mythology_olenchik:item/wall_poster_0_4"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:poster_design": 0.078125
+      },
+      "model": "mythology_olenchik:item/wall_poster_0_5"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:poster_design": 0.09375
+      },
+      "model": "mythology_olenchik:item/wall_poster_1_0"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:poster_design": 0.109375
+      },
+      "model": "mythology_olenchik:item/wall_poster_1_1"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:poster_design": 0.125
+      },
+      "model": "mythology_olenchik:item/wall_poster_1_2"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:poster_design": 0.140625
+      },
+      "model": "mythology_olenchik:item/wall_poster_1_3"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:poster_design": 0.15625
+      },
+      "model": "mythology_olenchik:item/wall_poster_1_4"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:poster_design": 0.171875
+      },
+      "model": "mythology_olenchik:item/wall_poster_1_5"
+    }
+  ]
+}

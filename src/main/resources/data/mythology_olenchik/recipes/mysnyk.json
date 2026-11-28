@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SSS",
+    "PCP",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:oak_slab"
+    },
+    "P": {
+      "item": "minecraft:stick"
+    },
+    "C": {
+      "item": "minecraft:flower_pot"
+    }
+  },
+  "result": {
+    "item": "mythology_olenchik:mysnyk",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/poster_theatre",
+  "display": {
+    "gui": {
+      "rotation": [
+        11,
+        158,
+        0
+      ],
+      "translation": [
+        -2.702,
+        -1.276,
+        0
+      ],
+      "scale": [
+        0.9248,
+        0.9248,
+        0.9248
+      ]
+    }
+  }
+}

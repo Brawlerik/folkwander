@@ -1,0 +1,30 @@
+{
+  "camera": {
+    "position": [
+      8,
+      31,
+      -45
+    ],
+    "target": [
+      8,
+      25,
+      8
+    ],
+    "fov": 48,
+    "transition": 0.7
+  },
+  "idle_visible": false,
+  "interface": {
+    "inventory_panel": false,
+    "hide_hud": true,
+    "hide_chat": true
+  },
+  "nodes": [],
+  "clear_view": {
+    "entities": false,
+    "particles": true,
+    "radius": 16,
+    "soft": 12,
+    "blocks": true
+  }
+}

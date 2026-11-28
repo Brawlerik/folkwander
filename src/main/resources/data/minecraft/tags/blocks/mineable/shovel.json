@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "mythology_olenchik:turf_roof",
+    "mythology_olenchik:turf_roof_stairs",
+    "mythology_olenchik:turf_roof_slab",
+    "mythology_olenchik:saman",
+    "mythology_olenchik:mazanka",
+    "mythology_olenchik:mazanka_blue",
+    "mythology_olenchik:painted_wall"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "parent": "mythology_olenchik:block/sign_bread",
+  "overrides": [
+    {
+      "predicate": {
+        "mythology_olenchik:sign_design": 0.0625
+      },
+      "model": "mythology_olenchik:item/sign_boot"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:sign_design": 0.125
+      },
+      "model": "mythology_olenchik:item/sign_mug"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:sign_design": 0.1875
+      },
+      "model": "mythology_olenchik:item/sign_bottle"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:sign_design": 0.25
+      },
+      "model": "mythology_olenchik:item/sign_scissors"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:sign_design": 0.3125
+      },
+      "model": "mythology_olenchik:item/sign_pot"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:sign_design": 0.375
+      },
+      "model": "mythology_olenchik:item/sign_book"
+    },
+    {
+      "predicate": {
+        "mythology_olenchik:sign_design": 0.4375
+      },
+      "model": "mythology_olenchik:item/sign_anvil"
+    }
+  ]
+}

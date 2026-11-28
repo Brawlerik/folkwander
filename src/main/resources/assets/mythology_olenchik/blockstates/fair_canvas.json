@@ -1,0 +1,2564 @@
+{
+  "variants": {
+    "color=white,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_white_0",
+      "y": 0
+    },
+    "color=white,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_white_0",
+      "y": 90
+    },
+    "color=white,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_white_0",
+      "y": 180
+    },
+    "color=white,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_white_0",
+      "y": 270
+    },
+    "color=white,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_white_1",
+      "y": 0
+    },
+    "color=white,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_white_1",
+      "y": 90
+    },
+    "color=white,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_white_1",
+      "y": 180
+    },
+    "color=white,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_white_1",
+      "y": 270
+    },
+    "color=white,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_white_2",
+      "y": 0
+    },
+    "color=white,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_white_2",
+      "y": 90
+    },
+    "color=white,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_white_2",
+      "y": 180
+    },
+    "color=white,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_white_2",
+      "y": 270
+    },
+    "color=white,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_white_3",
+      "y": 0
+    },
+    "color=white,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_white_3",
+      "y": 90
+    },
+    "color=white,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_white_3",
+      "y": 180
+    },
+    "color=white,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_white_3",
+      "y": 270
+    },
+    "color=white,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_white_4",
+      "y": 0
+    },
+    "color=white,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_white_4",
+      "y": 90
+    },
+    "color=white,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_white_4",
+      "y": 180
+    },
+    "color=white,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_white_4",
+      "y": 270
+    },
+    "color=white,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_white_5",
+      "y": 0
+    },
+    "color=white,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_white_5",
+      "y": 90
+    },
+    "color=white,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_white_5",
+      "y": 180
+    },
+    "color=white,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_white_5",
+      "y": 270
+    },
+    "color=white,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_white_6",
+      "y": 0
+    },
+    "color=white,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_white_6",
+      "y": 90
+    },
+    "color=white,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_white_6",
+      "y": 180
+    },
+    "color=white,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_white_6",
+      "y": 270
+    },
+    "color=white,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_white_7",
+      "y": 0
+    },
+    "color=white,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_white_7",
+      "y": 90
+    },
+    "color=white,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_white_7",
+      "y": 180
+    },
+    "color=white,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_white_7",
+      "y": 270
+    },
+    "color=white,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_white_8",
+      "y": 0
+    },
+    "color=white,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_white_8",
+      "y": 90
+    },
+    "color=white,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_white_8",
+      "y": 180
+    },
+    "color=white,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_white_8",
+      "y": 270
+    },
+    "color=white,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_white_9",
+      "y": 0
+    },
+    "color=white,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_white_9",
+      "y": 90
+    },
+    "color=white,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_white_9",
+      "y": 180
+    },
+    "color=white,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_white_9",
+      "y": 270
+    },
+    "color=orange,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_0",
+      "y": 0
+    },
+    "color=orange,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_0",
+      "y": 90
+    },
+    "color=orange,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_0",
+      "y": 180
+    },
+    "color=orange,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_0",
+      "y": 270
+    },
+    "color=orange,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_1",
+      "y": 0
+    },
+    "color=orange,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_1",
+      "y": 90
+    },
+    "color=orange,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_1",
+      "y": 180
+    },
+    "color=orange,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_1",
+      "y": 270
+    },
+    "color=orange,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_2",
+      "y": 0
+    },
+    "color=orange,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_2",
+      "y": 90
+    },
+    "color=orange,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_2",
+      "y": 180
+    },
+    "color=orange,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_2",
+      "y": 270
+    },
+    "color=orange,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_3",
+      "y": 0
+    },
+    "color=orange,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_3",
+      "y": 90
+    },
+    "color=orange,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_3",
+      "y": 180
+    },
+    "color=orange,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_3",
+      "y": 270
+    },
+    "color=orange,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_4",
+      "y": 0
+    },
+    "color=orange,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_4",
+      "y": 90
+    },
+    "color=orange,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_4",
+      "y": 180
+    },
+    "color=orange,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_4",
+      "y": 270
+    },
+    "color=orange,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_5",
+      "y": 0
+    },
+    "color=orange,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_5",
+      "y": 90
+    },
+    "color=orange,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_5",
+      "y": 180
+    },
+    "color=orange,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_5",
+      "y": 270
+    },
+    "color=orange,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_6",
+      "y": 0
+    },
+    "color=orange,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_6",
+      "y": 90
+    },
+    "color=orange,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_6",
+      "y": 180
+    },
+    "color=orange,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_6",
+      "y": 270
+    },
+    "color=orange,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_7",
+      "y": 0
+    },
+    "color=orange,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_7",
+      "y": 90
+    },
+    "color=orange,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_7",
+      "y": 180
+    },
+    "color=orange,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_7",
+      "y": 270
+    },
+    "color=orange,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_8",
+      "y": 0
+    },
+    "color=orange,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_8",
+      "y": 90
+    },
+    "color=orange,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_8",
+      "y": 180
+    },
+    "color=orange,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_8",
+      "y": 270
+    },
+    "color=orange,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_9",
+      "y": 0
+    },
+    "color=orange,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_9",
+      "y": 90
+    },
+    "color=orange,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_9",
+      "y": 180
+    },
+    "color=orange,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_orange_9",
+      "y": 270
+    },
+    "color=magenta,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_0",
+      "y": 0
+    },
+    "color=magenta,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_0",
+      "y": 90
+    },
+    "color=magenta,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_0",
+      "y": 180
+    },
+    "color=magenta,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_0",
+      "y": 270
+    },
+    "color=magenta,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_1",
+      "y": 0
+    },
+    "color=magenta,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_1",
+      "y": 90
+    },
+    "color=magenta,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_1",
+      "y": 180
+    },
+    "color=magenta,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_1",
+      "y": 270
+    },
+    "color=magenta,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_2",
+      "y": 0
+    },
+    "color=magenta,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_2",
+      "y": 90
+    },
+    "color=magenta,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_2",
+      "y": 180
+    },
+    "color=magenta,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_2",
+      "y": 270
+    },
+    "color=magenta,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_3",
+      "y": 0
+    },
+    "color=magenta,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_3",
+      "y": 90
+    },
+    "color=magenta,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_3",
+      "y": 180
+    },
+    "color=magenta,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_3",
+      "y": 270
+    },
+    "color=magenta,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_4",
+      "y": 0
+    },
+    "color=magenta,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_4",
+      "y": 90
+    },
+    "color=magenta,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_4",
+      "y": 180
+    },
+    "color=magenta,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_4",
+      "y": 270
+    },
+    "color=magenta,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_5",
+      "y": 0
+    },
+    "color=magenta,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_5",
+      "y": 90
+    },
+    "color=magenta,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_5",
+      "y": 180
+    },
+    "color=magenta,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_5",
+      "y": 270
+    },
+    "color=magenta,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_6",
+      "y": 0
+    },
+    "color=magenta,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_6",
+      "y": 90
+    },
+    "color=magenta,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_6",
+      "y": 180
+    },
+    "color=magenta,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_6",
+      "y": 270
+    },
+    "color=magenta,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_7",
+      "y": 0
+    },
+    "color=magenta,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_7",
+      "y": 90
+    },
+    "color=magenta,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_7",
+      "y": 180
+    },
+    "color=magenta,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_7",
+      "y": 270
+    },
+    "color=magenta,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_8",
+      "y": 0
+    },
+    "color=magenta,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_8",
+      "y": 90
+    },
+    "color=magenta,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_8",
+      "y": 180
+    },
+    "color=magenta,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_8",
+      "y": 270
+    },
+    "color=magenta,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_9",
+      "y": 0
+    },
+    "color=magenta,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_9",
+      "y": 90
+    },
+    "color=magenta,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_9",
+      "y": 180
+    },
+    "color=magenta,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_magenta_9",
+      "y": 270
+    },
+    "color=light_blue,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_0",
+      "y": 0
+    },
+    "color=light_blue,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_0",
+      "y": 90
+    },
+    "color=light_blue,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_0",
+      "y": 180
+    },
+    "color=light_blue,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_0",
+      "y": 270
+    },
+    "color=light_blue,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_1",
+      "y": 0
+    },
+    "color=light_blue,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_1",
+      "y": 90
+    },
+    "color=light_blue,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_1",
+      "y": 180
+    },
+    "color=light_blue,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_1",
+      "y": 270
+    },
+    "color=light_blue,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_2",
+      "y": 0
+    },
+    "color=light_blue,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_2",
+      "y": 90
+    },
+    "color=light_blue,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_2",
+      "y": 180
+    },
+    "color=light_blue,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_2",
+      "y": 270
+    },
+    "color=light_blue,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_3",
+      "y": 0
+    },
+    "color=light_blue,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_3",
+      "y": 90
+    },
+    "color=light_blue,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_3",
+      "y": 180
+    },
+    "color=light_blue,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_3",
+      "y": 270
+    },
+    "color=light_blue,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_4",
+      "y": 0
+    },
+    "color=light_blue,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_4",
+      "y": 90
+    },
+    "color=light_blue,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_4",
+      "y": 180
+    },
+    "color=light_blue,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_4",
+      "y": 270
+    },
+    "color=light_blue,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_5",
+      "y": 0
+    },
+    "color=light_blue,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_5",
+      "y": 90
+    },
+    "color=light_blue,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_5",
+      "y": 180
+    },
+    "color=light_blue,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_5",
+      "y": 270
+    },
+    "color=light_blue,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_6",
+      "y": 0
+    },
+    "color=light_blue,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_6",
+      "y": 90
+    },
+    "color=light_blue,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_6",
+      "y": 180
+    },
+    "color=light_blue,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_6",
+      "y": 270
+    },
+    "color=light_blue,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_7",
+      "y": 0
+    },
+    "color=light_blue,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_7",
+      "y": 90
+    },
+    "color=light_blue,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_7",
+      "y": 180
+    },
+    "color=light_blue,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_7",
+      "y": 270
+    },
+    "color=light_blue,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_8",
+      "y": 0
+    },
+    "color=light_blue,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_8",
+      "y": 90
+    },
+    "color=light_blue,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_8",
+      "y": 180
+    },
+    "color=light_blue,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_8",
+      "y": 270
+    },
+    "color=light_blue,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_9",
+      "y": 0
+    },
+    "color=light_blue,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_9",
+      "y": 90
+    },
+    "color=light_blue,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_9",
+      "y": 180
+    },
+    "color=light_blue,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_light_blue_9",
+      "y": 270
+    },
+    "color=yellow,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_0",
+      "y": 0
+    },
+    "color=yellow,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_0",
+      "y": 90
+    },
+    "color=yellow,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_0",
+      "y": 180
+    },
+    "color=yellow,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_0",
+      "y": 270
+    },
+    "color=yellow,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_1",
+      "y": 0
+    },
+    "color=yellow,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_1",
+      "y": 90
+    },
+    "color=yellow,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_1",
+      "y": 180
+    },
+    "color=yellow,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_1",
+      "y": 270
+    },
+    "color=yellow,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_2",
+      "y": 0
+    },
+    "color=yellow,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_2",
+      "y": 90
+    },
+    "color=yellow,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_2",
+      "y": 180
+    },
+    "color=yellow,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_2",
+      "y": 270
+    },
+    "color=yellow,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_3",
+      "y": 0
+    },
+    "color=yellow,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_3",
+      "y": 90
+    },
+    "color=yellow,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_3",
+      "y": 180
+    },
+    "color=yellow,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_3",
+      "y": 270
+    },
+    "color=yellow,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_4",
+      "y": 0
+    },
+    "color=yellow,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_4",
+      "y": 90
+    },
+    "color=yellow,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_4",
+      "y": 180
+    },
+    "color=yellow,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_4",
+      "y": 270
+    },
+    "color=yellow,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_5",
+      "y": 0
+    },
+    "color=yellow,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_5",
+      "y": 90
+    },
+    "color=yellow,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_5",
+      "y": 180
+    },
+    "color=yellow,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_5",
+      "y": 270
+    },
+    "color=yellow,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_6",
+      "y": 0
+    },
+    "color=yellow,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_6",
+      "y": 90
+    },
+    "color=yellow,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_6",
+      "y": 180
+    },
+    "color=yellow,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_6",
+      "y": 270
+    },
+    "color=yellow,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_7",
+      "y": 0
+    },
+    "color=yellow,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_7",
+      "y": 90
+    },
+    "color=yellow,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_7",
+      "y": 180
+    },
+    "color=yellow,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_7",
+      "y": 270
+    },
+    "color=yellow,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_8",
+      "y": 0
+    },
+    "color=yellow,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_8",
+      "y": 90
+    },
+    "color=yellow,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_8",
+      "y": 180
+    },
+    "color=yellow,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_8",
+      "y": 270
+    },
+    "color=yellow,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_9",
+      "y": 0
+    },
+    "color=yellow,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_9",
+      "y": 90
+    },
+    "color=yellow,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_9",
+      "y": 180
+    },
+    "color=yellow,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_yellow_9",
+      "y": 270
+    },
+    "color=lime,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_0",
+      "y": 0
+    },
+    "color=lime,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_0",
+      "y": 90
+    },
+    "color=lime,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_0",
+      "y": 180
+    },
+    "color=lime,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_0",
+      "y": 270
+    },
+    "color=lime,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_1",
+      "y": 0
+    },
+    "color=lime,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_1",
+      "y": 90
+    },
+    "color=lime,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_1",
+      "y": 180
+    },
+    "color=lime,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_1",
+      "y": 270
+    },
+    "color=lime,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_2",
+      "y": 0
+    },
+    "color=lime,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_2",
+      "y": 90
+    },
+    "color=lime,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_2",
+      "y": 180
+    },
+    "color=lime,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_2",
+      "y": 270
+    },
+    "color=lime,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_3",
+      "y": 0
+    },
+    "color=lime,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_3",
+      "y": 90
+    },
+    "color=lime,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_3",
+      "y": 180
+    },
+    "color=lime,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_3",
+      "y": 270
+    },
+    "color=lime,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_4",
+      "y": 0
+    },
+    "color=lime,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_4",
+      "y": 90
+    },
+    "color=lime,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_4",
+      "y": 180
+    },
+    "color=lime,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_4",
+      "y": 270
+    },
+    "color=lime,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_5",
+      "y": 0
+    },
+    "color=lime,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_5",
+      "y": 90
+    },
+    "color=lime,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_5",
+      "y": 180
+    },
+    "color=lime,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_5",
+      "y": 270
+    },
+    "color=lime,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_6",
+      "y": 0
+    },
+    "color=lime,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_6",
+      "y": 90
+    },
+    "color=lime,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_6",
+      "y": 180
+    },
+    "color=lime,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_6",
+      "y": 270
+    },
+    "color=lime,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_7",
+      "y": 0
+    },
+    "color=lime,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_7",
+      "y": 90
+    },
+    "color=lime,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_7",
+      "y": 180
+    },
+    "color=lime,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_7",
+      "y": 270
+    },
+    "color=lime,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_8",
+      "y": 0
+    },
+    "color=lime,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_8",
+      "y": 90
+    },
+    "color=lime,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_8",
+      "y": 180
+    },
+    "color=lime,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_8",
+      "y": 270
+    },
+    "color=lime,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_9",
+      "y": 0
+    },
+    "color=lime,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_9",
+      "y": 90
+    },
+    "color=lime,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_9",
+      "y": 180
+    },
+    "color=lime,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_lime_9",
+      "y": 270
+    },
+    "color=pink,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_0",
+      "y": 0
+    },
+    "color=pink,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_0",
+      "y": 90
+    },
+    "color=pink,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_0",
+      "y": 180
+    },
+    "color=pink,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_0",
+      "y": 270
+    },
+    "color=pink,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_1",
+      "y": 0
+    },
+    "color=pink,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_1",
+      "y": 90
+    },
+    "color=pink,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_1",
+      "y": 180
+    },
+    "color=pink,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_1",
+      "y": 270
+    },
+    "color=pink,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_2",
+      "y": 0
+    },
+    "color=pink,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_2",
+      "y": 90
+    },
+    "color=pink,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_2",
+      "y": 180
+    },
+    "color=pink,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_2",
+      "y": 270
+    },
+    "color=pink,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_3",
+      "y": 0
+    },
+    "color=pink,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_3",
+      "y": 90
+    },
+    "color=pink,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_3",
+      "y": 180
+    },
+    "color=pink,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_3",
+      "y": 270
+    },
+    "color=pink,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_4",
+      "y": 0
+    },
+    "color=pink,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_4",
+      "y": 90
+    },
+    "color=pink,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_4",
+      "y": 180
+    },
+    "color=pink,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_4",
+      "y": 270
+    },
+    "color=pink,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_5",
+      "y": 0
+    },
+    "color=pink,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_5",
+      "y": 90
+    },
+    "color=pink,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_5",
+      "y": 180
+    },
+    "color=pink,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_5",
+      "y": 270
+    },
+    "color=pink,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_6",
+      "y": 0
+    },
+    "color=pink,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_6",
+      "y": 90
+    },
+    "color=pink,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_6",
+      "y": 180
+    },
+    "color=pink,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_6",
+      "y": 270
+    },
+    "color=pink,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_7",
+      "y": 0
+    },
+    "color=pink,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_7",
+      "y": 90
+    },
+    "color=pink,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_7",
+      "y": 180
+    },
+    "color=pink,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_7",
+      "y": 270
+    },
+    "color=pink,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_8",
+      "y": 0
+    },
+    "color=pink,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_8",
+      "y": 90
+    },
+    "color=pink,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_8",
+      "y": 180
+    },
+    "color=pink,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_8",
+      "y": 270
+    },
+    "color=pink,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_9",
+      "y": 0
+    },
+    "color=pink,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_9",
+      "y": 90
+    },
+    "color=pink,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_9",
+      "y": 180
+    },
+    "color=pink,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_pink_9",
+      "y": 270
+    },
+    "color=gray,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_0",
+      "y": 0
+    },
+    "color=gray,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_0",
+      "y": 90
+    },
+    "color=gray,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_0",
+      "y": 180
+    },
+    "color=gray,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_0",
+      "y": 270
+    },
+    "color=gray,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_1",
+      "y": 0
+    },
+    "color=gray,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_1",
+      "y": 90
+    },
+    "color=gray,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_1",
+      "y": 180
+    },
+    "color=gray,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_1",
+      "y": 270
+    },
+    "color=gray,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_2",
+      "y": 0
+    },
+    "color=gray,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_2",
+      "y": 90
+    },
+    "color=gray,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_2",
+      "y": 180
+    },
+    "color=gray,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_2",
+      "y": 270
+    },
+    "color=gray,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_3",
+      "y": 0
+    },
+    "color=gray,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_3",
+      "y": 90
+    },
+    "color=gray,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_3",
+      "y": 180
+    },
+    "color=gray,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_3",
+      "y": 270
+    },
+    "color=gray,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_4",
+      "y": 0
+    },
+    "color=gray,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_4",
+      "y": 90
+    },
+    "color=gray,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_4",
+      "y": 180
+    },
+    "color=gray,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_4",
+      "y": 270
+    },
+    "color=gray,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_5",
+      "y": 0
+    },
+    "color=gray,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_5",
+      "y": 90
+    },
+    "color=gray,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_5",
+      "y": 180
+    },
+    "color=gray,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_5",
+      "y": 270
+    },
+    "color=gray,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_6",
+      "y": 0
+    },
+    "color=gray,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_6",
+      "y": 90
+    },
+    "color=gray,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_6",
+      "y": 180
+    },
+    "color=gray,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_6",
+      "y": 270
+    },
+    "color=gray,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_7",
+      "y": 0
+    },
+    "color=gray,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_7",
+      "y": 90
+    },
+    "color=gray,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_7",
+      "y": 180
+    },
+    "color=gray,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_7",
+      "y": 270
+    },
+    "color=gray,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_8",
+      "y": 0
+    },
+    "color=gray,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_8",
+      "y": 90
+    },
+    "color=gray,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_8",
+      "y": 180
+    },
+    "color=gray,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_8",
+      "y": 270
+    },
+    "color=gray,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_9",
+      "y": 0
+    },
+    "color=gray,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_9",
+      "y": 90
+    },
+    "color=gray,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_9",
+      "y": 180
+    },
+    "color=gray,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_gray_9",
+      "y": 270
+    },
+    "color=light_gray,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_0",
+      "y": 0
+    },
+    "color=light_gray,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_0",
+      "y": 90
+    },
+    "color=light_gray,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_0",
+      "y": 180
+    },
+    "color=light_gray,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_0",
+      "y": 270
+    },
+    "color=light_gray,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_1",
+      "y": 0
+    },
+    "color=light_gray,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_1",
+      "y": 90
+    },
+    "color=light_gray,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_1",
+      "y": 180
+    },
+    "color=light_gray,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_1",
+      "y": 270
+    },
+    "color=light_gray,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_2",
+      "y": 0
+    },
+    "color=light_gray,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_2",
+      "y": 90
+    },
+    "color=light_gray,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_2",
+      "y": 180
+    },
+    "color=light_gray,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_2",
+      "y": 270
+    },
+    "color=light_gray,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_3",
+      "y": 0
+    },
+    "color=light_gray,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_3",
+      "y": 90
+    },
+    "color=light_gray,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_3",
+      "y": 180
+    },
+    "color=light_gray,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_3",
+      "y": 270
+    },
+    "color=light_gray,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_4",
+      "y": 0
+    },
+    "color=light_gray,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_4",
+      "y": 90
+    },
+    "color=light_gray,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_4",
+      "y": 180
+    },
+    "color=light_gray,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_4",
+      "y": 270
+    },
+    "color=light_gray,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_5",
+      "y": 0
+    },
+    "color=light_gray,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_5",
+      "y": 90
+    },
+    "color=light_gray,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_5",
+      "y": 180
+    },
+    "color=light_gray,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_5",
+      "y": 270
+    },
+    "color=light_gray,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_6",
+      "y": 0
+    },
+    "color=light_gray,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_6",
+      "y": 90
+    },
+    "color=light_gray,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_6",
+      "y": 180
+    },
+    "color=light_gray,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_6",
+      "y": 270
+    },
+    "color=light_gray,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_7",
+      "y": 0
+    },
+    "color=light_gray,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_7",
+      "y": 90
+    },
+    "color=light_gray,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_7",
+      "y": 180
+    },
+    "color=light_gray,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_7",
+      "y": 270
+    },
+    "color=light_gray,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_8",
+      "y": 0
+    },
+    "color=light_gray,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_8",
+      "y": 90
+    },
+    "color=light_gray,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_8",
+      "y": 180
+    },
+    "color=light_gray,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_8",
+      "y": 270
+    },
+    "color=light_gray,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_9",
+      "y": 0
+    },
+    "color=light_gray,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_9",
+      "y": 90
+    },
+    "color=light_gray,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_9",
+      "y": 180
+    },
+    "color=light_gray,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_light_gray_9",
+      "y": 270
+    },
+    "color=cyan,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_0",
+      "y": 0
+    },
+    "color=cyan,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_0",
+      "y": 90
+    },
+    "color=cyan,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_0",
+      "y": 180
+    },
+    "color=cyan,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_0",
+      "y": 270
+    },
+    "color=cyan,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_1",
+      "y": 0
+    },
+    "color=cyan,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_1",
+      "y": 90
+    },
+    "color=cyan,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_1",
+      "y": 180
+    },
+    "color=cyan,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_1",
+      "y": 270
+    },
+    "color=cyan,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_2",
+      "y": 0
+    },
+    "color=cyan,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_2",
+      "y": 90
+    },
+    "color=cyan,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_2",
+      "y": 180
+    },
+    "color=cyan,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_2",
+      "y": 270
+    },
+    "color=cyan,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_3",
+      "y": 0
+    },
+    "color=cyan,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_3",
+      "y": 90
+    },
+    "color=cyan,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_3",
+      "y": 180
+    },
+    "color=cyan,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_3",
+      "y": 270
+    },
+    "color=cyan,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_4",
+      "y": 0
+    },
+    "color=cyan,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_4",
+      "y": 90
+    },
+    "color=cyan,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_4",
+      "y": 180
+    },
+    "color=cyan,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_4",
+      "y": 270
+    },
+    "color=cyan,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_5",
+      "y": 0
+    },
+    "color=cyan,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_5",
+      "y": 90
+    },
+    "color=cyan,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_5",
+      "y": 180
+    },
+    "color=cyan,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_5",
+      "y": 270
+    },
+    "color=cyan,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_6",
+      "y": 0
+    },
+    "color=cyan,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_6",
+      "y": 90
+    },
+    "color=cyan,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_6",
+      "y": 180
+    },
+    "color=cyan,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_6",
+      "y": 270
+    },
+    "color=cyan,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_7",
+      "y": 0
+    },
+    "color=cyan,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_7",
+      "y": 90
+    },
+    "color=cyan,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_7",
+      "y": 180
+    },
+    "color=cyan,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_7",
+      "y": 270
+    },
+    "color=cyan,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_8",
+      "y": 0
+    },
+    "color=cyan,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_8",
+      "y": 90
+    },
+    "color=cyan,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_8",
+      "y": 180
+    },
+    "color=cyan,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_8",
+      "y": 270
+    },
+    "color=cyan,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_9",
+      "y": 0
+    },
+    "color=cyan,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_9",
+      "y": 90
+    },
+    "color=cyan,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_9",
+      "y": 180
+    },
+    "color=cyan,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_cyan_9",
+      "y": 270
+    },
+    "color=purple,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_0",
+      "y": 0
+    },
+    "color=purple,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_0",
+      "y": 90
+    },
+    "color=purple,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_0",
+      "y": 180
+    },
+    "color=purple,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_0",
+      "y": 270
+    },
+    "color=purple,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_1",
+      "y": 0
+    },
+    "color=purple,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_1",
+      "y": 90
+    },
+    "color=purple,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_1",
+      "y": 180
+    },
+    "color=purple,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_1",
+      "y": 270
+    },
+    "color=purple,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_2",
+      "y": 0
+    },
+    "color=purple,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_2",
+      "y": 90
+    },
+    "color=purple,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_2",
+      "y": 180
+    },
+    "color=purple,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_2",
+      "y": 270
+    },
+    "color=purple,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_3",
+      "y": 0
+    },
+    "color=purple,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_3",
+      "y": 90
+    },
+    "color=purple,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_3",
+      "y": 180
+    },
+    "color=purple,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_3",
+      "y": 270
+    },
+    "color=purple,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_4",
+      "y": 0
+    },
+    "color=purple,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_4",
+      "y": 90
+    },
+    "color=purple,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_4",
+      "y": 180
+    },
+    "color=purple,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_4",
+      "y": 270
+    },
+    "color=purple,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_5",
+      "y": 0
+    },
+    "color=purple,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_5",
+      "y": 90
+    },
+    "color=purple,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_5",
+      "y": 180
+    },
+    "color=purple,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_5",
+      "y": 270
+    },
+    "color=purple,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_6",
+      "y": 0
+    },
+    "color=purple,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_6",
+      "y": 90
+    },
+    "color=purple,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_6",
+      "y": 180
+    },
+    "color=purple,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_6",
+      "y": 270
+    },
+    "color=purple,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_7",
+      "y": 0
+    },
+    "color=purple,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_7",
+      "y": 90
+    },
+    "color=purple,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_7",
+      "y": 180
+    },
+    "color=purple,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_7",
+      "y": 270
+    },
+    "color=purple,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_8",
+      "y": 0
+    },
+    "color=purple,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_8",
+      "y": 90
+    },
+    "color=purple,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_8",
+      "y": 180
+    },
+    "color=purple,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_8",
+      "y": 270
+    },
+    "color=purple,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_9",
+      "y": 0
+    },
+    "color=purple,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_9",
+      "y": 90
+    },
+    "color=purple,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_9",
+      "y": 180
+    },
+    "color=purple,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_purple_9",
+      "y": 270
+    },
+    "color=blue,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_0",
+      "y": 0
+    },
+    "color=blue,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_0",
+      "y": 90
+    },
+    "color=blue,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_0",
+      "y": 180
+    },
+    "color=blue,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_0",
+      "y": 270
+    },
+    "color=blue,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_1",
+      "y": 0
+    },
+    "color=blue,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_1",
+      "y": 90
+    },
+    "color=blue,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_1",
+      "y": 180
+    },
+    "color=blue,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_1",
+      "y": 270
+    },
+    "color=blue,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_2",
+      "y": 0
+    },
+    "color=blue,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_2",
+      "y": 90
+    },
+    "color=blue,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_2",
+      "y": 180
+    },
+    "color=blue,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_2",
+      "y": 270
+    },
+    "color=blue,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_3",
+      "y": 0
+    },
+    "color=blue,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_3",
+      "y": 90
+    },
+    "color=blue,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_3",
+      "y": 180
+    },
+    "color=blue,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_3",
+      "y": 270
+    },
+    "color=blue,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_4",
+      "y": 0
+    },
+    "color=blue,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_4",
+      "y": 90
+    },
+    "color=blue,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_4",
+      "y": 180
+    },
+    "color=blue,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_4",
+      "y": 270
+    },
+    "color=blue,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_5",
+      "y": 0
+    },
+    "color=blue,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_5",
+      "y": 90
+    },
+    "color=blue,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_5",
+      "y": 180
+    },
+    "color=blue,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_5",
+      "y": 270
+    },
+    "color=blue,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_6",
+      "y": 0
+    },
+    "color=blue,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_6",
+      "y": 90
+    },
+    "color=blue,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_6",
+      "y": 180
+    },
+    "color=blue,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_6",
+      "y": 270
+    },
+    "color=blue,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_7",
+      "y": 0
+    },
+    "color=blue,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_7",
+      "y": 90
+    },
+    "color=blue,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_7",
+      "y": 180
+    },
+    "color=blue,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_7",
+      "y": 270
+    },
+    "color=blue,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_8",
+      "y": 0
+    },
+    "color=blue,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_8",
+      "y": 90
+    },
+    "color=blue,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_8",
+      "y": 180
+    },
+    "color=blue,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_8",
+      "y": 270
+    },
+    "color=blue,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_9",
+      "y": 0
+    },
+    "color=blue,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_9",
+      "y": 90
+    },
+    "color=blue,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_9",
+      "y": 180
+    },
+    "color=blue,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_blue_9",
+      "y": 270
+    },
+    "color=brown,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_0",
+      "y": 0
+    },
+    "color=brown,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_0",
+      "y": 90
+    },
+    "color=brown,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_0",
+      "y": 180
+    },
+    "color=brown,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_0",
+      "y": 270
+    },
+    "color=brown,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_1",
+      "y": 0
+    },
+    "color=brown,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_1",
+      "y": 90
+    },
+    "color=brown,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_1",
+      "y": 180
+    },
+    "color=brown,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_1",
+      "y": 270
+    },
+    "color=brown,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_2",
+      "y": 0
+    },
+    "color=brown,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_2",
+      "y": 90
+    },
+    "color=brown,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_2",
+      "y": 180
+    },
+    "color=brown,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_2",
+      "y": 270
+    },
+    "color=brown,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_3",
+      "y": 0
+    },
+    "color=brown,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_3",
+      "y": 90
+    },
+    "color=brown,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_3",
+      "y": 180
+    },
+    "color=brown,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_3",
+      "y": 270
+    },
+    "color=brown,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_4",
+      "y": 0
+    },
+    "color=brown,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_4",
+      "y": 90
+    },
+    "color=brown,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_4",
+      "y": 180
+    },
+    "color=brown,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_4",
+      "y": 270
+    },
+    "color=brown,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_5",
+      "y": 0
+    },
+    "color=brown,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_5",
+      "y": 90
+    },
+    "color=brown,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_5",
+      "y": 180
+    },
+    "color=brown,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_5",
+      "y": 270
+    },
+    "color=brown,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_6",
+      "y": 0
+    },
+    "color=brown,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_6",
+      "y": 90
+    },
+    "color=brown,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_6",
+      "y": 180
+    },
+    "color=brown,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_6",
+      "y": 270
+    },
+    "color=brown,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_7",
+      "y": 0
+    },
+    "color=brown,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_7",
+      "y": 90
+    },
+    "color=brown,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_7",
+      "y": 180
+    },
+    "color=brown,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_7",
+      "y": 270
+    },
+    "color=brown,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_8",
+      "y": 0
+    },
+    "color=brown,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_8",
+      "y": 90
+    },
+    "color=brown,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_8",
+      "y": 180
+    },
+    "color=brown,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_8",
+      "y": 270
+    },
+    "color=brown,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_9",
+      "y": 0
+    },
+    "color=brown,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_9",
+      "y": 90
+    },
+    "color=brown,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_9",
+      "y": 180
+    },
+    "color=brown,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_brown_9",
+      "y": 270
+    },
+    "color=green,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_green_0",
+      "y": 0
+    },
+    "color=green,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_green_0",
+      "y": 90
+    },
+    "color=green,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_green_0",
+      "y": 180
+    },
+    "color=green,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_green_0",
+      "y": 270
+    },
+    "color=green,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_green_1",
+      "y": 0
+    },
+    "color=green,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_green_1",
+      "y": 90
+    },
+    "color=green,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_green_1",
+      "y": 180
+    },
+    "color=green,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_green_1",
+      "y": 270
+    },
+    "color=green,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_green_2",
+      "y": 0
+    },
+    "color=green,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_green_2",
+      "y": 90
+    },
+    "color=green,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_green_2",
+      "y": 180
+    },
+    "color=green,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_green_2",
+      "y": 270
+    },
+    "color=green,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_green_3",
+      "y": 0
+    },
+    "color=green,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_green_3",
+      "y": 90
+    },
+    "color=green,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_green_3",
+      "y": 180
+    },
+    "color=green,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_green_3",
+      "y": 270
+    },
+    "color=green,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_green_4",
+      "y": 0
+    },
+    "color=green,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_green_4",
+      "y": 90
+    },
+    "color=green,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_green_4",
+      "y": 180
+    },
+    "color=green,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_green_4",
+      "y": 270
+    },
+    "color=green,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_green_5",
+      "y": 0
+    },
+    "color=green,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_green_5",
+      "y": 90
+    },
+    "color=green,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_green_5",
+      "y": 180
+    },
+    "color=green,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_green_5",
+      "y": 270
+    },
+    "color=green,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_green_6",
+      "y": 0
+    },
+    "color=green,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_green_6",
+      "y": 90
+    },
+    "color=green,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_green_6",
+      "y": 180
+    },
+    "color=green,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_green_6",
+      "y": 270
+    },
+    "color=green,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_green_7",
+      "y": 0
+    },
+    "color=green,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_green_7",
+      "y": 90
+    },
+    "color=green,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_green_7",
+      "y": 180
+    },
+    "color=green,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_green_7",
+      "y": 270
+    },
+    "color=green,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_green_8",
+      "y": 0
+    },
+    "color=green,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_green_8",
+      "y": 90
+    },
+    "color=green,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_green_8",
+      "y": 180
+    },
+    "color=green,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_green_8",
+      "y": 270
+    },
+    "color=green,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_green_9",
+      "y": 0
+    },
+    "color=green,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_green_9",
+      "y": 90
+    },
+    "color=green,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_green_9",
+      "y": 180
+    },
+    "color=green,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_green_9",
+      "y": 270
+    },
+    "color=red,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_red_0",
+      "y": 0
+    },
+    "color=red,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_red_0",
+      "y": 90
+    },
+    "color=red,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_red_0",
+      "y": 180
+    },
+    "color=red,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_red_0",
+      "y": 270
+    },
+    "color=red,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_red_1",
+      "y": 0
+    },
+    "color=red,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_red_1",
+      "y": 90
+    },
+    "color=red,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_red_1",
+      "y": 180
+    },
+    "color=red,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_red_1",
+      "y": 270
+    },
+    "color=red,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_red_2",
+      "y": 0
+    },
+    "color=red,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_red_2",
+      "y": 90
+    },
+    "color=red,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_red_2",
+      "y": 180
+    },
+    "color=red,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_red_2",
+      "y": 270
+    },
+    "color=red,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_red_3",
+      "y": 0
+    },
+    "color=red,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_red_3",
+      "y": 90
+    },
+    "color=red,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_red_3",
+      "y": 180
+    },
+    "color=red,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_red_3",
+      "y": 270
+    },
+    "color=red,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_red_4",
+      "y": 0
+    },
+    "color=red,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_red_4",
+      "y": 90
+    },
+    "color=red,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_red_4",
+      "y": 180
+    },
+    "color=red,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_red_4",
+      "y": 270
+    },
+    "color=red,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_red_5",
+      "y": 0
+    },
+    "color=red,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_red_5",
+      "y": 90
+    },
+    "color=red,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_red_5",
+      "y": 180
+    },
+    "color=red,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_red_5",
+      "y": 270
+    },
+    "color=red,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_red_6",
+      "y": 0
+    },
+    "color=red,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_red_6",
+      "y": 90
+    },
+    "color=red,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_red_6",
+      "y": 180
+    },
+    "color=red,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_red_6",
+      "y": 270
+    },
+    "color=red,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_red_7",
+      "y": 0
+    },
+    "color=red,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_red_7",
+      "y": 90
+    },
+    "color=red,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_red_7",
+      "y": 180
+    },
+    "color=red,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_red_7",
+      "y": 270
+    },
+    "color=red,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_red_8",
+      "y": 0
+    },
+    "color=red,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_red_8",
+      "y": 90
+    },
+    "color=red,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_red_8",
+      "y": 180
+    },
+    "color=red,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_red_8",
+      "y": 270
+    },
+    "color=red,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_red_9",
+      "y": 0
+    },
+    "color=red,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_red_9",
+      "y": 90
+    },
+    "color=red,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_red_9",
+      "y": 180
+    },
+    "color=red,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_red_9",
+      "y": 270
+    },
+    "color=black,facing=south,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_black_0",
+      "y": 0
+    },
+    "color=black,facing=west,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_black_0",
+      "y": 90
+    },
+    "color=black,facing=north,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_black_0",
+      "y": 180
+    },
+    "color=black,facing=east,form=0": {
+      "model": "mythology_olenchik:block/fair_canvas_black_0",
+      "y": 270
+    },
+    "color=black,facing=south,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_black_1",
+      "y": 0
+    },
+    "color=black,facing=west,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_black_1",
+      "y": 90
+    },
+    "color=black,facing=north,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_black_1",
+      "y": 180
+    },
+    "color=black,facing=east,form=1": {
+      "model": "mythology_olenchik:block/fair_canvas_black_1",
+      "y": 270
+    },
+    "color=black,facing=south,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_black_2",
+      "y": 0
+    },
+    "color=black,facing=west,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_black_2",
+      "y": 90
+    },
+    "color=black,facing=north,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_black_2",
+      "y": 180
+    },
+    "color=black,facing=east,form=2": {
+      "model": "mythology_olenchik:block/fair_canvas_black_2",
+      "y": 270
+    },
+    "color=black,facing=south,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_black_3",
+      "y": 0
+    },
+    "color=black,facing=west,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_black_3",
+      "y": 90
+    },
+    "color=black,facing=north,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_black_3",
+      "y": 180
+    },
+    "color=black,facing=east,form=3": {
+      "model": "mythology_olenchik:block/fair_canvas_black_3",
+      "y": 270
+    },
+    "color=black,facing=south,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_black_4",
+      "y": 0
+    },
+    "color=black,facing=west,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_black_4",
+      "y": 90
+    },
+    "color=black,facing=north,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_black_4",
+      "y": 180
+    },
+    "color=black,facing=east,form=4": {
+      "model": "mythology_olenchik:block/fair_canvas_black_4",
+      "y": 270
+    },
+    "color=black,facing=south,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_black_5",
+      "y": 0
+    },
+    "color=black,facing=west,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_black_5",
+      "y": 90
+    },
+    "color=black,facing=north,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_black_5",
+      "y": 180
+    },
+    "color=black,facing=east,form=5": {
+      "model": "mythology_olenchik:block/fair_canvas_black_5",
+      "y": 270
+    },
+    "color=black,facing=south,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_black_6",
+      "y": 0
+    },
+    "color=black,facing=west,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_black_6",
+      "y": 90
+    },
+    "color=black,facing=north,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_black_6",
+      "y": 180
+    },
+    "color=black,facing=east,form=6": {
+      "model": "mythology_olenchik:block/fair_canvas_black_6",
+      "y": 270
+    },
+    "color=black,facing=south,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_black_7",
+      "y": 0
+    },
+    "color=black,facing=west,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_black_7",
+      "y": 90
+    },
+    "color=black,facing=north,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_black_7",
+      "y": 180
+    },
+    "color=black,facing=east,form=7": {
+      "model": "mythology_olenchik:block/fair_canvas_black_7",
+      "y": 270
+    },
+    "color=black,facing=south,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_black_8",
+      "y": 0
+    },
+    "color=black,facing=west,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_black_8",
+      "y": 90
+    },
+    "color=black,facing=north,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_black_8",
+      "y": 180
+    },
+    "color=black,facing=east,form=8": {
+      "model": "mythology_olenchik:block/fair_canvas_black_8",
+      "y": 270
+    },
+    "color=black,facing=south,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_black_9",
+      "y": 0
+    },
+    "color=black,facing=west,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_black_9",
+      "y": 90
+    },
+    "color=black,facing=north,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_black_9",
+      "y": 180
+    },
+    "color=black,facing=east,form=9": {
+      "model": "mythology_olenchik:block/fair_canvas_black_9",
+      "y": 270
+    }
+  }
+}

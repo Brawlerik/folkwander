@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:block/water_wheel_rotor",
+  "display": {
+    "gui": {
+      "rotation": [
+        11,
+        160,
+        0
+      ],
+      "translation": [
+        -0.0,
+        -0.0,
+        0
+      ],
+      "scale": [
+        0.2955,
+        0.2955,
+        0.2955
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 2,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:wheat",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 3,
+                "max": 8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mythology_olenchik:domovyk_notes",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Recipe:\"bread_from_boroshno\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mythology_olenchik:domovyk_notes",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Recipe:\"kutia\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mythology_olenchik:domovyk_notes",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Recipe:\"makivnyk\"}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

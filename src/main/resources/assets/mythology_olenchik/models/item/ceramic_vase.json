@@ -1,0 +1,22 @@
+{
+  "parent": "mythology_olenchik:item/pottery_vessel",
+  "display": {
+    "gui": {
+      "rotation": [
+        28,
+        211,
+        0
+      ],
+      "translation": [
+        -0.0,
+        -1.963,
+        0
+      ],
+      "scale": [
+        0.9175,
+        0.9175,
+        0.9175
+      ]
+    }
+  }
+}

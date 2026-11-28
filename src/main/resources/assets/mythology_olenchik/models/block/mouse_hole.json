@@ -1,0 +1,22 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false,
+  "textures": {
+    "hole": "mythology_olenchik:block/mouse_hole",
+    "particle": "mythology_olenchik:block/mouse_hole"
+  },
+  "elements": [
+    {
+      "from": [3, 0, 15.96],
+      "to": [13, 7, 15.96],
+      "shade": false,
+      "faces": { "north": { "uv": [3, 9, 13, 16], "texture": "#hole" } }
+    },
+    {
+      "from": [2, 0.05, 11],
+      "to": [14, 0.05, 16],
+      "faces": { "up": { "uv": [2, 0, 14, 5], "texture": "#hole" } }
+    }
+  ]
+}

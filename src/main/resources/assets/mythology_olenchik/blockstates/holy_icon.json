@@ -1,0 +1,244 @@
+{
+  "variants": {
+    "facing=north,variant=0": {
+      "model": "mythology_olenchik:block/holy_icon_pantocrator"
+    },
+    "facing=east,variant=0": {
+      "model": "mythology_olenchik:block/holy_icon_pantocrator",
+      "y": 90
+    },
+    "facing=south,variant=0": {
+      "model": "mythology_olenchik:block/holy_icon_pantocrator",
+      "y": 180
+    },
+    "facing=west,variant=0": {
+      "model": "mythology_olenchik:block/holy_icon_pantocrator",
+      "y": 270
+    },
+    "facing=north,variant=1": {
+      "model": "mythology_olenchik:block/holy_icon_hodegetria"
+    },
+    "facing=east,variant=1": {
+      "model": "mythology_olenchik:block/holy_icon_hodegetria",
+      "y": 90
+    },
+    "facing=south,variant=1": {
+      "model": "mythology_olenchik:block/holy_icon_hodegetria",
+      "y": 180
+    },
+    "facing=west,variant=1": {
+      "model": "mythology_olenchik:block/holy_icon_hodegetria",
+      "y": 270
+    },
+    "facing=north,variant=2": {
+      "model": "mythology_olenchik:block/holy_icon_nicholas"
+    },
+    "facing=east,variant=2": {
+      "model": "mythology_olenchik:block/holy_icon_nicholas",
+      "y": 90
+    },
+    "facing=south,variant=2": {
+      "model": "mythology_olenchik:block/holy_icon_nicholas",
+      "y": 180
+    },
+    "facing=west,variant=2": {
+      "model": "mythology_olenchik:block/holy_icon_nicholas",
+      "y": 270
+    },
+    "facing=north,variant=3": {
+      "model": "mythology_olenchik:block/holy_icon_george"
+    },
+    "facing=east,variant=3": {
+      "model": "mythology_olenchik:block/holy_icon_george",
+      "y": 90
+    },
+    "facing=south,variant=3": {
+      "model": "mythology_olenchik:block/holy_icon_george",
+      "y": 180
+    },
+    "facing=west,variant=3": {
+      "model": "mythology_olenchik:block/holy_icon_george",
+      "y": 270
+    },
+    "facing=north,variant=4": {
+      "model": "mythology_olenchik:block/holy_icon_michael"
+    },
+    "facing=east,variant=4": {
+      "model": "mythology_olenchik:block/holy_icon_michael",
+      "y": 90
+    },
+    "facing=south,variant=4": {
+      "model": "mythology_olenchik:block/holy_icon_michael",
+      "y": 180
+    },
+    "facing=west,variant=4": {
+      "model": "mythology_olenchik:block/holy_icon_michael",
+      "y": 270
+    },
+    "facing=north,variant=5": {
+      "model": "mythology_olenchik:block/holy_icon_trinity"
+    },
+    "facing=east,variant=5": {
+      "model": "mythology_olenchik:block/holy_icon_trinity",
+      "y": 90
+    },
+    "facing=south,variant=5": {
+      "model": "mythology_olenchik:block/holy_icon_trinity",
+      "y": 180
+    },
+    "facing=west,variant=5": {
+      "model": "mythology_olenchik:block/holy_icon_trinity",
+      "y": 270
+    },
+    "facing=north,variant=6": {
+      "model": "mythology_olenchik:block/holy_icon_crucifixion"
+    },
+    "facing=east,variant=6": {
+      "model": "mythology_olenchik:block/holy_icon_crucifixion",
+      "y": 90
+    },
+    "facing=south,variant=6": {
+      "model": "mythology_olenchik:block/holy_icon_crucifixion",
+      "y": 180
+    },
+    "facing=west,variant=6": {
+      "model": "mythology_olenchik:block/holy_icon_crucifixion",
+      "y": 270
+    },
+    "facing=north,variant=7": {
+      "model": "mythology_olenchik:block/holy_icon_nativity"
+    },
+    "facing=east,variant=7": {
+      "model": "mythology_olenchik:block/holy_icon_nativity",
+      "y": 90
+    },
+    "facing=south,variant=7": {
+      "model": "mythology_olenchik:block/holy_icon_nativity",
+      "y": 180
+    },
+    "facing=west,variant=7": {
+      "model": "mythology_olenchik:block/holy_icon_nativity",
+      "y": 270
+    },
+    "facing=north,variant=8": {
+      "model": "mythology_olenchik:block/holy_icon_resurrection"
+    },
+    "facing=east,variant=8": {
+      "model": "mythology_olenchik:block/holy_icon_resurrection",
+      "y": 90
+    },
+    "facing=south,variant=8": {
+      "model": "mythology_olenchik:block/holy_icon_resurrection",
+      "y": 180
+    },
+    "facing=west,variant=8": {
+      "model": "mythology_olenchik:block/holy_icon_resurrection",
+      "y": 270
+    },
+    "facing=north,variant=9": {
+      "model": "mythology_olenchik:block/holy_icon_pokrova"
+    },
+    "facing=east,variant=9": {
+      "model": "mythology_olenchik:block/holy_icon_pokrova",
+      "y": 90
+    },
+    "facing=south,variant=9": {
+      "model": "mythology_olenchik:block/holy_icon_pokrova",
+      "y": 180
+    },
+    "facing=west,variant=9": {
+      "model": "mythology_olenchik:block/holy_icon_pokrova",
+      "y": 270
+    },
+    "facing=north,variant=10": {
+      "model": "mythology_olenchik:block/holy_icon_baptist"
+    },
+    "facing=east,variant=10": {
+      "model": "mythology_olenchik:block/holy_icon_baptist",
+      "y": 90
+    },
+    "facing=south,variant=10": {
+      "model": "mythology_olenchik:block/holy_icon_baptist",
+      "y": 180
+    },
+    "facing=west,variant=10": {
+      "model": "mythology_olenchik:block/holy_icon_baptist",
+      "y": 270
+    },
+    "facing=north,variant=11": {
+      "model": "mythology_olenchik:block/holy_icon_peter"
+    },
+    "facing=east,variant=11": {
+      "model": "mythology_olenchik:block/holy_icon_peter",
+      "y": 90
+    },
+    "facing=south,variant=11": {
+      "model": "mythology_olenchik:block/holy_icon_peter",
+      "y": 180
+    },
+    "facing=west,variant=11": {
+      "model": "mythology_olenchik:block/holy_icon_peter",
+      "y": 270
+    },
+    "facing=north,variant=12": {
+      "model": "mythology_olenchik:block/holy_icon_barbara"
+    },
+    "facing=east,variant=12": {
+      "model": "mythology_olenchik:block/holy_icon_barbara",
+      "y": 90
+    },
+    "facing=south,variant=12": {
+      "model": "mythology_olenchik:block/holy_icon_barbara",
+      "y": 180
+    },
+    "facing=west,variant=12": {
+      "model": "mythology_olenchik:block/holy_icon_barbara",
+      "y": 270
+    },
+    "facing=north,variant=13": {
+      "model": "mythology_olenchik:block/holy_icon_annunciation"
+    },
+    "facing=east,variant=13": {
+      "model": "mythology_olenchik:block/holy_icon_annunciation",
+      "y": 90
+    },
+    "facing=south,variant=13": {
+      "model": "mythology_olenchik:block/holy_icon_annunciation",
+      "y": 180
+    },
+    "facing=west,variant=13": {
+      "model": "mythology_olenchik:block/holy_icon_annunciation",
+      "y": 270
+    },
+    "facing=north,variant=14": {
+      "model": "mythology_olenchik:block/holy_icon_elijah"
+    },
+    "facing=east,variant=14": {
+      "model": "mythology_olenchik:block/holy_icon_elijah",
+      "y": 90
+    },
+    "facing=south,variant=14": {
+      "model": "mythology_olenchik:block/holy_icon_elijah",
+      "y": 180
+    },
+    "facing=west,variant=14": {
+      "model": "mythology_olenchik:block/holy_icon_elijah",
+      "y": 270
+    },
+    "facing=north,variant=15": {
+      "model": "mythology_olenchik:block/holy_icon_mandylion"
+    },
+    "facing=east,variant=15": {
+      "model": "mythology_olenchik:block/holy_icon_mandylion",
+      "y": 90
+    },
+    "facing=south,variant=15": {
+      "model": "mythology_olenchik:block/holy_icon_mandylion",
+      "y": 180
+    },
+    "facing=west,variant=15": {
+      "model": "mythology_olenchik:block/holy_icon_mandylion",
+      "y": 270
+    }
+  }
+}
