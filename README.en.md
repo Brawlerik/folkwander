@@ -6,6 +6,8 @@
 
 ![Two views of the large Dnipro-region church](.github/media/viy-church.png)
 
+> **In active development.** The public source may contain unfinished features and game crashes.
+
 ## Features
 
 - **Settlements.** Ukrainian villages with regional architecture, farmyards, fields, inns, and churches.

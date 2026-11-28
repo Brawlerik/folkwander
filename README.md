@@ -4,12 +4,15 @@
   <p>
     <img alt="Minecraft 1.20.1" src="https://img.shields.io/badge/Minecraft-1.20.1-5a803d">
     <img alt="Forge 47.2.0" src="https://img.shields.io/badge/Forge-47.2.0-33465b">
+    <a href="https://github.com/Brawlerik/folkwander/actions/workflows/build.yml"><img alt="Статус збірки" src="https://github.com/Brawlerik/folkwander/actions/workflows/build.yml/badge.svg"></a>
     <img alt="Java 17" src="https://img.shields.io/badge/Java-17-b45c30">
   </p>
   <p><a href="README.en.md">English</a> · <a href="CHANGELOG.md">Історія змін</a> · <a href="https://github.com/Brawlerik/folkwander/issues">Повідомити про баг</a></p>
 </div>
 
 ![Велика наддніпрянська церква, вигляд фасаду і збоку](.github/media/viy-church.png)
+
+> **В активній розробці.** Публічний код може містити незавершені механіки та вильоти гри.
 
 ## Що є в моді
 
